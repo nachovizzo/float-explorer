@@ -1,0 +1,59 @@
+# Every push packages the extension. A version tag, such as v0.7.0, also releases it on GitHub and on the Marketplace
+name: Release
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: for file in *.js media/*.js; do node --check "$file"; done
+      - if: startsWith(github.ref, 'refs/tags/v')
+        name: The tag is the version in package.json
+        run: test "$GITHUB_REF_NAME" = "v$(jq -r .version package.json)"
+      - run: npx --yes @vscode/vsce@4 package --out float-explorer.vsix
+      - uses: actions/upload-artifact@v5
+        with:
+          name: extension
+          path: float-explorer.vsix
+          if-no-files-found: error
+
+  github:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: extension
+      - run: gh release create "$GITHUB_REF_NAME" float-explorer.vsix --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  # Without tokens: the Marketplace trusts this workflow, see the README
+  marketplace:
+    if: startsWith(github.ref, 'refs/tags/v') && vars.MARKETPLACE == 'true'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v5
+        with:
+          name: extension
+      - run: npx --yes @vscode/vsce@4 publish --oidc --packagePath float-explorer.vsix

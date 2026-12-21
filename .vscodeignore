@@ -1,0 +1,6 @@
+# What the packaged extension does not need
+.github/**
+.gitattributes
+.gitignore
+devicons/build.*
+devicons/dump.lua
