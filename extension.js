@@ -19,7 +19,7 @@ const previewJs = media('preview.js');
 const quickJs = media('quick.js');
 
 const expanded = new Set(); // expanded folder URIs, kept between openings
-const closedSections = new Set(['editors']);
+const closedSections = new Set(); // roots of a workspace with several folders
 let showHidden = true;
 // Where the tree is shown: { webview, close }
 let popup; // while it is open
@@ -67,18 +67,6 @@ async function listFolder(uri, parent, depth, sizes) {
   return rows.flat();
 }
 
-function openEditors() {
-  const uris = new Map();
-  for (const tab of vscode.window.tabGroups.all.flatMap((group) => group.tabs)) {
-    if (tab.input instanceof vscode.TabInputText) uris.set(tab.input.uri.toString(), tab);
-  }
-  return [...uris].map(([id, tab]) => {
-    const name = vscode.workspace.asRelativePath(tab.input.uri);
-    const icon = iconFor(name.split('/').pop(), false, false);
-    return { id: `editor:${id}`, parent: 'editors', kind: 'file', name, icon, modified: tab.isDirty, depth: 1 };
-  });
-}
-
 // Line height and letter spacing of the editor in pixels. VS Code only gives webviews its font
 function metrics() {
   const { fontSize, lineHeight, letterSpacing } = vscode.workspace.getConfiguration('editor');
@@ -87,21 +75,22 @@ function metrics() {
 }
 
 // The rows to show, and the id of the row to put the cursor on. Each icon is sent once.
-// Only the popup has room for file sizes
+// Only the popup has room for file sizes. A single folder has no row of its own: its name is in the title
 async function buildState(cursor, sizes = false) {
-  const editorsOpen = !closedSections.has('editors');
-  const rows = [{ id: 'editors', kind: 'section', name: 'OPEN EDITORS', open: editorsOpen, depth: 0 }];
-  if (editorsOpen) rows.push(...openEditors());
-  for (const { uri, name } of roots()) {
+  const rows = [];
+  const all = roots();
+  for (const { uri, name } of all) {
     const id = `root:${uri}`;
     const open = !closedSections.has(id);
-    rows.push({ id, kind: 'section', name: 'PROJECT', detail: name, open, depth: 0 });
+    if (all.length > 1) rows.push({ id, kind: 'section', name, open, depth: 0 });
     if (open) rows.push(...(await listFolder(uri, id, 1, sizes)));
   }
   const icons = [...new Set(rows.map((row) => row.icon).filter(Boolean))];
   for (const row of rows) row.icon = icons.indexOf(row.icon);
-  return { rows, icons, cursor, ...metrics() };
+  return { rows, icons, cursor, root: all[0] && `root:${all[0].uri}`, ...metrics() };
 }
+
+const projectName = () => vscode.workspace.name || roots()[0]?.name || 'Explorer';
 
 // Expand the folders from the project root down to this file or folder
 function reveal(uri) {
@@ -116,7 +105,7 @@ function reveal(uri) {
 }
 
 async function openFile(target, id, how) {
-  const uri = vscode.Uri.parse(id.replace(/^editor:/, ''), true);
+  const uri = vscode.Uri.parse(id, true);
   let { viewColumn } = source;
   if (target === side) {
     viewColumn = quick ? quick.viewColumn : vscode.window.tabGroups.activeTabGroup.viewColumn;
@@ -182,8 +171,7 @@ function showPreview(target, id) {
   const cancelled = () => target.request !== request || (screen !== quick && screen !== popup);
   if (!screen) return;
   const show = (data) => screen.webview.postMessage({ preview: data });
-  if (id === 'editors') return show({ note: '' });
-  return preview(vscode.Uri.parse(id.replace(/^(editor|root):/, ''), true), show, cancelled);
+  return preview(vscode.Uri.parse(id.replace(/^root:/, ''), true), show, cancelled);
 }
 
 async function onMessage(target, message) {
@@ -281,7 +269,7 @@ async function toggle() {
   source = { viewColumn: group.viewColumn, uri: group.activeTab?.input?.uri };
   if (source.uri) reveal(source.uri);
   firstState = buildState(source.uri?.toString(), true);
-  const uri = vscode.Uri.from({ scheme: 'float-explorer', path: '/Explorer' });
+  const uri = vscode.Uri.from({ scheme: 'float-explorer', path: `/${projectName()}` });
   return vscode.commands.executeCommand('_workbench.openWith', uri, VIEW_TYPE, [MODAL_GROUP, {}]);
 }
 
@@ -342,7 +330,25 @@ function sideState(force) {
 }
 
 async function refreshSide(force) {
-  if (side?.view.visible) side.webview.postMessage(await sideState(force));
+  if (!side?.view.visible) return;
+  side.webview.postMessage(await sideState(force));
+  showTitle();
+}
+
+// The buttons on the title of the sidebar
+const titleCommands = {
+  newFile: () => sideKey('a'),
+  newFolder: () => sideKey('A'),
+  refresh: () => sideKey('R'),
+  async collapse() {
+    expanded.clear();
+    side?.webview.postMessage(await buildState());
+  },
+};
+
+async function sideKey(key) {
+  await vscode.commands.executeCommand(`${SIDE_VIEW}.focus`);
+  side?.webview.postMessage({ key });
 }
 
 const sideProvider = {
@@ -363,20 +369,34 @@ const sideProvider = {
 
 const toggleSide = () => (side?.view.visible ? side.close() : vscode.commands.executeCommand(`${SIDE_VIEW}.focus`));
 
-// Hide the title of the sidebar while it shows the tree, and make its space as high as the editor tabs, so
-// that the first rows are level. VS Code has no setting for it: this is the same trick as in lua/tabs.lua,
-// a text decoration that is never used, with the rule nested in it
-function hideSideTitle() {
+// The title of the sidebar shows the name of the project, as VS Code's explorer does, and is as high as the
+// editor tabs, so that the first rows are level. VS Code has no API for either: this is the same trick as in
+// lua/tabs.lua, a text decoration that is never used, with the rules nested in it
+let titleStyle;
+let titleName;
+function showTitle() {
+  const name = projectName();
+  if (name === titleName) return;
+  titleName = name;
+  titleStyle?.dispose();
   const compact = vscode.workspace.getConfiguration('window').get('density.editorTabHeight') === 'compact';
   const title = '.part.sidebar:has(> .content > [id="workbench.view.extension.floatExplorerSide"]) > .title';
-  const css = `visibility: hidden;${compact ? ' height: 29px !important;' : ''}`;
-  return vscode.window.createTextEditorDecorationType({ textDecoration: `none; ${title}:not(&, #none) { ${css} }` });
+  const label = `${title} > .title-label h2`;
+  const rules = [
+    compact ? `${title}:not(&, #none) { height: 29px !important; }` : '',
+    `${label}:not(&, #none) { font-size: 0; }`,
+    `${label}:not(&, #none)::after { content: ${JSON.stringify(name)}; font-size: 11px; font-weight: 700; }`,
+  ];
+  titleStyle = vscode.window.createTextEditorDecorationType({ textDecoration: `none; ${rules.join(' ')}` });
 }
 
 exports.activate = (context) => {
   settings = context.globalState;
+  showTitle();
   context.subscriptions.push(
-    hideSideTitle(),
+    { dispose: () => titleStyle?.dispose() },
+    ...Object.entries(titleCommands).map(([name, run]) => vscode.commands.registerCommand(`floatExplorer.${name}`, run)),
+    vscode.workspace.onDidChangeWorkspaceFolders(() => refreshSide()),
     vscode.commands.registerCommand('floatExplorer.toggle', toggle),
     vscode.commands.registerCommand('floatExplorer.toggleSide', toggleSide),
     vscode.window.registerCustomEditorProvider(VIEW_TYPE, provider),

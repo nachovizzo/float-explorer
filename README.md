@@ -58,8 +58,8 @@ Drag the line between the tree and the preview to resize them, double-click it t
 ## Limits
 
 VS Code has no public API for some of this, so an update of VS Code can break it: the popup is the modal editor that
-Settings opens in, the colors of the preview come from VS Code's own copy of its TextMate library, and the title of the
-sidebar is hidden with CSS.
+Settings opens in, the colors of the preview come from VS Code's own copy of its TextMate library, and the project name in the
+title of the sidebar is put there with CSS.
 
 ## Develop
 

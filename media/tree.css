@@ -31,7 +31,6 @@ main { flex: 1; display: flex; min-height: 0; }
 .glyph { font-family: 'theme-icons'; font-size: 15px; }
 .name { flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; }
 .dir .name { color: var(--vscode-terminal-ansiCyan); }
-.detail { color: var(--vscode-terminal-ansiGreen); }
 .size { color: var(--vscode-terminal-ansiMagenta); margin-left: auto; padding-left: 2ch; flex: none; }
 .note .name, .link .name { opacity: 0.7; font-style: italic; }
 .match { background: var(--vscode-editor-findMatchHighlightBackground); }

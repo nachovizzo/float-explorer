@@ -9,6 +9,7 @@ const input = document.getElementById('input');
 const messageBar = document.getElementById('message');
 
 let rows = [];
+let root; // id of the first folder of the project
 let icons = [];
 let cursor = 0;
 let query = '';
@@ -25,8 +26,8 @@ const send = (type, data) => {
   vscode.postMessage({ type, id: rows[cursor]?.id, ...data });
 };
 const foldable = (row) => row?.kind === 'dir' || row?.kind === 'section';
-// Rows that can be renamed or deleted: not the sections or the open editors
-const editable = (row) => row && (row.kind === 'dir' || row.kind === 'file') && row.parent !== 'editors';
+// Rows that can be renamed or deleted: not the roots
+const editable = (row) => row && (row.kind === 'dir' || row.kind === 'file');
 const matches = (row) => query && row.name.toLowerCase().includes(query.toLowerCase());
 
 // ---- Rendering
@@ -73,8 +74,7 @@ function render() {
     element.setAttribute('role', 'treeitem');
     element.setAttribute('aria-selected', String(index === cursor));
     if (foldable(row)) element.setAttribute('aria-expanded', String(row.open));
-    const name = span(`name${matches(row) ? ' match' : ''}`, row.name + (row.modified ? ' [+]' : ''));
-    if (row.detail) name.append(' (', span('detail', row.detail), ')');
+    const name = span(`name${matches(row) ? ' match' : ''}`, row.name);
     const section = row.kind === 'section';
     element.append(span('bar', section ? (row.open ? '▾' : '▸') : ''), ...lines[index].map((line) => span(`indent ${line}`)));
     if (!section) element.append(iconOf(row));
@@ -175,7 +175,7 @@ function togglePreview() {
 function show(state) {
   busy = false;
   const id = state.cursor ?? rows[cursor]?.id;
-  ({ rows, icons } = state);
+  ({ rows, icons, root } = state);
   document.body.style.setProperty('--line-height', `${state.lineHeight}px`);
   document.body.style.setProperty('--letter-spacing', `${state.letterSpacing}px`);
   const index = rows.findIndex((row) => row.id === id);
@@ -247,8 +247,8 @@ function search() {
 // New files go into the folder under the cursor if it is open, or else next to the cursor
 function create(suffix) {
   const row = rows[cursor];
-  const folder = foldable(row) && row.open ? row.id : row?.parent;
-  if (!folder || folder === 'editors') return;
+  const folder = (foldable(row) && row.open ? row.id : row?.parent) || root;
+  if (!folder) return;
   ask(suffix ? 'New folder: ' : 'New file (end with / for a folder): ', '', {
     onDone: (value) => { if (value?.trim()) send('create', { folder, name: value.trim().replace(/\/+$/, '/') + (value.trim().endsWith('/') ? '' : suffix) }); },
   });

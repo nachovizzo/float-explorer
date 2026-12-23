@@ -39,6 +39,26 @@
       {
         "command": "floatExplorer.toggleSide",
         "title": "Toggle File Explorer on the Left"
+      },
+      {
+        "command": "floatExplorer.newFile",
+        "title": "New File...",
+        "icon": "$(new-file)"
+      },
+      {
+        "command": "floatExplorer.newFolder",
+        "title": "New Folder...",
+        "icon": "$(new-folder)"
+      },
+      {
+        "command": "floatExplorer.refresh",
+        "title": "Refresh Explorer",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "floatExplorer.collapse",
+        "title": "Collapse Folders in Explorer",
+        "icon": "$(collapse-all)"
       }
     ],
     "customEditors": [
@@ -85,6 +105,48 @@
           "type": "webview",
           "id": "floatExplorer.side",
           "name": "Float Explorer"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "floatExplorer.newFile",
+          "when": "view == floatExplorer.side",
+          "group": "navigation@0"
+        },
+        {
+          "command": "floatExplorer.newFolder",
+          "when": "view == floatExplorer.side",
+          "group": "navigation@1"
+        },
+        {
+          "command": "floatExplorer.refresh",
+          "when": "view == floatExplorer.side",
+          "group": "navigation@2"
+        },
+        {
+          "command": "floatExplorer.collapse",
+          "when": "view == floatExplorer.side",
+          "group": "navigation@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "floatExplorer.newFile",
+          "when": "false"
+        },
+        {
+          "command": "floatExplorer.newFolder",
+          "when": "false"
+        },
+        {
+          "command": "floatExplorer.refresh",
+          "when": "false"
+        },
+        {
+          "command": "floatExplorer.collapse",
+          "when": "false"
         }
       ]
     }
