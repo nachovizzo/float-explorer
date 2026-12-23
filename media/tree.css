@@ -1,8 +1,8 @@
 html, body { height: 100%; margin: 0; padding: 0; overflow: hidden; }
-/* CursorLine, Cursor and Comment of xcodedark and xcodelight, as coc-explorer shows them in the terminal */
-body { --line: #2f3037; --cursor: #dfdfe0; --guide: #7f8c98; }
-body.vscode-light, body.vscode-high-contrast-light { --line: #ecf5ff; --cursor: #262626; --guide: #8a99a6; }
 body {
+  --line: var(--vscode-list-inactiveSelectionBackground, var(--vscode-list-hoverBackground));
+  --cursor: var(--vscode-editorCursor-foreground);
+  --guide: var(--vscode-descriptionForeground);
   display: flex;
   flex-direction: column;
   background: var(--vscode-editor-background);

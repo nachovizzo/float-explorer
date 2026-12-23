@@ -1,8 +1,17 @@
-# Float Explorer
+<h1><img src="images/icon.png" width="48" align="top" alt=""> Float Explorer</h1>
 
-A file tree for VS Code that works like coc-explorer in Vim: it opens in a centered popup or in the sidebar, everything
-has a key, and a preview shows files with the colors of the editor. It also brings the icons of mini.icons as a file
-icon theme.
+A file tree for VS Code with vim keys, in a centered popup or in the sidebar.
+
+![The popup, with the preview of a C++ file](images/popup.png)
+
+- **Popup or sidebar**, with one key to move between them
+- **Preview** of files, folders and images, with the colors of the editor
+- **Everything has a key**, as in coc-explorer: create, rename, delete, search, split
+- **Your color theme**, light or dark, and the icons of [mini.icons](https://github.com/nvim-mini/mini.icons)
+
+| Sidebar | Light theme |
+| ------- | ----------- |
+| ![The tree in the sidebar](images/sidebar.png) | ![The popup in a light theme](images/light.png) |
 
 ## Install
 
@@ -28,11 +37,11 @@ With [vscode-neovim](https://github.com/vscode-neovim/vscode-neovim), in its `in
 vim.keymap.set('n', '<leader><space>', function() require('vscode').action('floatExplorer.toggle') end)
 ```
 
-For the icons: **Preferences: File Icon Theme**, then **Mini Icons**. They have the colors of Xcode's high contrast
-themes.
+For the icons: **Preferences: File Icon Theme**, then **Mini Icons**.
 
-There are also five color themes, **Xcode Dark** and **Xcode Light**, each also in **High Contrast**, and **Xcode WWDC**, from
-[vim-colors-xcode](https://github.com/lunacookies/vim-colors-xcode).
+The color theme in the dark pictures is
+[Xcode Colors](https://marketplace.visualstudio.com/items?itemName=nachovizzo.xcode-colors). Until version 0.9.0 it was
+part of this extension.
 
 ## Keys
 
@@ -72,7 +81,7 @@ There is no build step. To try a change, package it and install the result:
 npx @vscode/vsce package --out float-explorer.vsix && code --install-extension float-explorer.vsix
 ```
 
-`mini-icons/build.sh` makes the icon theme again from newer icons, and `xcode-theme/build.sh` the color themes.
+`mini-icons/build.sh` makes the icon theme again from newer icons.
 
 ## Release
 

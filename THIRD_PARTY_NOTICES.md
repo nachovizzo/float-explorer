@@ -4,9 +4,8 @@
 
 - **[mini.icons](https://github.com/nvim-mini/mini.icons)**: which icon each file gets. MIT License,
   Copyright (c) 2021 Evgeni Chasnovski.
-- **[vim-colors-xcode](https://github.com/lunacookies/vim-colors-xcode)**: their colors, and
-  those of the color themes in `xcode-theme/`. ISC
-  License, Copyright (c) 2020, Luna Razzaghipour.
+- **[vim-colors-xcode](https://github.com/lunacookies/vim-colors-xcode)**: the colors of the icons. ISC License,
+  Copyright (c) 2020, Luna Razzaghipour.
 - **[Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) v3.4.0**, "Symbols Nerd Font": the glyphs. MIT License,
   Copyright (c) 2014 Ryan L McIntyre. The font here has only the glyphs that the theme uses, converted to WOFF.
 

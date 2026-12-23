@@ -4,4 +4,5 @@
 .gitignore
 mini-icons/build.*
 mini-icons/dump.lua
-xcode-theme/build.*
+images/**
+!images/icon.png

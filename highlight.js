@@ -51,7 +51,8 @@ function currentRules() {
   const id = workbench.get(automatic ? `preferred${light ? 'Light' : 'Dark'}ColorTheme` : 'colorTheme');
   const rules = [{ settings: { foreground: light ? '#000000' : '#ffffff', background: light ? '#ffffff' : '#000000' } }];
   for (const [folder, { themes = [] }] of contributions()) {
-    const theme = themes.find((t) => (t.id || t.label) === id);
+    // VS Code took "Default" out of the names of its own themes, and still accepts the old ones in the settings
+    const theme = themes.find((t) => [id, id.replace(/^Default /, '')].includes(t.id || t.label));
     if (!theme) continue;
     rules.push(...themeRules(path.join(folder, theme.path)).filter((rule) => rule.scope));
     break;
