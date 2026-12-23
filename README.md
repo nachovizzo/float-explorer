@@ -31,6 +31,9 @@ vim.keymap.set('n', '<leader><space>', function() require('vscode').action('floa
 For the icons: **Preferences: File Icon Theme**, then **Mini Icons**. They have the colors of Xcode's high contrast
 themes.
 
+There are also five color themes, **Xcode Dark** and **Xcode Light**, each also in **High Contrast**, and **Xcode WWDC**, from
+[vim-colors-xcode](https://github.com/lunacookies/vim-colors-xcode).
+
 ## Keys
 
 | Key                 | What it does                                                  |
@@ -69,7 +72,7 @@ There is no build step. To try a change, package it and install the result:
 npx @vscode/vsce package --out float-explorer.vsix && code --install-extension float-explorer.vsix
 ```
 
-`mini-icons/build.sh` makes the icon theme again from newer icons.
+`mini-icons/build.sh` makes the icon theme again from newer icons, and `xcode-theme/build.sh` the color themes.
 
 ## Release
 

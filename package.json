@@ -2,7 +2,7 @@
   "name": "float-explorer",
   "displayName": "Float Explorer",
   "description": "File tree in a centered popup or the sidebar, with vim keys, and mini.icons as a file icon theme",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "publisher": "nachovizzo",
   "license": "MIT",
   "repository": {
@@ -81,6 +81,38 @@
           }
         ],
         "priority": "option"
+      }
+    ],
+    "themes": [
+      {
+        "id": "xcodedark",
+        "label": "Xcode Dark",
+        "uiTheme": "vs-dark",
+        "path": "./xcode-theme/xcodedark.json"
+      },
+      {
+        "id": "xcodedarkhc",
+        "label": "Xcode Dark High Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./xcode-theme/xcodedarkhc.json"
+      },
+      {
+        "id": "xcodelight",
+        "label": "Xcode Light",
+        "uiTheme": "vs",
+        "path": "./xcode-theme/xcodelight.json"
+      },
+      {
+        "id": "xcodelighthc",
+        "label": "Xcode Light High Contrast",
+        "uiTheme": "vs",
+        "path": "./xcode-theme/xcodelighthc.json"
+      },
+      {
+        "id": "xcodewwdc",
+        "label": "Xcode WWDC",
+        "uiTheme": "vs-dark",
+        "path": "./xcode-theme/xcodewwdc.json"
       }
     ],
     "iconThemes": [

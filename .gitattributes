@@ -1,2 +1,4 @@
 # Made by mini-icons/build.sh
 mini-icons/theme.json linguist-generated -diff
+# Made by xcode-theme/build.sh
+xcode-theme/*.json linguist-generated -diff
