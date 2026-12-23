@@ -1,8 +1,8 @@
 # Float Explorer
 
 A file tree for VS Code that works like coc-explorer in Vim: it opens in a centered popup or in the sidebar, everything
-has a key, and a preview shows files with the colors of the editor. It also brings the icons of nvim-web-devicons as a
-file icon theme.
+has a key, and a preview shows files with the colors of the editor. It also brings the icons of mini.icons as a file
+icon theme.
 
 ## Install
 
@@ -28,7 +28,8 @@ With [vscode-neovim](https://github.com/vscode-neovim/vscode-neovim), in its `in
 vim.keymap.set('n', '<leader><space>', function() require('vscode').action('floatExplorer.toggle') end)
 ```
 
-For the icons: **Preferences: File Icon Theme**, then **Nvim Web Devicons**.
+For the icons: **Preferences: File Icon Theme**, then **Mini Icons**. They have the colors of Xcode's high contrast
+themes.
 
 ## Keys
 
@@ -68,7 +69,7 @@ There is no build step. To try a change, package it and install the result:
 npx @vscode/vsce package --out float-explorer.vsix && code --install-extension float-explorer.vsix
 ```
 
-`devicons/build.sh` makes the icon theme again from newer icons.
+`mini-icons/build.sh` makes the icon theme again from newer icons.
 
 ## Release
 

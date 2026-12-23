@@ -2,5 +2,5 @@
 .github/**
 .gitattributes
 .gitignore
-devicons/build.*
-devicons/dump.lua
+mini-icons/build.*
+mini-icons/dump.lua

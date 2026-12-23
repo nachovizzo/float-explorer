@@ -1,0 +1,7627 @@
+{
+ "fonts": [
+  {
+   "id": "mini-icons",
+   "src": [
+    {
+     "path": "./icons.woff",
+     "format": "woff"
+    }
+   ],
+   "weight": "normal",
+   "style": "normal",
+   "size": "110%"
+  }
+ ],
+ "hidesExplorerArrows": true,
+ "iconDefinitions": {
+  "_f0214_text": {
+   "fontCharacter": "\\f0214"
+  },
+  "_f024b_cda1ff": {
+   "fontCharacter": "\\f024b",
+   "fontColor": "#cda1ff"
+  },
+  "_f0770_cda1ff": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#cda1ff"
+  },
+  "_f0aba_a6dbff": {
+   "fontCharacter": "\\f0aba",
+   "fontColor": "#a6dbff"
+  },
+  "_f107f_a6dbff": {
+   "fontCharacter": "\\f107f",
+   "fontColor": "#a6dbff"
+  },
+  "_e5fb_fce094": {
+   "fontCharacter": "\\e5fb",
+   "fontColor": "#fce094"
+  },
+  "_e5fd_cda1ff": {
+   "fontCharacter": "\\e5fd",
+   "fontColor": "#cda1ff"
+  },
+  "_f024c_a6dbff": {
+   "fontCharacter": "\\f024c",
+   "fontColor": "#a6dbff"
+  },
+  "_f024b_b3f6c0": {
+   "fontCharacter": "\\f024b",
+   "fontColor": "#b3f6c0"
+  },
+  "_f024c_fce094": {
+   "fontCharacter": "\\f024c",
+   "fontColor": "#fce094"
+  },
+  "_f19fa_fce094": {
+   "fontCharacter": "\\f19fa",
+   "fontColor": "#fce094"
+  },
+  "_f069d_fce094": {
+   "fontCharacter": "\\f069d",
+   "fontColor": "#fce094"
+  },
+  "_f19f6_fce094": {
+   "fontCharacter": "\\f19f6",
+   "fontColor": "#fce094"
+  },
+  "_f024d_fce094": {
+   "fontCharacter": "\\f024d",
+   "fontColor": "#fce094"
+  },
+  "_f10ea_fce094": {
+   "fontCharacter": "\\f10ea",
+   "fontColor": "#fce094"
+  },
+  "_f0c82_fce094": {
+   "fontCharacter": "\\f0c82",
+   "fontColor": "#fce094"
+  },
+  "_f1359_fce094": {
+   "fontCharacter": "\\f1359",
+   "fontColor": "#fce094"
+  },
+  "_f0870_fce094": {
+   "fontCharacter": "\\f0870",
+   "fontColor": "#fce094"
+  },
+  "_f024f_fce094": {
+   "fontCharacter": "\\f024f",
+   "fontColor": "#fce094"
+  },
+  "_f08de_fce094": {
+   "fontCharacter": "\\f08de",
+   "fontColor": "#fce094"
+  },
+  "_f19f0_fce094": {
+   "fontCharacter": "\\f19f0",
+   "fontColor": "#fce094"
+  },
+  "_f19fc_fce094": {
+   "fontCharacter": "\\f19fc",
+   "fontColor": "#fce094"
+  },
+  "_f12e3_fce094": {
+   "fontCharacter": "\\f12e3",
+   "fontColor": "#fce094"
+  },
+  "_f19f4_fce094": {
+   "fontCharacter": "\\f19f4",
+   "fontColor": "#fce094"
+  },
+  "_f178a_fce094": {
+   "fontCharacter": "\\f178a",
+   "fontColor": "#fce094"
+  },
+  "_f0253_fce094": {
+   "fontCharacter": "\\f0253",
+   "fontColor": "#fce094"
+  },
+  "_f107d_b3f6c0": {
+   "fontCharacter": "\\f107d",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0d0b_fce094": {
+   "fontCharacter": "\\f0d0b",
+   "fontColor": "#fce094"
+  },
+  "_f19fc_text": {
+   "fontCharacter": "\\f19fc"
+  },
+  "_f10b7_cda1ff": {
+   "fontCharacter": "\\f10b7",
+   "fontColor": "#cda1ff"
+  },
+  "_f107f_fce094": {
+   "fontCharacter": "\\f107f",
+   "fontColor": "#fce094"
+  },
+  "_f10b5_fce094": {
+   "fontCharacter": "\\f10b5",
+   "fontColor": "#fce094"
+  },
+  "_f024b_8cf8f7": {
+   "fontCharacter": "\\f024b",
+   "fontColor": "#8cf8f7"
+  },
+  "_f069d_ffc0b9": {
+   "fontCharacter": "\\f069d",
+   "fontColor": "#ffc0b9"
+  },
+  "_e5fa_b3f6c0": {
+   "fontCharacter": "\\e5fa",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0257_fce094": {
+   "fontCharacter": "\\f0257",
+   "fontColor": "#fce094"
+  },
+  "_f08ac_fce094": {
+   "fontCharacter": "\\f08ac",
+   "fontColor": "#fce094"
+  },
+  "_f0dcc_fce094": {
+   "fontCharacter": "\\f0dcc",
+   "fontColor": "#fce094"
+  },
+  "_f107d_fce094": {
+   "fontCharacter": "\\f107d",
+   "fontColor": "#fce094"
+  },
+  "_f0d09_cda1ff": {
+   "fontCharacter": "\\f0d09",
+   "fontColor": "#cda1ff"
+  },
+  "_f178a_8cf8f7": {
+   "fontCharacter": "\\f178a",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0aba_fce094": {
+   "fontCharacter": "\\f0aba",
+   "fontColor": "#fce094"
+  },
+  "_f0770_a6dbff": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#a6dbff"
+  },
+  "_f0770_fce094": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#fce094"
+  },
+  "_f0770_b3f6c0": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0770_text": {
+   "fontCharacter": "\\f0770"
+  },
+  "_f0770_8cf8f7": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0770_ffc0b9": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0493_ffc0b9": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#ffc0b9"
+  },
+  "_f05b7_fce094": {
+   "fontCharacter": "\\f05b7",
+   "fontColor": "#fce094"
+  },
+  "_f07d4_8cf8f7": {
+   "fontCharacter": "\\f07d4",
+   "fontColor": "#8cf8f7"
+  },
+  "_f030c_fce094": {
+   "fontCharacter": "\\f030c",
+   "fontColor": "#fce094"
+  },
+  "_f0493_8cf8f7": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0493_a6dbff": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#a6dbff"
+  },
+  "_e691_text": {
+   "fontCharacter": "\\e691"
+  },
+  "_f0bc2_cda1ff": {
+   "fontCharacter": "\\f0bc2",
+   "fontColor": "#cda1ff"
+  },
+  "_f08c7_8cf8f7": {
+   "fontCharacter": "\\f08c7",
+   "fontColor": "#8cf8f7"
+  },
+  "_f01ee_ffc0b9": {
+   "fontCharacter": "\\f01ee",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0493_cda1ff": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#cda1ff"
+  },
+  "_f0626_fce094": {
+   "fontCharacter": "\\f0626",
+   "fontColor": "#fce094"
+  },
+  "_f0493_b3f6c0": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#b3f6c0"
+  },
+  "_e6b2_fce094": {
+   "fontCharacter": "\\e6b2",
+   "fontColor": "#fce094"
+  },
+  "_f031e_fce094": {
+   "fontCharacter": "\\f031e",
+   "fontColor": "#fce094"
+  },
+  "_f08b1_cda1ff": {
+   "fontCharacter": "\\f08b1",
+   "fontColor": "#cda1ff"
+  },
+  "_f0493_text": {
+   "fontCharacter": "\\f0493"
+  },
+  "_e6a8_cda1ff": {
+   "fontCharacter": "\\e6a8",
+   "fontColor": "#cda1ff"
+  },
+  "_f0672_cda1ff": {
+   "fontCharacter": "\\f0672",
+   "fontColor": "#cda1ff"
+  },
+  "_f023a_text": {
+   "fontCharacter": "\\f023a"
+  },
+  "_f0493_fce094": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#fce094"
+  },
+  "_f0af1_ffc0b9": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0868_fce094": {
+   "fontCharacter": "\\f0868",
+   "fontColor": "#fce094"
+  },
+  "_e652_text": {
+   "fontCharacter": "\\e652"
+  },
+  "_e6b0_text": {
+   "fontCharacter": "\\e6b0"
+  },
+  "_e7c5_b3f6c0": {
+   "fontCharacter": "\\e7c5",
+   "fontColor": "#b3f6c0"
+  },
+  "_e6af_fce094": {
+   "fontCharacter": "\\e6af",
+   "fontColor": "#fce094"
+  },
+  "_f02a2_fce094": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#fce094"
+  },
+  "_f02a2_cda1ff": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#cda1ff"
+  },
+  "_f02a2_ffc0b9": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0ba0_fce094": {
+   "fontCharacter": "\\f0ba0",
+   "fontColor": "#fce094"
+  },
+  "_e67e_cda1ff": {
+   "fontCharacter": "\\e67e",
+   "fontColor": "#cda1ff"
+  },
+  "_f0e92_cda1ff": {
+   "fontCharacter": "\\f0e92",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af4_a6dbff": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#a6dbff"
+  },
+  "_f0627_text": {
+   "fontCharacter": "\\f0627"
+  },
+  "_f0af5_text": {
+   "fontCharacter": "\\f0af5"
+  },
+  "_f0276_b3f6c0": {
+   "fontCharacter": "\\f0276",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0d2d_ffc0b9": {
+   "fontCharacter": "\\f0d2d",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0320_fce094": {
+   "fontCharacter": "\\f0320",
+   "fontColor": "#fce094"
+  },
+  "_f0af9_fce094": {
+   "fontCharacter": "\\f0af9",
+   "fontColor": "#fce094"
+  },
+  "_f0afa_fce094": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#fce094"
+  },
+  "_f02a2_a6dbff": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#a6dbff"
+  },
+  "_f01bc_fce094": {
+   "fontCharacter": "\\f01bc",
+   "fontColor": "#fce094"
+  },
+  "_e67a_fce094": {
+   "fontCharacter": "\\e67a",
+   "fontColor": "#fce094"
+  },
+  "_f1978_8cf8f7": {
+   "fontCharacter": "\\f1978",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0afc_a6dbff": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#a6dbff"
+  },
+  "_e6b4_fce094": {
+   "fontCharacter": "\\e6b4",
+   "fontColor": "#fce094"
+  },
+  "_f01ee_8cf8f7": {
+   "fontCharacter": "\\f01ee",
+   "fontColor": "#8cf8f7"
+  },
+  "_f088c_cda1ff": {
+   "fontCharacter": "\\f088c",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b00_cda1ff": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#cda1ff"
+  },
+  "_f01bc_text": {
+   "fontCharacter": "\\f01bc"
+  },
+  "_f06d3_ffc0b9": {
+   "fontCharacter": "\\f06d3",
+   "fontColor": "#ffc0b9"
+  },
+  "_e691_cda1ff": {
+   "fontCharacter": "\\e691",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b01_ffc0b9": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#ffc0b9"
+  },
+  "_f031d_8cf8f7": {
+   "fontCharacter": "\\f031d",
+   "fontColor": "#8cf8f7"
+  },
+  "_e768_b3f6c0": {
+   "fontCharacter": "\\e768",
+   "fontColor": "#b3f6c0"
+  },
+  "_f06e6_cda1ff": {
+   "fontCharacter": "\\f06e6",
+   "fontColor": "#cda1ff"
+  },
+  "_e7c5_8cf8f7": {
+   "fontCharacter": "\\e7c5",
+   "fontColor": "#8cf8f7"
+  },
+  "_e8da_cda1ff": {
+   "fontCharacter": "\\e8da",
+   "fontColor": "#cda1ff"
+  },
+  "_e691_b3f6c0": {
+   "fontCharacter": "\\e691",
+   "fontColor": "#b3f6c0"
+  },
+  "_f1064_8cf8f7": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#8cf8f7"
+  },
+  "_f09aa_fce094": {
+   "fontCharacter": "\\f09aa",
+   "fontColor": "#fce094"
+  },
+  "_e63a_b3f6c0": {
+   "fontCharacter": "\\e63a",
+   "fontColor": "#b3f6c0"
+  },
+  "_f027b_8cf8f7": {
+   "fontCharacter": "\\f027b",
+   "fontColor": "#8cf8f7"
+  },
+  "_f1064_ffc0b9": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#ffc0b9"
+  },
+  "_f1064_fce094": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#fce094"
+  },
+  "_f073b_cda1ff": {
+   "fontCharacter": "\\f073b",
+   "fontColor": "#cda1ff"
+  },
+  "_f10f1_ffc0b9": {
+   "fontCharacter": "\\f10f1",
+   "fontColor": "#ffc0b9"
+  },
+  "_f02a2_b3f6c0": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0ebe_cda1ff": {
+   "fontCharacter": "\\f0ebe",
+   "fontColor": "#cda1ff"
+  },
+  "_f0868_8cf8f7": {
+   "fontCharacter": "\\f0868",
+   "fontColor": "#8cf8f7"
+  },
+  "_f05c0_fce094": {
+   "fontCharacter": "\\f05c0",
+   "fontColor": "#fce094"
+  },
+  "_f0af2_cda1ff": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#cda1ff"
+  },
+  "_f01c1_b3f6c0": {
+   "fontCharacter": "\\f01c1",
+   "fontColor": "#b3f6c0"
+  },
+  "_f1064_cda1ff": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#cda1ff"
+  },
+  "_e775_cda1ff": {
+   "fontCharacter": "\\e775",
+   "fontColor": "#cda1ff"
+  },
+  "_f1064_text": {
+   "fontCharacter": "\\f1064"
+  },
+  "_e60a_a6dbff": {
+   "fontCharacter": "\\e60a",
+   "fontColor": "#a6dbff"
+  },
+  "_f0320_cda1ff": {
+   "fontCharacter": "\\f0320",
+   "fontColor": "#cda1ff"
+  },
+  "_f0395_8cf8f7": {
+   "fontCharacter": "\\f0395",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0dd0_8cf8f7": {
+   "fontCharacter": "\\f0dd0",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0afd_8cf8f7": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#8cf8f7"
+  },
+  "_f4ed_fce094": {
+   "fontCharacter": "\\f4ed",
+   "fontColor": "#fce094"
+  },
+  "_f150e_b3f6c0": {
+   "fontCharacter": "\\f150e",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0756_cda1ff": {
+   "fontCharacter": "\\f0756",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b01_fce094": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#fce094"
+  },
+  "_f0aee_ffc0b9": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af0_8cf8f7": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#8cf8f7"
+  },
+  "_f00f5_ffc0b9": {
+   "fontCharacter": "\\f00f5",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0572_text": {
+   "fontCharacter": "\\f0572"
+  },
+  "_f0afa_b3f6c0": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#b3f6c0"
+  },
+  "_f148b_cda1ff": {
+   "fontCharacter": "\\f148b",
+   "fontColor": "#cda1ff"
+  },
+  "_f160e_cda1ff": {
+   "fontCharacter": "\\f160e",
+   "fontColor": "#cda1ff"
+  },
+  "_f0520_cda1ff": {
+   "fontCharacter": "\\f0520",
+   "fontColor": "#cda1ff"
+  },
+  "_e67a_b3f6c0": {
+   "fontCharacter": "\\e67a",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0207_cda1ff": {
+   "fontCharacter": "\\f0207",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af2_8cf8f7": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#8cf8f7"
+  },
+  "_f02ca_text": {
+   "fontCharacter": "\\f02ca"
+  },
+  "_f07d3_a6dbff": {
+   "fontCharacter": "\\f07d3",
+   "fontColor": "#a6dbff"
+  },
+  "_f07d3_cda1ff": {
+   "fontCharacter": "\\f07d3",
+   "fontColor": "#cda1ff"
+  },
+  "_f36f_b3f6c0": {
+   "fontCharacter": "\\f36f",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0af6_8cf8f7": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af9_cda1ff": {
+   "fontCharacter": "\\f0af9",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af4_ffc0b9": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0afa_text": {
+   "fontCharacter": "\\f0afa"
+  },
+  "_f0afa_8cf8f7": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#8cf8f7"
+  },
+  "_e62d_cda1ff": {
+   "fontCharacter": "\\e62d",
+   "fontColor": "#cda1ff"
+  },
+  "_f0aef_a6dbff": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#a6dbff"
+  },
+  "_f0afc_8cf8f7": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#8cf8f7"
+  },
+  "_f042a_ffc0b9": {
+   "fontCharacter": "\\f042a",
+   "fontColor": "#ffc0b9"
+  },
+  "_e7b1_ffc0b9": {
+   "fontCharacter": "\\e7b1",
+   "fontColor": "#ffc0b9"
+  },
+  "_f06a9_text": {
+   "fontCharacter": "\\f06a9"
+  },
+  "_f10dc_8cf8f7": {
+   "fontCharacter": "\\f10dc",
+   "fontColor": "#8cf8f7"
+  },
+  "_f04fb_b3f6c0": {
+   "fontCharacter": "\\f04fb",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0b03_cda1ff": {
+   "fontCharacter": "\\f0b03",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b00_a6dbff": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#a6dbff"
+  },
+  "_f022b_fce094": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#fce094"
+  },
+  "_f0af3_a6dbff": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#a6dbff"
+  },
+  "_f0b3d_ffc0b9": {
+   "fontCharacter": "\\f0b3d",
+   "fontColor": "#ffc0b9"
+  },
+  "_f05c4_8cf8f7": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b41_fce094": {
+   "fontCharacter": "\\f0b41",
+   "fontColor": "#fce094"
+  },
+  "_e637_cda1ff": {
+   "fontCharacter": "\\e637",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af9_a6dbff": {
+   "fontCharacter": "\\f0af9",
+   "fontColor": "#a6dbff"
+  },
+  "_f0671_8cf8f7": {
+   "fontCharacter": "\\f0671",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af1_text": {
+   "fontCharacter": "\\f0af1"
+  },
+  "_f156b_fce094": {
+   "fontCharacter": "\\f156b",
+   "fontColor": "#fce094"
+  },
+  "_f0af2_ffc0b9": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#ffc0b9"
+  },
+  "_f121a_cda1ff": {
+   "fontCharacter": "\\f121a",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af5_cda1ff": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af6_fce094": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#fce094"
+  },
+  "_f0af7_a6dbff": {
+   "fontCharacter": "\\f0af7",
+   "fontColor": "#a6dbff"
+  },
+  "_f0afa_a6dbff": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#a6dbff"
+  },
+  "_f0aff_a6dbff": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#a6dbff"
+  },
+  "_f0afc_cda1ff": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af0_cda1ff": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#cda1ff"
+  },
+  "_f07d4_cda1ff": {
+   "fontCharacter": "\\f07d4",
+   "fontColor": "#cda1ff"
+  },
+  "_f0354_cda1ff": {
+   "fontCharacter": "\\f0354",
+   "fontColor": "#cda1ff"
+  },
+  "_f07d4_b3f6c0": {
+   "fontCharacter": "\\f07d4",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0aff_b3f6c0": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0b5f_text": {
+   "fontCharacter": "\\f0b5f"
+  },
+  "_f02d8_fce094": {
+   "fontCharacter": "\\f02d8",
+   "fontColor": "#fce094"
+  },
+  "_e637_ffc0b9": {
+   "fontCharacter": "\\e637",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0223_fce094": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#fce094"
+  },
+  "_f0aee_fce094": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#fce094"
+  },
+  "_f0aee_b3f6c0": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#b3f6c0"
+  },
+  "_f075a_cda1ff": {
+   "fontCharacter": "\\f075a",
+   "fontColor": "#cda1ff"
+  },
+  "_f0aee_cda1ff": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#cda1ff"
+  },
+  "_f021a_ffc0b9": {
+   "fontCharacter": "\\f021a",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0afd_fce094": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#fce094"
+  },
+  "_f1077_cda1ff": {
+   "fontCharacter": "\\f1077",
+   "fontColor": "#cda1ff"
+  },
+  "_f076b_ffc0b9": {
+   "fontCharacter": "\\f076b",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0ab6_fce094": {
+   "fontCharacter": "\\f0ab6",
+   "fontColor": "#fce094"
+  },
+  "_e7b4_fce094": {
+   "fontCharacter": "\\e7b4",
+   "fontColor": "#fce094"
+  },
+  "_f0223_a6dbff": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#a6dbff"
+  },
+  "_f0af2_b3f6c0": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0035_fce094": {
+   "fontCharacter": "\\f0035",
+   "fontColor": "#fce094"
+  },
+  "_f0aee_8cf8f7": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0a16_fce094": {
+   "fontCharacter": "\\f0a16",
+   "fontColor": "#fce094"
+  },
+  "_e6b3_fce094": {
+   "fontCharacter": "\\e6b3",
+   "fontColor": "#fce094"
+  },
+  "_f0af0_ffc0b9": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0aee_a6dbff": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#a6dbff"
+  },
+  "_e69b_b3f6c0": {
+   "fontCharacter": "\\e69b",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0aee_text": {
+   "fontCharacter": "\\f0aee"
+  },
+  "_f022b_text": {
+   "fontCharacter": "\\f022b"
+  },
+  "_f0afb_8cf8f7": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0aef_cda1ff": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#cda1ff"
+  },
+  "_f02c4_8cf8f7": {
+   "fontCharacter": "\\f02c4",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0bc2_b3f6c0": {
+   "fontCharacter": "\\f0bc2",
+   "fontColor": "#b3f6c0"
+  },
+  "_f00eb_fce094": {
+   "fontCharacter": "\\f00eb",
+   "fontColor": "#fce094"
+  },
+  "_f06d6_ffc0b9": {
+   "fontCharacter": "\\f06d6",
+   "fontColor": "#ffc0b9"
+  },
+  "_f125f_fce094": {
+   "fontCharacter": "\\f125f",
+   "fontColor": "#fce094"
+  },
+  "_e63b_a6dbff": {
+   "fontCharacter": "\\e63b",
+   "fontColor": "#a6dbff"
+  },
+  "_e63b_cda1ff": {
+   "fontCharacter": "\\e63b",
+   "fontColor": "#cda1ff"
+  },
+  "_f0821_8cf8f7": {
+   "fontCharacter": "\\f0821",
+   "fontColor": "#8cf8f7"
+  },
+  "_f021f_b3f6c0": {
+   "fontCharacter": "\\f021f",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0afe_text": {
+   "fontCharacter": "\\f0afe"
+  },
+  "_f0aef_fce094": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#fce094"
+  },
+  "_f0fa1_fce094": {
+   "fontCharacter": "\\f0fa1",
+   "fontColor": "#fce094"
+  },
+  "_f0aef_b3f6c0": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#b3f6c0"
+  },
+  "_f05c4_fce094": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#fce094"
+  },
+  "_f0671_cda1ff": {
+   "fontCharacter": "\\f0671",
+   "fontColor": "#cda1ff"
+  },
+  "_f0c92_8cf8f7": {
+   "fontCharacter": "\\f0c92",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af0_fce094": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#fce094"
+  },
+  "_f031b_b3f6c0": {
+   "fontCharacter": "\\f031b",
+   "fontColor": "#b3f6c0"
+  },
+  "_f022b_ffc0b9": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#ffc0b9"
+  },
+  "_f133c_8cf8f7": {
+   "fontCharacter": "\\f133c",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0eeb_ffc0b9": {
+   "fontCharacter": "\\f0eeb",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0b00_text": {
+   "fontCharacter": "\\f0b00"
+  },
+  "_f0405_b3f6c0": {
+   "fontCharacter": "\\f0405",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0307_fce094": {
+   "fontCharacter": "\\f0307",
+   "fontColor": "#fce094"
+  },
+  "_f0d9e_fce094": {
+   "fontCharacter": "\\f0d9e",
+   "fontColor": "#fce094"
+  },
+  "_f0af0_a6dbff": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#a6dbff"
+  },
+  "_f0af0_b3f6c0": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0c92_b3f6c0": {
+   "fontCharacter": "\\f0c92",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0af7_cda1ff": {
+   "fontCharacter": "\\f0af7",
+   "fontColor": "#cda1ff"
+  },
+  "_f011a_fce094": {
+   "fontCharacter": "\\f011a",
+   "fontColor": "#fce094"
+  },
+  "_f0b03_a6dbff": {
+   "fontCharacter": "\\f0b03",
+   "fontColor": "#a6dbff"
+  },
+  "_f0b01_a6dbff": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#a6dbff"
+  },
+  "_f0af1_cda1ff": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#cda1ff"
+  },
+  "_f0198_8cf8f7": {
+   "fontCharacter": "\\f0198",
+   "fontColor": "#8cf8f7"
+  },
+  "_f07b8_fce094": {
+   "fontCharacter": "\\f07b8",
+   "fontColor": "#fce094"
+  },
+  "_f031d_fce094": {
+   "fontCharacter": "\\f031d",
+   "fontColor": "#fce094"
+  },
+  "_e62f_text": {
+   "fontCharacter": "\\e62f"
+  },
+  "_f031c_cda1ff": {
+   "fontCharacter": "\\f031c",
+   "fontColor": "#cda1ff"
+  },
+  "_e64a_b3f6c0": {
+   "fontCharacter": "\\e64a",
+   "fontColor": "#b3f6c0"
+  },
+  "_f06e4_cda1ff": {
+   "fontCharacter": "\\f06e4",
+   "fontColor": "#cda1ff"
+  },
+  "_f031f_cda1ff": {
+   "fontCharacter": "\\f031f",
+   "fontColor": "#cda1ff"
+  },
+  "_e64b_b3f6c0": {
+   "fontCharacter": "\\e64b",
+   "fontColor": "#b3f6c0"
+  },
+  "_f075a_fce094": {
+   "fontCharacter": "\\f075a",
+   "fontColor": "#fce094"
+  },
+  "_f0672_fce094": {
+   "fontCharacter": "\\f0672",
+   "fontColor": "#fce094"
+  },
+  "_e7af_b3f6c0": {
+   "fontCharacter": "\\e7af",
+   "fontColor": "#b3f6c0"
+  },
+  "_e798_8cf8f7": {
+   "fontCharacter": "\\e798",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af1_8cf8f7": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af1_a6dbff": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#a6dbff"
+  },
+  "_f0379_cda1ff": {
+   "fontCharacter": "\\f0379",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af1_fce094": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#fce094"
+  },
+  "_f03ea_fce094": {
+   "fontCharacter": "\\f03ea",
+   "fontColor": "#fce094"
+  },
+  "_f0993_ffc0b9": {
+   "fontCharacter": "\\f0993",
+   "fontColor": "#ffc0b9"
+  },
+  "_f1392_cda1ff": {
+   "fontCharacter": "\\f1392",
+   "fontColor": "#cda1ff"
+  },
+  "_f190a_ffc0b9": {
+   "fontCharacter": "\\f190a",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af1_b3f6c0": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0b00_8cf8f7": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af3_fce094": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#fce094"
+  },
+  "_f0af2_a6dbff": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#a6dbff"
+  },
+  "_e62d_fce094": {
+   "fontCharacter": "\\e62d",
+   "fontColor": "#fce094"
+  },
+  "_e62c_cda1ff": {
+   "fontCharacter": "\\e62c",
+   "fontColor": "#cda1ff"
+  },
+  "_e631_fce094": {
+   "fontCharacter": "\\e631",
+   "fontColor": "#fce094"
+  },
+  "_e7b4_ffc0b9": {
+   "fontCharacter": "\\e7b4",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0d2d_fce094": {
+   "fontCharacter": "\\f0d2d",
+   "fontColor": "#fce094"
+  },
+  "_f0af5_ffc0b9": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#ffc0b9"
+  },
+  "_f01bc_a6dbff": {
+   "fontCharacter": "\\f01bc",
+   "fontColor": "#a6dbff"
+  },
+  "_f05b3_ffc0b9": {
+   "fontCharacter": "\\f05b3",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af2_text": {
+   "fontCharacter": "\\f0af2"
+  },
+  "_e653_cda1ff": {
+   "fontCharacter": "\\e653",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af3_cda1ff": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#cda1ff"
+  },
+  "_f15c6_fce094": {
+   "fontCharacter": "\\f15c6",
+   "fontColor": "#fce094"
+  },
+  "_f0afd_cda1ff": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af3_b3f6c0": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0aff_text": {
+   "fontCharacter": "\\f0aff"
+  },
+  "_e7a7_8cf8f7": {
+   "fontCharacter": "\\e7a7",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0afd_ffc0b9": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#ffc0b9"
+  },
+  "_e65f_fce094": {
+   "fontCharacter": "\\e65f",
+   "fontColor": "#fce094"
+  },
+  "_f0af4_8cf8f7": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#8cf8f7"
+  },
+  "_e65f_cda1ff": {
+   "fontCharacter": "\\e65f",
+   "fontColor": "#cda1ff"
+  },
+  "_f0a81_cda1ff": {
+   "fontCharacter": "\\f0a81",
+   "fontColor": "#cda1ff"
+  },
+  "_f0d78_cda1ff": {
+   "fontCharacter": "\\f0d78",
+   "fontColor": "#cda1ff"
+  },
+  "_f0e44_ffc0b9": {
+   "fontCharacter": "\\f0e44",
+   "fontColor": "#ffc0b9"
+  },
+  "_f031e_ffc0b9": {
+   "fontCharacter": "\\f031e",
+   "fontColor": "#ffc0b9"
+  },
+  "_f09a5_cda1ff": {
+   "fontCharacter": "\\f09a5",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af4_text": {
+   "fontCharacter": "\\f0af4"
+  },
+  "_f0877_ffc0b9": {
+   "fontCharacter": "\\f0877",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af4_fce094": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#fce094"
+  },
+  "_f0af4_cda1ff": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#cda1ff"
+  },
+  "_f06e6_ffc0b9": {
+   "fontCharacter": "\\f06e6",
+   "fontColor": "#ffc0b9"
+  },
+  "_f1049_cda1ff": {
+   "fontCharacter": "\\f1049",
+   "fontColor": "#cda1ff"
+  },
+  "_f05c4_text": {
+   "fontCharacter": "\\f05c4"
+  },
+  "_f0174_text": {
+   "fontCharacter": "\\f0174"
+  },
+  "_f0af5_b3f6c0": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#b3f6c0"
+  },
+  "_f031e_b3f6c0": {
+   "fontCharacter": "\\f031e",
+   "fontColor": "#b3f6c0"
+  },
+  "_f035b_b3f6c0": {
+   "fontCharacter": "\\f035b",
+   "fontColor": "#b3f6c0"
+  },
+  "_e62d_ffc0b9": {
+   "fontCharacter": "\\e62d",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0626_b3f6c0": {
+   "fontCharacter": "\\f0626",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0128_ffc0b9": {
+   "fontCharacter": "\\f0128",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af5_fce094": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#fce094"
+  },
+  "_f0af5_a6dbff": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#a6dbff"
+  },
+  "_f0c92_cda1ff": {
+   "fontCharacter": "\\f0c92",
+   "fontColor": "#cda1ff"
+  },
+  "_f0337_fce094": {
+   "fontCharacter": "\\f0337",
+   "fontColor": "#fce094"
+  },
+  "_f04ce_fce094": {
+   "fontCharacter": "\\f04ce",
+   "fontColor": "#fce094"
+  },
+  "_f0afd_b3f6c0": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0afa_ffc0b9": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#ffc0b9"
+  },
+  "_f09fb_text": {
+   "fontCharacter": "\\f09fb"
+  },
+  "_f0af6_b3f6c0": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0af6_ffc0b9": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af6_text": {
+   "fontCharacter": "\\f0af6"
+  },
+  "_f0afd_text": {
+   "fontCharacter": "\\f0afd"
+  },
+  "_f0af6_cda1ff": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#cda1ff"
+  },
+  "_f13a6_fce094": {
+   "fontCharacter": "\\f13a6",
+   "fontColor": "#fce094"
+  },
+  "_f15c6_b3f6c0": {
+   "fontCharacter": "\\f15c6",
+   "fontColor": "#b3f6c0"
+  },
+  "_f34b_cda1ff": {
+   "fontCharacter": "\\f34b",
+   "fontColor": "#cda1ff"
+  },
+  "_e63a_ffc0b9": {
+   "fontCharacter": "\\e63a",
+   "fontColor": "#ffc0b9"
+  },
+  "_f082e_fce094": {
+   "fontCharacter": "\\f082e",
+   "fontColor": "#fce094"
+  },
+  "_f03d7_8cf8f7": {
+   "fontCharacter": "\\f03d7",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af6_a6dbff": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#a6dbff"
+  },
+  "_f0af7_text": {
+   "fontCharacter": "\\f0af7"
+  },
+  "_f0af7_fce094": {
+   "fontCharacter": "\\f0af7",
+   "fontColor": "#fce094"
+  },
+  "_f0b37_fce094": {
+   "fontCharacter": "\\f0b37",
+   "fontColor": "#fce094"
+  },
+  "_e66f_ffc0b9": {
+   "fontCharacter": "\\e66f",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0b37_ffc0b9": {
+   "fontCharacter": "\\f0b37",
+   "fontColor": "#ffc0b9"
+  },
+  "_f1a0e_fce094": {
+   "fontCharacter": "\\f1a0e",
+   "fontColor": "#fce094"
+  },
+  "_e624_cda1ff": {
+   "fontCharacter": "\\e624",
+   "fontColor": "#cda1ff"
+  },
+  "_f1ab9_8cf8f7": {
+   "fontCharacter": "\\f1ab9",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0225_fce094": {
+   "fontCharacter": "\\f0225",
+   "fontColor": "#fce094"
+  },
+  "_f0626_8cf8f7": {
+   "fontCharacter": "\\f0626",
+   "fontColor": "#8cf8f7"
+  },
+  "_e625_cda1ff": {
+   "fontCharacter": "\\e625",
+   "fontColor": "#cda1ff"
+  },
+  "_f0af8_fce094": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#fce094"
+  },
+  "_f0af8_text": {
+   "fontCharacter": "\\f0af8"
+  },
+  "_f0af8_b3f6c0": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0af8_ffc0b9": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0af8_cda1ff": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#cda1ff"
+  },
+  "_f1219_8cf8f7": {
+   "fontCharacter": "\\f1219",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af8_8cf8f7": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#8cf8f7"
+  },
+  "_f1617_b3f6c0": {
+   "fontCharacter": "\\f1617",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0176_fce094": {
+   "fontCharacter": "\\f0176",
+   "fontColor": "#fce094"
+  },
+  "_f0627_b3f6c0": {
+   "fontCharacter": "\\f0627",
+   "fontColor": "#b3f6c0"
+  },
+  "_f13a6_cda1ff": {
+   "fontCharacter": "\\f13a6",
+   "fontColor": "#cda1ff"
+  },
+  "_f0a82_fce094": {
+   "fontCharacter": "\\f0a82",
+   "fontColor": "#fce094"
+  },
+  "_e61f_cda1ff": {
+   "fontCharacter": "\\e61f",
+   "fontColor": "#cda1ff"
+  },
+  "_f0439_cda1ff": {
+   "fontCharacter": "\\f0439",
+   "fontColor": "#cda1ff"
+  },
+  "_e670_b3f6c0": {
+   "fontCharacter": "\\e670",
+   "fontColor": "#b3f6c0"
+  },
+  "_f00be_b3f6c0": {
+   "fontCharacter": "\\f00be",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0d08_text": {
+   "fontCharacter": "\\f0d08"
+  },
+  "_f0af9_text": {
+   "fontCharacter": "\\f0af9"
+  },
+  "_f08b1_b3f6c0": {
+   "fontCharacter": "\\f08b1",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0fc8_fce094": {
+   "fontCharacter": "\\f0fc8",
+   "fontColor": "#fce094"
+  },
+  "_f0cb8_fce094": {
+   "fontCharacter": "\\f0cb8",
+   "fontColor": "#fce094"
+  },
+  "_f0223_cda1ff": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#cda1ff"
+  },
+  "_f0afb_a6dbff": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#a6dbff"
+  },
+  "_f0354_text": {
+   "fontCharacter": "\\f0354"
+  },
+  "_f1322_text": {
+   "fontCharacter": "\\f1322"
+  },
+  "_f0afa_cda1ff": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#cda1ff"
+  },
+  "_e737_ffc0b9": {
+   "fontCharacter": "\\e737",
+   "fontColor": "#ffc0b9"
+  },
+  "_f022b_b3f6c0": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0238_ffc0b9": {
+   "fontCharacter": "\\f0238",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0f65_text": {
+   "fontCharacter": "\\f0f65"
+  },
+  "_f035b_cda1ff": {
+   "fontCharacter": "\\f035b",
+   "fontColor": "#cda1ff"
+  },
+  "_f022b_a6dbff": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#a6dbff"
+  },
+  "_f01be_8cf8f7": {
+   "fontCharacter": "\\f01be",
+   "fontColor": "#8cf8f7"
+  },
+  "_f022b_cda1ff": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#cda1ff"
+  },
+  "_f0c93_ffc0b9": {
+   "fontCharacter": "\\f0c93",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0b05_fce094": {
+   "fontCharacter": "\\f0b05",
+   "fontColor": "#fce094"
+  },
+  "_f15de_cda1ff": {
+   "fontCharacter": "\\f15de",
+   "fontColor": "#cda1ff"
+  },
+  "_f05ac_8cf8f7": {
+   "fontCharacter": "\\f05ac",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0afb_fce094": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#fce094"
+  },
+  "_f0628_cda1ff": {
+   "fontCharacter": "\\f0628",
+   "fontColor": "#cda1ff"
+  },
+  "_f0afb_cda1ff": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#cda1ff"
+  },
+  "_f0afb_ffc0b9": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0c13_b3f6c0": {
+   "fontCharacter": "\\f0c13",
+   "fontColor": "#b3f6c0"
+  },
+  "_e677_fce094": {
+   "fontCharacter": "\\e677",
+   "fontColor": "#fce094"
+  },
+  "_f0774_text": {
+   "fontCharacter": "\\f0774"
+  },
+  "_f1105_cda1ff": {
+   "fontCharacter": "\\f1105",
+   "fontColor": "#cda1ff"
+  },
+  "_e847_8cf8f7": {
+   "fontCharacter": "\\e847",
+   "fontColor": "#8cf8f7"
+  },
+  "_f1049_text": {
+   "fontCharacter": "\\f1049"
+  },
+  "_f1288_fce094": {
+   "fontCharacter": "\\f1288",
+   "fontColor": "#fce094"
+  },
+  "_f1049_b3f6c0": {
+   "fontCharacter": "\\f1049",
+   "fontColor": "#b3f6c0"
+  },
+  "_f483_text": {
+   "fontCharacter": "\\f483"
+  },
+  "_f01a7_text": {
+   "fontCharacter": "\\f01a7"
+  },
+  "_f1997_text": {
+   "fontCharacter": "\\f1997"
+  },
+  "_f0b94_8cf8f7": {
+   "fontCharacter": "\\f0b94",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0223_text": {
+   "fontCharacter": "\\f0223"
+  },
+  "_f0afc_fce094": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#fce094"
+  },
+  "_e633_a6dbff": {
+   "fontCharacter": "\\e633",
+   "fontColor": "#a6dbff"
+  },
+  "_f0582_cda1ff": {
+   "fontCharacter": "\\f0582",
+   "fontColor": "#cda1ff"
+  },
+  "_f1589_fce094": {
+   "fontCharacter": "\\f1589",
+   "fontColor": "#fce094"
+  },
+  "_f0354_fce094": {
+   "fontCharacter": "\\f0354",
+   "fontColor": "#fce094"
+  },
+  "_f01bc_ffc0b9": {
+   "fontCharacter": "\\f01bc",
+   "fontColor": "#ffc0b9"
+  },
+  "_e7a1_fce094": {
+   "fontCharacter": "\\e7a1",
+   "fontColor": "#fce094"
+  },
+  "_f0226_ffc0b9": {
+   "fontCharacter": "\\f0226",
+   "fontColor": "#ffc0b9"
+  },
+  "_e67e_8cf8f7": {
+   "fontCharacter": "\\e67e",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0e2d_cda1ff": {
+   "fontCharacter": "\\f0e2d",
+   "fontColor": "#cda1ff"
+  },
+  "_f05ca_cda1ff": {
+   "fontCharacter": "\\f05ca",
+   "fontColor": "#cda1ff"
+  },
+  "_f15bf_text": {
+   "fontCharacter": "\\f15bf"
+  },
+  "_e7b4_cda1ff": {
+   "fontCharacter": "\\e7b4",
+   "fontColor": "#cda1ff"
+  },
+  "_f1390_ffc0b9": {
+   "fontCharacter": "\\f1390",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0b00_ffc0b9": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#ffc0b9"
+  },
+  "_e684_8cf8f7": {
+   "fontCharacter": "\\e684",
+   "fontColor": "#8cf8f7"
+  },
+  "_f15ff_cda1ff": {
+   "fontCharacter": "\\f15ff",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b37_b3f6c0": {
+   "fontCharacter": "\\f0b37",
+   "fontColor": "#b3f6c0"
+  },
+  "_f1a0_ffc0b9": {
+   "fontCharacter": "\\f1a0",
+   "fontColor": "#ffc0b9"
+  },
+  "_f163b_fce094": {
+   "fontCharacter": "\\f163b",
+   "fontColor": "#fce094"
+  },
+  "_f0a0a_8cf8f7": {
+   "fontCharacter": "\\f0a0a",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0a0a_cda1ff": {
+   "fontCharacter": "\\f0a0a",
+   "fontColor": "#cda1ff"
+  },
+  "_e686_cda1ff": {
+   "fontCharacter": "\\e686",
+   "fontColor": "#cda1ff"
+  },
+  "_e630_text": {
+   "fontCharacter": "\\e630"
+  },
+  "_f0afe_cda1ff": {
+   "fontCharacter": "\\f0afe",
+   "fontColor": "#cda1ff"
+  },
+  "_f0417_cda1ff": {
+   "fontCharacter": "\\f0417",
+   "fontColor": "#cda1ff"
+  },
+  "_f01a6_text": {
+   "fontCharacter": "\\f01a6"
+  },
+  "_f05c4_b3f6c0": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0aff_fce094": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#fce094"
+  },
+  "_f006f_8cf8f7": {
+   "fontCharacter": "\\f006f",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0af0_text": {
+   "fontCharacter": "\\f0af0"
+  },
+  "_f0aff_cda1ff": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#cda1ff"
+  },
+  "_f06a9_fce094": {
+   "fontCharacter": "\\f06a9",
+   "fontColor": "#fce094"
+  },
+  "_f0627_ffc0b9": {
+   "fontCharacter": "\\f0627",
+   "fontColor": "#ffc0b9"
+  },
+  "_f15c6_cda1ff": {
+   "fontCharacter": "\\f15c6",
+   "fontColor": "#cda1ff"
+  },
+  "_f1617_a6dbff": {
+   "fontCharacter": "\\f1617",
+   "fontColor": "#a6dbff"
+  },
+  "_f05c4_ffc0b9": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#ffc0b9"
+  },
+  "_f1617_fce094": {
+   "fontCharacter": "\\f1617",
+   "fontColor": "#fce094"
+  },
+  "_f1087_text": {
+   "fontCharacter": "\\f1087"
+  },
+  "_f0284_fce094": {
+   "fontCharacter": "\\f0284",
+   "fontColor": "#fce094"
+  },
+  "_f069e_cda1ff": {
+   "fontCharacter": "\\f069e",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b00_fce094": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#fce094"
+  },
+  "_f0c50_cda1ff": {
+   "fontCharacter": "\\f0c50",
+   "fontColor": "#cda1ff"
+  },
+  "_f07ec_ffc0b9": {
+   "fontCharacter": "\\f07ec",
+   "fontColor": "#ffc0b9"
+  },
+  "_e737_fce094": {
+   "fontCharacter": "\\e737",
+   "fontColor": "#fce094"
+  },
+  "_f34e_fce094": {
+   "fontCharacter": "\\f34e",
+   "fontColor": "#fce094"
+  },
+  "_f0093_fce094": {
+   "fontCharacter": "\\f0093",
+   "fontColor": "#fce094"
+  },
+  "_f0b00_b3f6c0": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#b3f6c0"
+  },
+  "_f07e5_ffc0b9": {
+   "fontCharacter": "\\f07e5",
+   "fontColor": "#ffc0b9"
+  },
+  "_e6b0_fce094": {
+   "fontCharacter": "\\e6b0",
+   "fontColor": "#fce094"
+  },
+  "_f0232_fce094": {
+   "fontCharacter": "\\f0232",
+   "fontColor": "#fce094"
+  },
+  "_f06e5_fce094": {
+   "fontCharacter": "\\f06e5",
+   "fontColor": "#fce094"
+  },
+  "_f0610_8cf8f7": {
+   "fontCharacter": "\\f0610",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b01_cda1ff": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#cda1ff"
+  },
+  "_e637_text": {
+   "fontCharacter": "\\e637"
+  },
+  "_f0627_fce094": {
+   "fontCharacter": "\\f0627",
+   "fontColor": "#fce094"
+  },
+  "_f0223_ffc0b9": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#ffc0b9"
+  },
+  "_e656_cda1ff": {
+   "fontCharacter": "\\e656",
+   "fontColor": "#cda1ff"
+  },
+  "_f31a_8cf8f7": {
+   "fontCharacter": "\\f31a",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0d12_text": {
+   "fontCharacter": "\\f0d12"
+  },
+  "_e697_fce094": {
+   "fontCharacter": "\\e697",
+   "fontColor": "#fce094"
+  },
+  "_f0721_fce094": {
+   "fontCharacter": "\\f0721",
+   "fontColor": "#fce094"
+  },
+  "_f1a7c_cda1ff": {
+   "fontCharacter": "\\f1a7c",
+   "fontColor": "#cda1ff"
+  },
+  "_f050f_ffc0b9": {
+   "fontCharacter": "\\f050f",
+   "fontColor": "#ffc0b9"
+  },
+  "_f0b01_8cf8f7": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0a1b_8cf8f7": {
+   "fontCharacter": "\\f0a1b",
+   "fontColor": "#8cf8f7"
+  },
+  "_f05c4_a6dbff": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#a6dbff"
+  },
+  "_f0b01_text": {
+   "fontCharacter": "\\f0b01"
+  },
+  "_e69b_cda1ff": {
+   "fontCharacter": "\\e69b",
+   "fontColor": "#cda1ff"
+  },
+  "_f1062_8cf8f7": {
+   "fontCharacter": "\\f1062",
+   "fontColor": "#8cf8f7"
+  },
+  "_f1062_cda1ff": {
+   "fontCharacter": "\\f1062",
+   "fontColor": "#cda1ff"
+  },
+  "_f021f_fce094": {
+   "fontCharacter": "\\f021f",
+   "fontColor": "#fce094"
+  },
+  "_f011b_fce094": {
+   "fontCharacter": "\\f011b",
+   "fontColor": "#fce094"
+  },
+  "_f08b1_a6dbff": {
+   "fontCharacter": "\\f08b1",
+   "fontColor": "#a6dbff"
+  },
+  "_f0b01_b3f6c0": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0836_ffc0b9": {
+   "fontCharacter": "\\f0836",
+   "fontColor": "#ffc0b9"
+  },
+  "_e693_fce094": {
+   "fontCharacter": "\\e693",
+   "fontColor": "#fce094"
+  },
+  "_f0428_cda1ff": {
+   "fontCharacter": "\\f0428",
+   "fontColor": "#cda1ff"
+  },
+  "_f0531_b3f6c0": {
+   "fontCharacter": "\\f0531",
+   "fontColor": "#b3f6c0"
+  },
+  "_e65f_b3f6c0": {
+   "fontCharacter": "\\e65f",
+   "fontColor": "#b3f6c0"
+  },
+  "_f1049_fce094": {
+   "fontCharacter": "\\f1049",
+   "fontColor": "#fce094"
+  },
+  "_f18d6_b3f6c0": {
+   "fontCharacter": "\\f18d6",
+   "fontColor": "#b3f6c0"
+  },
+  "_f18d6_fce094": {
+   "fontCharacter": "\\f18d6",
+   "fontColor": "#fce094"
+  },
+  "_f18d6_text": {
+   "fontCharacter": "\\f18d6"
+  },
+  "_e64a_8cf8f7": {
+   "fontCharacter": "\\e64a",
+   "fontColor": "#8cf8f7"
+  },
+  "_e7ba_8cf8f7": {
+   "fontCharacter": "\\e7ba",
+   "fontColor": "#8cf8f7"
+  },
+  "_f016d_b3f6c0": {
+   "fontCharacter": "\\f016d",
+   "fontColor": "#b3f6c0"
+  },
+  "_f1180_cda1ff": {
+   "fontCharacter": "\\f1180",
+   "fontColor": "#cda1ff"
+  },
+  "_e61c_b3f6c0": {
+   "fontCharacter": "\\e61c",
+   "fontColor": "#b3f6c0"
+  },
+  "_f05c4_cda1ff": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b1b_cda1ff": {
+   "fontCharacter": "\\f0b1b",
+   "fontColor": "#cda1ff"
+  },
+  "_f0849_fce094": {
+   "fontCharacter": "\\f0849",
+   "fontColor": "#fce094"
+  },
+  "_f0b02_text": {
+   "fontCharacter": "\\f0b02"
+  },
+  "_f160e_fce094": {
+   "fontCharacter": "\\f160e",
+   "fontColor": "#fce094"
+  },
+  "_f0337_cda1ff": {
+   "fontCharacter": "\\f0337",
+   "fontColor": "#cda1ff"
+  },
+  "_f0ec7_cda1ff": {
+   "fontCharacter": "\\f0ec7",
+   "fontColor": "#cda1ff"
+  },
+  "_e6ac_8cf8f7": {
+   "fontCharacter": "\\e6ac",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b1d_cda1ff": {
+   "fontCharacter": "\\f0b1d",
+   "fontColor": "#cda1ff"
+  },
+  "_f108c_cda1ff": {
+   "fontCharacter": "\\f108c",
+   "fontColor": "#cda1ff"
+  },
+  "_f108c_fce094": {
+   "fontCharacter": "\\f108c",
+   "fontColor": "#fce094"
+  },
+  "_f108c_b3f6c0": {
+   "fontCharacter": "\\f108c",
+   "fontColor": "#b3f6c0"
+  },
+  "_e7c5_fce094": {
+   "fontCharacter": "\\e7c5",
+   "fontColor": "#fce094"
+  },
+  "_f0844_b3f6c0": {
+   "fontCharacter": "\\f0844",
+   "fontColor": "#b3f6c0"
+  },
+  "_e6a1_cda1ff": {
+   "fontCharacter": "\\e6a1",
+   "fontColor": "#cda1ff"
+  },
+  "_f0223_b3f6c0": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0bc2_8cf8f7": {
+   "fontCharacter": "\\f0bc2",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b04_text": {
+   "fontCharacter": "\\f0b04"
+  },
+  "_f021f_8cf8f7": {
+   "fontCharacter": "\\f021f",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b04_8cf8f7": {
+   "fontCharacter": "\\f0b04",
+   "fontColor": "#8cf8f7"
+  },
+  "_e6a1_a6dbff": {
+   "fontCharacter": "\\e6a1",
+   "fontColor": "#a6dbff"
+  },
+  "_f0b04_a6dbff": {
+   "fontCharacter": "\\f0b04",
+   "fontColor": "#a6dbff"
+  },
+  "_f0223_8cf8f7": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#8cf8f7"
+  },
+  "_f059f_b3f6c0": {
+   "fontCharacter": "\\f059f",
+   "fontColor": "#b3f6c0"
+  },
+  "_f022b_8cf8f7": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b03_8cf8f7": {
+   "fontCharacter": "\\f0b03",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b04_cda1ff": {
+   "fontCharacter": "\\f0b04",
+   "fontColor": "#cda1ff"
+  },
+  "_f138f_b3f6c0": {
+   "fontCharacter": "\\f138f",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0379_fce094": {
+   "fontCharacter": "\\f0379",
+   "fontColor": "#fce094"
+  },
+  "_f0379_b3f6c0": {
+   "fontCharacter": "\\f0379",
+   "fontColor": "#b3f6c0"
+  },
+  "_f05c0_cda1ff": {
+   "fontCharacter": "\\f05c0",
+   "fontColor": "#cda1ff"
+  },
+  "_e67e_ffc0b9": {
+   "fontCharacter": "\\e67e",
+   "fontColor": "#ffc0b9"
+  },
+  "_f05c0_b3f6c0": {
+   "fontCharacter": "\\f05c0",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0b06_fce094": {
+   "fontCharacter": "\\f0b06",
+   "fontColor": "#fce094"
+  },
+  "_f0b06_a6dbff": {
+   "fontCharacter": "\\f0b06",
+   "fontColor": "#a6dbff"
+  },
+  "_e6a9_fce094": {
+   "fontCharacter": "\\e6a9",
+   "fontColor": "#fce094"
+  },
+  "_f0b07_8cf8f7": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#8cf8f7"
+  },
+  "_f0b07_cda1ff": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#cda1ff"
+  },
+  "_f0b07_text": {
+   "fontCharacter": "\\f0b07"
+  },
+  "_f0b07_b3f6c0": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#b3f6c0"
+  },
+  "_f0b07_fce094": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#fce094"
+  },
+  "_f024b_703daa": {
+   "fontCharacter": "\\f024b",
+   "fontColor": "#703daa"
+  },
+  "_f0770_703daa": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#703daa"
+  },
+  "_f0aba_004c73": {
+   "fontCharacter": "\\f0aba",
+   "fontColor": "#004c73"
+  },
+  "_f107f_004c73": {
+   "fontCharacter": "\\f107f",
+   "fontColor": "#004c73"
+  },
+  "_e5fb_6b5300": {
+   "fontCharacter": "\\e5fb",
+   "fontColor": "#6b5300"
+  },
+  "_e5fd_703daa": {
+   "fontCharacter": "\\e5fd",
+   "fontColor": "#703daa"
+  },
+  "_f024c_004c73": {
+   "fontCharacter": "\\f024c",
+   "fontColor": "#004c73"
+  },
+  "_f024b_005523": {
+   "fontCharacter": "\\f024b",
+   "fontColor": "#005523"
+  },
+  "_f024c_6b5300": {
+   "fontCharacter": "\\f024c",
+   "fontColor": "#6b5300"
+  },
+  "_f19fa_6b5300": {
+   "fontCharacter": "\\f19fa",
+   "fontColor": "#6b5300"
+  },
+  "_f069d_6b5300": {
+   "fontCharacter": "\\f069d",
+   "fontColor": "#6b5300"
+  },
+  "_f19f6_6b5300": {
+   "fontCharacter": "\\f19f6",
+   "fontColor": "#6b5300"
+  },
+  "_f024d_6b5300": {
+   "fontCharacter": "\\f024d",
+   "fontColor": "#6b5300"
+  },
+  "_f10ea_6b5300": {
+   "fontCharacter": "\\f10ea",
+   "fontColor": "#6b5300"
+  },
+  "_f0c82_6b5300": {
+   "fontCharacter": "\\f0c82",
+   "fontColor": "#6b5300"
+  },
+  "_f1359_6b5300": {
+   "fontCharacter": "\\f1359",
+   "fontColor": "#6b5300"
+  },
+  "_f0870_6b5300": {
+   "fontCharacter": "\\f0870",
+   "fontColor": "#6b5300"
+  },
+  "_f024f_6b5300": {
+   "fontCharacter": "\\f024f",
+   "fontColor": "#6b5300"
+  },
+  "_f08de_6b5300": {
+   "fontCharacter": "\\f08de",
+   "fontColor": "#6b5300"
+  },
+  "_f19f0_6b5300": {
+   "fontCharacter": "\\f19f0",
+   "fontColor": "#6b5300"
+  },
+  "_f19fc_6b5300": {
+   "fontCharacter": "\\f19fc",
+   "fontColor": "#6b5300"
+  },
+  "_f12e3_6b5300": {
+   "fontCharacter": "\\f12e3",
+   "fontColor": "#6b5300"
+  },
+  "_f19f4_6b5300": {
+   "fontCharacter": "\\f19f4",
+   "fontColor": "#6b5300"
+  },
+  "_f178a_6b5300": {
+   "fontCharacter": "\\f178a",
+   "fontColor": "#6b5300"
+  },
+  "_f0253_6b5300": {
+   "fontCharacter": "\\f0253",
+   "fontColor": "#6b5300"
+  },
+  "_f107d_005523": {
+   "fontCharacter": "\\f107d",
+   "fontColor": "#005523"
+  },
+  "_f0d0b_6b5300": {
+   "fontCharacter": "\\f0d0b",
+   "fontColor": "#6b5300"
+  },
+  "_f10b7_703daa": {
+   "fontCharacter": "\\f10b7",
+   "fontColor": "#703daa"
+  },
+  "_f107f_6b5300": {
+   "fontCharacter": "\\f107f",
+   "fontColor": "#6b5300"
+  },
+  "_f10b5_6b5300": {
+   "fontCharacter": "\\f10b5",
+   "fontColor": "#6b5300"
+  },
+  "_f024b_007373": {
+   "fontCharacter": "\\f024b",
+   "fontColor": "#007373"
+  },
+  "_f069d_590008": {
+   "fontCharacter": "\\f069d",
+   "fontColor": "#590008"
+  },
+  "_e5fa_005523": {
+   "fontCharacter": "\\e5fa",
+   "fontColor": "#005523"
+  },
+  "_f0257_6b5300": {
+   "fontCharacter": "\\f0257",
+   "fontColor": "#6b5300"
+  },
+  "_f08ac_6b5300": {
+   "fontCharacter": "\\f08ac",
+   "fontColor": "#6b5300"
+  },
+  "_f0dcc_6b5300": {
+   "fontCharacter": "\\f0dcc",
+   "fontColor": "#6b5300"
+  },
+  "_f107d_6b5300": {
+   "fontCharacter": "\\f107d",
+   "fontColor": "#6b5300"
+  },
+  "_f0d09_703daa": {
+   "fontCharacter": "\\f0d09",
+   "fontColor": "#703daa"
+  },
+  "_f178a_007373": {
+   "fontCharacter": "\\f178a",
+   "fontColor": "#007373"
+  },
+  "_f0aba_6b5300": {
+   "fontCharacter": "\\f0aba",
+   "fontColor": "#6b5300"
+  },
+  "_f0770_004c73": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#004c73"
+  },
+  "_f0770_6b5300": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#6b5300"
+  },
+  "_f0770_005523": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#005523"
+  },
+  "_f0770_007373": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#007373"
+  },
+  "_f0770_590008": {
+   "fontCharacter": "\\f0770",
+   "fontColor": "#590008"
+  },
+  "_f0493_590008": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#590008"
+  },
+  "_f05b7_6b5300": {
+   "fontCharacter": "\\f05b7",
+   "fontColor": "#6b5300"
+  },
+  "_f07d4_007373": {
+   "fontCharacter": "\\f07d4",
+   "fontColor": "#007373"
+  },
+  "_f030c_6b5300": {
+   "fontCharacter": "\\f030c",
+   "fontColor": "#6b5300"
+  },
+  "_f0493_007373": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#007373"
+  },
+  "_f0493_004c73": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#004c73"
+  },
+  "_f0bc2_703daa": {
+   "fontCharacter": "\\f0bc2",
+   "fontColor": "#703daa"
+  },
+  "_f08c7_007373": {
+   "fontCharacter": "\\f08c7",
+   "fontColor": "#007373"
+  },
+  "_f01ee_590008": {
+   "fontCharacter": "\\f01ee",
+   "fontColor": "#590008"
+  },
+  "_f0493_703daa": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#703daa"
+  },
+  "_f0626_6b5300": {
+   "fontCharacter": "\\f0626",
+   "fontColor": "#6b5300"
+  },
+  "_f0493_005523": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#005523"
+  },
+  "_e6b2_6b5300": {
+   "fontCharacter": "\\e6b2",
+   "fontColor": "#6b5300"
+  },
+  "_f031e_6b5300": {
+   "fontCharacter": "\\f031e",
+   "fontColor": "#6b5300"
+  },
+  "_f08b1_703daa": {
+   "fontCharacter": "\\f08b1",
+   "fontColor": "#703daa"
+  },
+  "_e6a8_703daa": {
+   "fontCharacter": "\\e6a8",
+   "fontColor": "#703daa"
+  },
+  "_f0672_703daa": {
+   "fontCharacter": "\\f0672",
+   "fontColor": "#703daa"
+  },
+  "_f0493_6b5300": {
+   "fontCharacter": "\\f0493",
+   "fontColor": "#6b5300"
+  },
+  "_f0af1_590008": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#590008"
+  },
+  "_f0868_6b5300": {
+   "fontCharacter": "\\f0868",
+   "fontColor": "#6b5300"
+  },
+  "_e7c5_005523": {
+   "fontCharacter": "\\e7c5",
+   "fontColor": "#005523"
+  },
+  "_e6af_6b5300": {
+   "fontCharacter": "\\e6af",
+   "fontColor": "#6b5300"
+  },
+  "_f02a2_6b5300": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#6b5300"
+  },
+  "_f02a2_703daa": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#703daa"
+  },
+  "_f02a2_590008": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#590008"
+  },
+  "_f0ba0_6b5300": {
+   "fontCharacter": "\\f0ba0",
+   "fontColor": "#6b5300"
+  },
+  "_e67e_703daa": {
+   "fontCharacter": "\\e67e",
+   "fontColor": "#703daa"
+  },
+  "_f0e92_703daa": {
+   "fontCharacter": "\\f0e92",
+   "fontColor": "#703daa"
+  },
+  "_f0af4_004c73": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#004c73"
+  },
+  "_f0276_005523": {
+   "fontCharacter": "\\f0276",
+   "fontColor": "#005523"
+  },
+  "_f0d2d_590008": {
+   "fontCharacter": "\\f0d2d",
+   "fontColor": "#590008"
+  },
+  "_f0320_6b5300": {
+   "fontCharacter": "\\f0320",
+   "fontColor": "#6b5300"
+  },
+  "_f0af9_6b5300": {
+   "fontCharacter": "\\f0af9",
+   "fontColor": "#6b5300"
+  },
+  "_f0afa_6b5300": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#6b5300"
+  },
+  "_f02a2_004c73": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#004c73"
+  },
+  "_f01bc_6b5300": {
+   "fontCharacter": "\\f01bc",
+   "fontColor": "#6b5300"
+  },
+  "_e67a_6b5300": {
+   "fontCharacter": "\\e67a",
+   "fontColor": "#6b5300"
+  },
+  "_f1978_007373": {
+   "fontCharacter": "\\f1978",
+   "fontColor": "#007373"
+  },
+  "_f0afc_004c73": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#004c73"
+  },
+  "_e6b4_6b5300": {
+   "fontCharacter": "\\e6b4",
+   "fontColor": "#6b5300"
+  },
+  "_f01ee_007373": {
+   "fontCharacter": "\\f01ee",
+   "fontColor": "#007373"
+  },
+  "_f088c_703daa": {
+   "fontCharacter": "\\f088c",
+   "fontColor": "#703daa"
+  },
+  "_f0b00_703daa": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#703daa"
+  },
+  "_f06d3_590008": {
+   "fontCharacter": "\\f06d3",
+   "fontColor": "#590008"
+  },
+  "_e691_703daa": {
+   "fontCharacter": "\\e691",
+   "fontColor": "#703daa"
+  },
+  "_f0b01_590008": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#590008"
+  },
+  "_f031d_007373": {
+   "fontCharacter": "\\f031d",
+   "fontColor": "#007373"
+  },
+  "_e768_005523": {
+   "fontCharacter": "\\e768",
+   "fontColor": "#005523"
+  },
+  "_f06e6_703daa": {
+   "fontCharacter": "\\f06e6",
+   "fontColor": "#703daa"
+  },
+  "_e7c5_007373": {
+   "fontCharacter": "\\e7c5",
+   "fontColor": "#007373"
+  },
+  "_e8da_703daa": {
+   "fontCharacter": "\\e8da",
+   "fontColor": "#703daa"
+  },
+  "_e691_005523": {
+   "fontCharacter": "\\e691",
+   "fontColor": "#005523"
+  },
+  "_f1064_007373": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#007373"
+  },
+  "_f09aa_6b5300": {
+   "fontCharacter": "\\f09aa",
+   "fontColor": "#6b5300"
+  },
+  "_e63a_005523": {
+   "fontCharacter": "\\e63a",
+   "fontColor": "#005523"
+  },
+  "_f027b_007373": {
+   "fontCharacter": "\\f027b",
+   "fontColor": "#007373"
+  },
+  "_f1064_590008": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#590008"
+  },
+  "_f1064_6b5300": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#6b5300"
+  },
+  "_f073b_703daa": {
+   "fontCharacter": "\\f073b",
+   "fontColor": "#703daa"
+  },
+  "_f10f1_590008": {
+   "fontCharacter": "\\f10f1",
+   "fontColor": "#590008"
+  },
+  "_f02a2_005523": {
+   "fontCharacter": "\\f02a2",
+   "fontColor": "#005523"
+  },
+  "_f0ebe_703daa": {
+   "fontCharacter": "\\f0ebe",
+   "fontColor": "#703daa"
+  },
+  "_f0868_007373": {
+   "fontCharacter": "\\f0868",
+   "fontColor": "#007373"
+  },
+  "_f05c0_6b5300": {
+   "fontCharacter": "\\f05c0",
+   "fontColor": "#6b5300"
+  },
+  "_f0af2_703daa": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#703daa"
+  },
+  "_f01c1_005523": {
+   "fontCharacter": "\\f01c1",
+   "fontColor": "#005523"
+  },
+  "_f1064_703daa": {
+   "fontCharacter": "\\f1064",
+   "fontColor": "#703daa"
+  },
+  "_e775_703daa": {
+   "fontCharacter": "\\e775",
+   "fontColor": "#703daa"
+  },
+  "_e60a_004c73": {
+   "fontCharacter": "\\e60a",
+   "fontColor": "#004c73"
+  },
+  "_f0320_703daa": {
+   "fontCharacter": "\\f0320",
+   "fontColor": "#703daa"
+  },
+  "_f0395_007373": {
+   "fontCharacter": "\\f0395",
+   "fontColor": "#007373"
+  },
+  "_f0dd0_007373": {
+   "fontCharacter": "\\f0dd0",
+   "fontColor": "#007373"
+  },
+  "_f0afd_007373": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#007373"
+  },
+  "_f4ed_6b5300": {
+   "fontCharacter": "\\f4ed",
+   "fontColor": "#6b5300"
+  },
+  "_f150e_005523": {
+   "fontCharacter": "\\f150e",
+   "fontColor": "#005523"
+  },
+  "_f0756_703daa": {
+   "fontCharacter": "\\f0756",
+   "fontColor": "#703daa"
+  },
+  "_f0b01_6b5300": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#6b5300"
+  },
+  "_f0aee_590008": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#590008"
+  },
+  "_f0af0_007373": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#007373"
+  },
+  "_f00f5_590008": {
+   "fontCharacter": "\\f00f5",
+   "fontColor": "#590008"
+  },
+  "_f0afa_005523": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#005523"
+  },
+  "_f148b_703daa": {
+   "fontCharacter": "\\f148b",
+   "fontColor": "#703daa"
+  },
+  "_f160e_703daa": {
+   "fontCharacter": "\\f160e",
+   "fontColor": "#703daa"
+  },
+  "_f0520_703daa": {
+   "fontCharacter": "\\f0520",
+   "fontColor": "#703daa"
+  },
+  "_e67a_005523": {
+   "fontCharacter": "\\e67a",
+   "fontColor": "#005523"
+  },
+  "_f0207_703daa": {
+   "fontCharacter": "\\f0207",
+   "fontColor": "#703daa"
+  },
+  "_f0af2_007373": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#007373"
+  },
+  "_f07d3_004c73": {
+   "fontCharacter": "\\f07d3",
+   "fontColor": "#004c73"
+  },
+  "_f07d3_703daa": {
+   "fontCharacter": "\\f07d3",
+   "fontColor": "#703daa"
+  },
+  "_f36f_005523": {
+   "fontCharacter": "\\f36f",
+   "fontColor": "#005523"
+  },
+  "_f0af6_007373": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#007373"
+  },
+  "_f0af9_703daa": {
+   "fontCharacter": "\\f0af9",
+   "fontColor": "#703daa"
+  },
+  "_f0af4_590008": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#590008"
+  },
+  "_f0afa_007373": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#007373"
+  },
+  "_e62d_703daa": {
+   "fontCharacter": "\\e62d",
+   "fontColor": "#703daa"
+  },
+  "_f0aef_004c73": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#004c73"
+  },
+  "_f0afc_007373": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#007373"
+  },
+  "_f042a_590008": {
+   "fontCharacter": "\\f042a",
+   "fontColor": "#590008"
+  },
+  "_e7b1_590008": {
+   "fontCharacter": "\\e7b1",
+   "fontColor": "#590008"
+  },
+  "_f10dc_007373": {
+   "fontCharacter": "\\f10dc",
+   "fontColor": "#007373"
+  },
+  "_f04fb_005523": {
+   "fontCharacter": "\\f04fb",
+   "fontColor": "#005523"
+  },
+  "_f0b03_703daa": {
+   "fontCharacter": "\\f0b03",
+   "fontColor": "#703daa"
+  },
+  "_f0b00_004c73": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#004c73"
+  },
+  "_f022b_6b5300": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#6b5300"
+  },
+  "_f0af3_004c73": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#004c73"
+  },
+  "_f0b3d_590008": {
+   "fontCharacter": "\\f0b3d",
+   "fontColor": "#590008"
+  },
+  "_f05c4_007373": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#007373"
+  },
+  "_f0b41_6b5300": {
+   "fontCharacter": "\\f0b41",
+   "fontColor": "#6b5300"
+  },
+  "_e637_703daa": {
+   "fontCharacter": "\\e637",
+   "fontColor": "#703daa"
+  },
+  "_f0af9_004c73": {
+   "fontCharacter": "\\f0af9",
+   "fontColor": "#004c73"
+  },
+  "_f0671_007373": {
+   "fontCharacter": "\\f0671",
+   "fontColor": "#007373"
+  },
+  "_f156b_6b5300": {
+   "fontCharacter": "\\f156b",
+   "fontColor": "#6b5300"
+  },
+  "_f0af2_590008": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#590008"
+  },
+  "_f121a_703daa": {
+   "fontCharacter": "\\f121a",
+   "fontColor": "#703daa"
+  },
+  "_f0af5_703daa": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#703daa"
+  },
+  "_f0af6_6b5300": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#6b5300"
+  },
+  "_f0af7_004c73": {
+   "fontCharacter": "\\f0af7",
+   "fontColor": "#004c73"
+  },
+  "_f0afa_004c73": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#004c73"
+  },
+  "_f0aff_004c73": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#004c73"
+  },
+  "_f0afc_703daa": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#703daa"
+  },
+  "_f0af0_703daa": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#703daa"
+  },
+  "_f07d4_703daa": {
+   "fontCharacter": "\\f07d4",
+   "fontColor": "#703daa"
+  },
+  "_f0354_703daa": {
+   "fontCharacter": "\\f0354",
+   "fontColor": "#703daa"
+  },
+  "_f07d4_005523": {
+   "fontCharacter": "\\f07d4",
+   "fontColor": "#005523"
+  },
+  "_f0aff_005523": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#005523"
+  },
+  "_f02d8_6b5300": {
+   "fontCharacter": "\\f02d8",
+   "fontColor": "#6b5300"
+  },
+  "_e637_590008": {
+   "fontCharacter": "\\e637",
+   "fontColor": "#590008"
+  },
+  "_f0223_6b5300": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#6b5300"
+  },
+  "_f0aee_6b5300": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#6b5300"
+  },
+  "_f0aee_005523": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#005523"
+  },
+  "_f075a_703daa": {
+   "fontCharacter": "\\f075a",
+   "fontColor": "#703daa"
+  },
+  "_f0aee_703daa": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#703daa"
+  },
+  "_f021a_590008": {
+   "fontCharacter": "\\f021a",
+   "fontColor": "#590008"
+  },
+  "_f0afd_6b5300": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#6b5300"
+  },
+  "_f1077_703daa": {
+   "fontCharacter": "\\f1077",
+   "fontColor": "#703daa"
+  },
+  "_f076b_590008": {
+   "fontCharacter": "\\f076b",
+   "fontColor": "#590008"
+  },
+  "_f0ab6_6b5300": {
+   "fontCharacter": "\\f0ab6",
+   "fontColor": "#6b5300"
+  },
+  "_e7b4_6b5300": {
+   "fontCharacter": "\\e7b4",
+   "fontColor": "#6b5300"
+  },
+  "_f0223_004c73": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#004c73"
+  },
+  "_f0af2_005523": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#005523"
+  },
+  "_f0035_6b5300": {
+   "fontCharacter": "\\f0035",
+   "fontColor": "#6b5300"
+  },
+  "_f0aee_007373": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#007373"
+  },
+  "_f0a16_6b5300": {
+   "fontCharacter": "\\f0a16",
+   "fontColor": "#6b5300"
+  },
+  "_e6b3_6b5300": {
+   "fontCharacter": "\\e6b3",
+   "fontColor": "#6b5300"
+  },
+  "_f0af0_590008": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#590008"
+  },
+  "_f0aee_004c73": {
+   "fontCharacter": "\\f0aee",
+   "fontColor": "#004c73"
+  },
+  "_e69b_005523": {
+   "fontCharacter": "\\e69b",
+   "fontColor": "#005523"
+  },
+  "_f0afb_007373": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#007373"
+  },
+  "_f0aef_703daa": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#703daa"
+  },
+  "_f02c4_007373": {
+   "fontCharacter": "\\f02c4",
+   "fontColor": "#007373"
+  },
+  "_f0bc2_005523": {
+   "fontCharacter": "\\f0bc2",
+   "fontColor": "#005523"
+  },
+  "_f00eb_6b5300": {
+   "fontCharacter": "\\f00eb",
+   "fontColor": "#6b5300"
+  },
+  "_f06d6_590008": {
+   "fontCharacter": "\\f06d6",
+   "fontColor": "#590008"
+  },
+  "_f125f_6b5300": {
+   "fontCharacter": "\\f125f",
+   "fontColor": "#6b5300"
+  },
+  "_e63b_004c73": {
+   "fontCharacter": "\\e63b",
+   "fontColor": "#004c73"
+  },
+  "_e63b_703daa": {
+   "fontCharacter": "\\e63b",
+   "fontColor": "#703daa"
+  },
+  "_f0821_007373": {
+   "fontCharacter": "\\f0821",
+   "fontColor": "#007373"
+  },
+  "_f021f_005523": {
+   "fontCharacter": "\\f021f",
+   "fontColor": "#005523"
+  },
+  "_f0aef_6b5300": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#6b5300"
+  },
+  "_f0fa1_6b5300": {
+   "fontCharacter": "\\f0fa1",
+   "fontColor": "#6b5300"
+  },
+  "_f0aef_005523": {
+   "fontCharacter": "\\f0aef",
+   "fontColor": "#005523"
+  },
+  "_f05c4_6b5300": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#6b5300"
+  },
+  "_f0671_703daa": {
+   "fontCharacter": "\\f0671",
+   "fontColor": "#703daa"
+  },
+  "_f0c92_007373": {
+   "fontCharacter": "\\f0c92",
+   "fontColor": "#007373"
+  },
+  "_f0af0_6b5300": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#6b5300"
+  },
+  "_f031b_005523": {
+   "fontCharacter": "\\f031b",
+   "fontColor": "#005523"
+  },
+  "_f022b_590008": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#590008"
+  },
+  "_f133c_007373": {
+   "fontCharacter": "\\f133c",
+   "fontColor": "#007373"
+  },
+  "_f0eeb_590008": {
+   "fontCharacter": "\\f0eeb",
+   "fontColor": "#590008"
+  },
+  "_f0405_005523": {
+   "fontCharacter": "\\f0405",
+   "fontColor": "#005523"
+  },
+  "_f0307_6b5300": {
+   "fontCharacter": "\\f0307",
+   "fontColor": "#6b5300"
+  },
+  "_f0d9e_6b5300": {
+   "fontCharacter": "\\f0d9e",
+   "fontColor": "#6b5300"
+  },
+  "_f0af0_004c73": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#004c73"
+  },
+  "_f0af0_005523": {
+   "fontCharacter": "\\f0af0",
+   "fontColor": "#005523"
+  },
+  "_f0c92_005523": {
+   "fontCharacter": "\\f0c92",
+   "fontColor": "#005523"
+  },
+  "_f0af7_703daa": {
+   "fontCharacter": "\\f0af7",
+   "fontColor": "#703daa"
+  },
+  "_f011a_6b5300": {
+   "fontCharacter": "\\f011a",
+   "fontColor": "#6b5300"
+  },
+  "_f0b03_004c73": {
+   "fontCharacter": "\\f0b03",
+   "fontColor": "#004c73"
+  },
+  "_f0b01_004c73": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#004c73"
+  },
+  "_f0af1_703daa": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#703daa"
+  },
+  "_f0198_007373": {
+   "fontCharacter": "\\f0198",
+   "fontColor": "#007373"
+  },
+  "_f07b8_6b5300": {
+   "fontCharacter": "\\f07b8",
+   "fontColor": "#6b5300"
+  },
+  "_f031d_6b5300": {
+   "fontCharacter": "\\f031d",
+   "fontColor": "#6b5300"
+  },
+  "_f031c_703daa": {
+   "fontCharacter": "\\f031c",
+   "fontColor": "#703daa"
+  },
+  "_e64a_005523": {
+   "fontCharacter": "\\e64a",
+   "fontColor": "#005523"
+  },
+  "_f06e4_703daa": {
+   "fontCharacter": "\\f06e4",
+   "fontColor": "#703daa"
+  },
+  "_f031f_703daa": {
+   "fontCharacter": "\\f031f",
+   "fontColor": "#703daa"
+  },
+  "_e64b_005523": {
+   "fontCharacter": "\\e64b",
+   "fontColor": "#005523"
+  },
+  "_f075a_6b5300": {
+   "fontCharacter": "\\f075a",
+   "fontColor": "#6b5300"
+  },
+  "_f0672_6b5300": {
+   "fontCharacter": "\\f0672",
+   "fontColor": "#6b5300"
+  },
+  "_e7af_005523": {
+   "fontCharacter": "\\e7af",
+   "fontColor": "#005523"
+  },
+  "_e798_007373": {
+   "fontCharacter": "\\e798",
+   "fontColor": "#007373"
+  },
+  "_f0af1_007373": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#007373"
+  },
+  "_f0af1_004c73": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#004c73"
+  },
+  "_f0379_703daa": {
+   "fontCharacter": "\\f0379",
+   "fontColor": "#703daa"
+  },
+  "_f0af1_6b5300": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#6b5300"
+  },
+  "_f03ea_6b5300": {
+   "fontCharacter": "\\f03ea",
+   "fontColor": "#6b5300"
+  },
+  "_f0993_590008": {
+   "fontCharacter": "\\f0993",
+   "fontColor": "#590008"
+  },
+  "_f1392_703daa": {
+   "fontCharacter": "\\f1392",
+   "fontColor": "#703daa"
+  },
+  "_f190a_590008": {
+   "fontCharacter": "\\f190a",
+   "fontColor": "#590008"
+  },
+  "_f0af1_005523": {
+   "fontCharacter": "\\f0af1",
+   "fontColor": "#005523"
+  },
+  "_f0b00_007373": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#007373"
+  },
+  "_f0af3_6b5300": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#6b5300"
+  },
+  "_f0af2_004c73": {
+   "fontCharacter": "\\f0af2",
+   "fontColor": "#004c73"
+  },
+  "_e62d_6b5300": {
+   "fontCharacter": "\\e62d",
+   "fontColor": "#6b5300"
+  },
+  "_e62c_703daa": {
+   "fontCharacter": "\\e62c",
+   "fontColor": "#703daa"
+  },
+  "_e631_6b5300": {
+   "fontCharacter": "\\e631",
+   "fontColor": "#6b5300"
+  },
+  "_e7b4_590008": {
+   "fontCharacter": "\\e7b4",
+   "fontColor": "#590008"
+  },
+  "_f0d2d_6b5300": {
+   "fontCharacter": "\\f0d2d",
+   "fontColor": "#6b5300"
+  },
+  "_f0af5_590008": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#590008"
+  },
+  "_f01bc_004c73": {
+   "fontCharacter": "\\f01bc",
+   "fontColor": "#004c73"
+  },
+  "_f05b3_590008": {
+   "fontCharacter": "\\f05b3",
+   "fontColor": "#590008"
+  },
+  "_e653_703daa": {
+   "fontCharacter": "\\e653",
+   "fontColor": "#703daa"
+  },
+  "_f0af3_703daa": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#703daa"
+  },
+  "_f15c6_6b5300": {
+   "fontCharacter": "\\f15c6",
+   "fontColor": "#6b5300"
+  },
+  "_f0afd_703daa": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#703daa"
+  },
+  "_f0af3_005523": {
+   "fontCharacter": "\\f0af3",
+   "fontColor": "#005523"
+  },
+  "_e7a7_007373": {
+   "fontCharacter": "\\e7a7",
+   "fontColor": "#007373"
+  },
+  "_f0afd_590008": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#590008"
+  },
+  "_e65f_6b5300": {
+   "fontCharacter": "\\e65f",
+   "fontColor": "#6b5300"
+  },
+  "_f0af4_007373": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#007373"
+  },
+  "_e65f_703daa": {
+   "fontCharacter": "\\e65f",
+   "fontColor": "#703daa"
+  },
+  "_f0a81_703daa": {
+   "fontCharacter": "\\f0a81",
+   "fontColor": "#703daa"
+  },
+  "_f0d78_703daa": {
+   "fontCharacter": "\\f0d78",
+   "fontColor": "#703daa"
+  },
+  "_f0e44_590008": {
+   "fontCharacter": "\\f0e44",
+   "fontColor": "#590008"
+  },
+  "_f031e_590008": {
+   "fontCharacter": "\\f031e",
+   "fontColor": "#590008"
+  },
+  "_f09a5_703daa": {
+   "fontCharacter": "\\f09a5",
+   "fontColor": "#703daa"
+  },
+  "_f0877_590008": {
+   "fontCharacter": "\\f0877",
+   "fontColor": "#590008"
+  },
+  "_f0af4_6b5300": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#6b5300"
+  },
+  "_f0af4_703daa": {
+   "fontCharacter": "\\f0af4",
+   "fontColor": "#703daa"
+  },
+  "_f06e6_590008": {
+   "fontCharacter": "\\f06e6",
+   "fontColor": "#590008"
+  },
+  "_f1049_703daa": {
+   "fontCharacter": "\\f1049",
+   "fontColor": "#703daa"
+  },
+  "_f0af5_005523": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#005523"
+  },
+  "_f031e_005523": {
+   "fontCharacter": "\\f031e",
+   "fontColor": "#005523"
+  },
+  "_f035b_005523": {
+   "fontCharacter": "\\f035b",
+   "fontColor": "#005523"
+  },
+  "_e62d_590008": {
+   "fontCharacter": "\\e62d",
+   "fontColor": "#590008"
+  },
+  "_f0626_005523": {
+   "fontCharacter": "\\f0626",
+   "fontColor": "#005523"
+  },
+  "_f0128_590008": {
+   "fontCharacter": "\\f0128",
+   "fontColor": "#590008"
+  },
+  "_f0af5_6b5300": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#6b5300"
+  },
+  "_f0af5_004c73": {
+   "fontCharacter": "\\f0af5",
+   "fontColor": "#004c73"
+  },
+  "_f0c92_703daa": {
+   "fontCharacter": "\\f0c92",
+   "fontColor": "#703daa"
+  },
+  "_f0337_6b5300": {
+   "fontCharacter": "\\f0337",
+   "fontColor": "#6b5300"
+  },
+  "_f04ce_6b5300": {
+   "fontCharacter": "\\f04ce",
+   "fontColor": "#6b5300"
+  },
+  "_f0afd_005523": {
+   "fontCharacter": "\\f0afd",
+   "fontColor": "#005523"
+  },
+  "_f0afa_590008": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#590008"
+  },
+  "_f0af6_005523": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#005523"
+  },
+  "_f0af6_590008": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#590008"
+  },
+  "_f0af6_703daa": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#703daa"
+  },
+  "_f13a6_6b5300": {
+   "fontCharacter": "\\f13a6",
+   "fontColor": "#6b5300"
+  },
+  "_f15c6_005523": {
+   "fontCharacter": "\\f15c6",
+   "fontColor": "#005523"
+  },
+  "_f34b_703daa": {
+   "fontCharacter": "\\f34b",
+   "fontColor": "#703daa"
+  },
+  "_e63a_590008": {
+   "fontCharacter": "\\e63a",
+   "fontColor": "#590008"
+  },
+  "_f082e_6b5300": {
+   "fontCharacter": "\\f082e",
+   "fontColor": "#6b5300"
+  },
+  "_f03d7_007373": {
+   "fontCharacter": "\\f03d7",
+   "fontColor": "#007373"
+  },
+  "_f0af6_004c73": {
+   "fontCharacter": "\\f0af6",
+   "fontColor": "#004c73"
+  },
+  "_f0af7_6b5300": {
+   "fontCharacter": "\\f0af7",
+   "fontColor": "#6b5300"
+  },
+  "_f0b37_6b5300": {
+   "fontCharacter": "\\f0b37",
+   "fontColor": "#6b5300"
+  },
+  "_e66f_590008": {
+   "fontCharacter": "\\e66f",
+   "fontColor": "#590008"
+  },
+  "_f0b37_590008": {
+   "fontCharacter": "\\f0b37",
+   "fontColor": "#590008"
+  },
+  "_f1a0e_6b5300": {
+   "fontCharacter": "\\f1a0e",
+   "fontColor": "#6b5300"
+  },
+  "_e624_703daa": {
+   "fontCharacter": "\\e624",
+   "fontColor": "#703daa"
+  },
+  "_f1ab9_007373": {
+   "fontCharacter": "\\f1ab9",
+   "fontColor": "#007373"
+  },
+  "_f0225_6b5300": {
+   "fontCharacter": "\\f0225",
+   "fontColor": "#6b5300"
+  },
+  "_f0626_007373": {
+   "fontCharacter": "\\f0626",
+   "fontColor": "#007373"
+  },
+  "_e625_703daa": {
+   "fontCharacter": "\\e625",
+   "fontColor": "#703daa"
+  },
+  "_f0af8_6b5300": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#6b5300"
+  },
+  "_f0af8_005523": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#005523"
+  },
+  "_f0af8_590008": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#590008"
+  },
+  "_f0af8_703daa": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#703daa"
+  },
+  "_f1219_007373": {
+   "fontCharacter": "\\f1219",
+   "fontColor": "#007373"
+  },
+  "_f0af8_007373": {
+   "fontCharacter": "\\f0af8",
+   "fontColor": "#007373"
+  },
+  "_f1617_005523": {
+   "fontCharacter": "\\f1617",
+   "fontColor": "#005523"
+  },
+  "_f0176_6b5300": {
+   "fontCharacter": "\\f0176",
+   "fontColor": "#6b5300"
+  },
+  "_f0627_005523": {
+   "fontCharacter": "\\f0627",
+   "fontColor": "#005523"
+  },
+  "_f13a6_703daa": {
+   "fontCharacter": "\\f13a6",
+   "fontColor": "#703daa"
+  },
+  "_f0a82_6b5300": {
+   "fontCharacter": "\\f0a82",
+   "fontColor": "#6b5300"
+  },
+  "_e61f_703daa": {
+   "fontCharacter": "\\e61f",
+   "fontColor": "#703daa"
+  },
+  "_f0439_703daa": {
+   "fontCharacter": "\\f0439",
+   "fontColor": "#703daa"
+  },
+  "_e670_005523": {
+   "fontCharacter": "\\e670",
+   "fontColor": "#005523"
+  },
+  "_f00be_005523": {
+   "fontCharacter": "\\f00be",
+   "fontColor": "#005523"
+  },
+  "_f08b1_005523": {
+   "fontCharacter": "\\f08b1",
+   "fontColor": "#005523"
+  },
+  "_f0fc8_6b5300": {
+   "fontCharacter": "\\f0fc8",
+   "fontColor": "#6b5300"
+  },
+  "_f0cb8_6b5300": {
+   "fontCharacter": "\\f0cb8",
+   "fontColor": "#6b5300"
+  },
+  "_f0223_703daa": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#703daa"
+  },
+  "_f0afb_004c73": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#004c73"
+  },
+  "_f0afa_703daa": {
+   "fontCharacter": "\\f0afa",
+   "fontColor": "#703daa"
+  },
+  "_e737_590008": {
+   "fontCharacter": "\\e737",
+   "fontColor": "#590008"
+  },
+  "_f022b_005523": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#005523"
+  },
+  "_f0238_590008": {
+   "fontCharacter": "\\f0238",
+   "fontColor": "#590008"
+  },
+  "_f035b_703daa": {
+   "fontCharacter": "\\f035b",
+   "fontColor": "#703daa"
+  },
+  "_f022b_004c73": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#004c73"
+  },
+  "_f01be_007373": {
+   "fontCharacter": "\\f01be",
+   "fontColor": "#007373"
+  },
+  "_f022b_703daa": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#703daa"
+  },
+  "_f0c93_590008": {
+   "fontCharacter": "\\f0c93",
+   "fontColor": "#590008"
+  },
+  "_f0b05_6b5300": {
+   "fontCharacter": "\\f0b05",
+   "fontColor": "#6b5300"
+  },
+  "_f15de_703daa": {
+   "fontCharacter": "\\f15de",
+   "fontColor": "#703daa"
+  },
+  "_f05ac_007373": {
+   "fontCharacter": "\\f05ac",
+   "fontColor": "#007373"
+  },
+  "_f0afb_6b5300": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#6b5300"
+  },
+  "_f0628_703daa": {
+   "fontCharacter": "\\f0628",
+   "fontColor": "#703daa"
+  },
+  "_f0afb_703daa": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#703daa"
+  },
+  "_f0afb_590008": {
+   "fontCharacter": "\\f0afb",
+   "fontColor": "#590008"
+  },
+  "_f0c13_005523": {
+   "fontCharacter": "\\f0c13",
+   "fontColor": "#005523"
+  },
+  "_e677_6b5300": {
+   "fontCharacter": "\\e677",
+   "fontColor": "#6b5300"
+  },
+  "_f1105_703daa": {
+   "fontCharacter": "\\f1105",
+   "fontColor": "#703daa"
+  },
+  "_e847_007373": {
+   "fontCharacter": "\\e847",
+   "fontColor": "#007373"
+  },
+  "_f1288_6b5300": {
+   "fontCharacter": "\\f1288",
+   "fontColor": "#6b5300"
+  },
+  "_f1049_005523": {
+   "fontCharacter": "\\f1049",
+   "fontColor": "#005523"
+  },
+  "_f0b94_007373": {
+   "fontCharacter": "\\f0b94",
+   "fontColor": "#007373"
+  },
+  "_f0afc_6b5300": {
+   "fontCharacter": "\\f0afc",
+   "fontColor": "#6b5300"
+  },
+  "_e633_004c73": {
+   "fontCharacter": "\\e633",
+   "fontColor": "#004c73"
+  },
+  "_f0582_703daa": {
+   "fontCharacter": "\\f0582",
+   "fontColor": "#703daa"
+  },
+  "_f1589_6b5300": {
+   "fontCharacter": "\\f1589",
+   "fontColor": "#6b5300"
+  },
+  "_f0354_6b5300": {
+   "fontCharacter": "\\f0354",
+   "fontColor": "#6b5300"
+  },
+  "_f01bc_590008": {
+   "fontCharacter": "\\f01bc",
+   "fontColor": "#590008"
+  },
+  "_e7a1_6b5300": {
+   "fontCharacter": "\\e7a1",
+   "fontColor": "#6b5300"
+  },
+  "_f0226_590008": {
+   "fontCharacter": "\\f0226",
+   "fontColor": "#590008"
+  },
+  "_e67e_007373": {
+   "fontCharacter": "\\e67e",
+   "fontColor": "#007373"
+  },
+  "_f0e2d_703daa": {
+   "fontCharacter": "\\f0e2d",
+   "fontColor": "#703daa"
+  },
+  "_f05ca_703daa": {
+   "fontCharacter": "\\f05ca",
+   "fontColor": "#703daa"
+  },
+  "_e7b4_703daa": {
+   "fontCharacter": "\\e7b4",
+   "fontColor": "#703daa"
+  },
+  "_f1390_590008": {
+   "fontCharacter": "\\f1390",
+   "fontColor": "#590008"
+  },
+  "_f0b00_590008": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#590008"
+  },
+  "_e684_007373": {
+   "fontCharacter": "\\e684",
+   "fontColor": "#007373"
+  },
+  "_f15ff_703daa": {
+   "fontCharacter": "\\f15ff",
+   "fontColor": "#703daa"
+  },
+  "_f0b37_005523": {
+   "fontCharacter": "\\f0b37",
+   "fontColor": "#005523"
+  },
+  "_f1a0_590008": {
+   "fontCharacter": "\\f1a0",
+   "fontColor": "#590008"
+  },
+  "_f163b_6b5300": {
+   "fontCharacter": "\\f163b",
+   "fontColor": "#6b5300"
+  },
+  "_f0a0a_007373": {
+   "fontCharacter": "\\f0a0a",
+   "fontColor": "#007373"
+  },
+  "_f0a0a_703daa": {
+   "fontCharacter": "\\f0a0a",
+   "fontColor": "#703daa"
+  },
+  "_e686_703daa": {
+   "fontCharacter": "\\e686",
+   "fontColor": "#703daa"
+  },
+  "_f0afe_703daa": {
+   "fontCharacter": "\\f0afe",
+   "fontColor": "#703daa"
+  },
+  "_f0417_703daa": {
+   "fontCharacter": "\\f0417",
+   "fontColor": "#703daa"
+  },
+  "_f05c4_005523": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#005523"
+  },
+  "_f0aff_6b5300": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#6b5300"
+  },
+  "_f006f_007373": {
+   "fontCharacter": "\\f006f",
+   "fontColor": "#007373"
+  },
+  "_f0aff_703daa": {
+   "fontCharacter": "\\f0aff",
+   "fontColor": "#703daa"
+  },
+  "_f06a9_6b5300": {
+   "fontCharacter": "\\f06a9",
+   "fontColor": "#6b5300"
+  },
+  "_f0627_590008": {
+   "fontCharacter": "\\f0627",
+   "fontColor": "#590008"
+  },
+  "_f15c6_703daa": {
+   "fontCharacter": "\\f15c6",
+   "fontColor": "#703daa"
+  },
+  "_f1617_004c73": {
+   "fontCharacter": "\\f1617",
+   "fontColor": "#004c73"
+  },
+  "_f05c4_590008": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#590008"
+  },
+  "_f1617_6b5300": {
+   "fontCharacter": "\\f1617",
+   "fontColor": "#6b5300"
+  },
+  "_f0284_6b5300": {
+   "fontCharacter": "\\f0284",
+   "fontColor": "#6b5300"
+  },
+  "_f069e_703daa": {
+   "fontCharacter": "\\f069e",
+   "fontColor": "#703daa"
+  },
+  "_f0b00_6b5300": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#6b5300"
+  },
+  "_f0c50_703daa": {
+   "fontCharacter": "\\f0c50",
+   "fontColor": "#703daa"
+  },
+  "_f07ec_590008": {
+   "fontCharacter": "\\f07ec",
+   "fontColor": "#590008"
+  },
+  "_e737_6b5300": {
+   "fontCharacter": "\\e737",
+   "fontColor": "#6b5300"
+  },
+  "_f34e_6b5300": {
+   "fontCharacter": "\\f34e",
+   "fontColor": "#6b5300"
+  },
+  "_f0093_6b5300": {
+   "fontCharacter": "\\f0093",
+   "fontColor": "#6b5300"
+  },
+  "_f0b00_005523": {
+   "fontCharacter": "\\f0b00",
+   "fontColor": "#005523"
+  },
+  "_f07e5_590008": {
+   "fontCharacter": "\\f07e5",
+   "fontColor": "#590008"
+  },
+  "_e6b0_6b5300": {
+   "fontCharacter": "\\e6b0",
+   "fontColor": "#6b5300"
+  },
+  "_f0232_6b5300": {
+   "fontCharacter": "\\f0232",
+   "fontColor": "#6b5300"
+  },
+  "_f06e5_6b5300": {
+   "fontCharacter": "\\f06e5",
+   "fontColor": "#6b5300"
+  },
+  "_f0610_007373": {
+   "fontCharacter": "\\f0610",
+   "fontColor": "#007373"
+  },
+  "_f0b01_703daa": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#703daa"
+  },
+  "_f0627_6b5300": {
+   "fontCharacter": "\\f0627",
+   "fontColor": "#6b5300"
+  },
+  "_f0223_590008": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#590008"
+  },
+  "_e656_703daa": {
+   "fontCharacter": "\\e656",
+   "fontColor": "#703daa"
+  },
+  "_f31a_007373": {
+   "fontCharacter": "\\f31a",
+   "fontColor": "#007373"
+  },
+  "_e697_6b5300": {
+   "fontCharacter": "\\e697",
+   "fontColor": "#6b5300"
+  },
+  "_f0721_6b5300": {
+   "fontCharacter": "\\f0721",
+   "fontColor": "#6b5300"
+  },
+  "_f1a7c_703daa": {
+   "fontCharacter": "\\f1a7c",
+   "fontColor": "#703daa"
+  },
+  "_f050f_590008": {
+   "fontCharacter": "\\f050f",
+   "fontColor": "#590008"
+  },
+  "_f0b01_007373": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#007373"
+  },
+  "_f0a1b_007373": {
+   "fontCharacter": "\\f0a1b",
+   "fontColor": "#007373"
+  },
+  "_f05c4_004c73": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#004c73"
+  },
+  "_e69b_703daa": {
+   "fontCharacter": "\\e69b",
+   "fontColor": "#703daa"
+  },
+  "_f1062_007373": {
+   "fontCharacter": "\\f1062",
+   "fontColor": "#007373"
+  },
+  "_f1062_703daa": {
+   "fontCharacter": "\\f1062",
+   "fontColor": "#703daa"
+  },
+  "_f021f_6b5300": {
+   "fontCharacter": "\\f021f",
+   "fontColor": "#6b5300"
+  },
+  "_f011b_6b5300": {
+   "fontCharacter": "\\f011b",
+   "fontColor": "#6b5300"
+  },
+  "_f08b1_004c73": {
+   "fontCharacter": "\\f08b1",
+   "fontColor": "#004c73"
+  },
+  "_f0b01_005523": {
+   "fontCharacter": "\\f0b01",
+   "fontColor": "#005523"
+  },
+  "_f0836_590008": {
+   "fontCharacter": "\\f0836",
+   "fontColor": "#590008"
+  },
+  "_e693_6b5300": {
+   "fontCharacter": "\\e693",
+   "fontColor": "#6b5300"
+  },
+  "_f0428_703daa": {
+   "fontCharacter": "\\f0428",
+   "fontColor": "#703daa"
+  },
+  "_f0531_005523": {
+   "fontCharacter": "\\f0531",
+   "fontColor": "#005523"
+  },
+  "_e65f_005523": {
+   "fontCharacter": "\\e65f",
+   "fontColor": "#005523"
+  },
+  "_f1049_6b5300": {
+   "fontCharacter": "\\f1049",
+   "fontColor": "#6b5300"
+  },
+  "_f18d6_005523": {
+   "fontCharacter": "\\f18d6",
+   "fontColor": "#005523"
+  },
+  "_f18d6_6b5300": {
+   "fontCharacter": "\\f18d6",
+   "fontColor": "#6b5300"
+  },
+  "_e64a_007373": {
+   "fontCharacter": "\\e64a",
+   "fontColor": "#007373"
+  },
+  "_e7ba_007373": {
+   "fontCharacter": "\\e7ba",
+   "fontColor": "#007373"
+  },
+  "_f016d_005523": {
+   "fontCharacter": "\\f016d",
+   "fontColor": "#005523"
+  },
+  "_f1180_703daa": {
+   "fontCharacter": "\\f1180",
+   "fontColor": "#703daa"
+  },
+  "_e61c_005523": {
+   "fontCharacter": "\\e61c",
+   "fontColor": "#005523"
+  },
+  "_f05c4_703daa": {
+   "fontCharacter": "\\f05c4",
+   "fontColor": "#703daa"
+  },
+  "_f0b1b_703daa": {
+   "fontCharacter": "\\f0b1b",
+   "fontColor": "#703daa"
+  },
+  "_f0849_6b5300": {
+   "fontCharacter": "\\f0849",
+   "fontColor": "#6b5300"
+  },
+  "_f160e_6b5300": {
+   "fontCharacter": "\\f160e",
+   "fontColor": "#6b5300"
+  },
+  "_f0337_703daa": {
+   "fontCharacter": "\\f0337",
+   "fontColor": "#703daa"
+  },
+  "_f0ec7_703daa": {
+   "fontCharacter": "\\f0ec7",
+   "fontColor": "#703daa"
+  },
+  "_e6ac_007373": {
+   "fontCharacter": "\\e6ac",
+   "fontColor": "#007373"
+  },
+  "_f0b1d_703daa": {
+   "fontCharacter": "\\f0b1d",
+   "fontColor": "#703daa"
+  },
+  "_f108c_703daa": {
+   "fontCharacter": "\\f108c",
+   "fontColor": "#703daa"
+  },
+  "_f108c_6b5300": {
+   "fontCharacter": "\\f108c",
+   "fontColor": "#6b5300"
+  },
+  "_f108c_005523": {
+   "fontCharacter": "\\f108c",
+   "fontColor": "#005523"
+  },
+  "_e7c5_6b5300": {
+   "fontCharacter": "\\e7c5",
+   "fontColor": "#6b5300"
+  },
+  "_f0844_005523": {
+   "fontCharacter": "\\f0844",
+   "fontColor": "#005523"
+  },
+  "_e6a1_703daa": {
+   "fontCharacter": "\\e6a1",
+   "fontColor": "#703daa"
+  },
+  "_f0223_005523": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#005523"
+  },
+  "_f0bc2_007373": {
+   "fontCharacter": "\\f0bc2",
+   "fontColor": "#007373"
+  },
+  "_f021f_007373": {
+   "fontCharacter": "\\f021f",
+   "fontColor": "#007373"
+  },
+  "_f0b04_007373": {
+   "fontCharacter": "\\f0b04",
+   "fontColor": "#007373"
+  },
+  "_e6a1_004c73": {
+   "fontCharacter": "\\e6a1",
+   "fontColor": "#004c73"
+  },
+  "_f0b04_004c73": {
+   "fontCharacter": "\\f0b04",
+   "fontColor": "#004c73"
+  },
+  "_f0223_007373": {
+   "fontCharacter": "\\f0223",
+   "fontColor": "#007373"
+  },
+  "_f059f_005523": {
+   "fontCharacter": "\\f059f",
+   "fontColor": "#005523"
+  },
+  "_f022b_007373": {
+   "fontCharacter": "\\f022b",
+   "fontColor": "#007373"
+  },
+  "_f0b03_007373": {
+   "fontCharacter": "\\f0b03",
+   "fontColor": "#007373"
+  },
+  "_f0b04_703daa": {
+   "fontCharacter": "\\f0b04",
+   "fontColor": "#703daa"
+  },
+  "_f138f_005523": {
+   "fontCharacter": "\\f138f",
+   "fontColor": "#005523"
+  },
+  "_f0379_6b5300": {
+   "fontCharacter": "\\f0379",
+   "fontColor": "#6b5300"
+  },
+  "_f0379_005523": {
+   "fontCharacter": "\\f0379",
+   "fontColor": "#005523"
+  },
+  "_f05c0_703daa": {
+   "fontCharacter": "\\f05c0",
+   "fontColor": "#703daa"
+  },
+  "_e67e_590008": {
+   "fontCharacter": "\\e67e",
+   "fontColor": "#590008"
+  },
+  "_f05c0_005523": {
+   "fontCharacter": "\\f05c0",
+   "fontColor": "#005523"
+  },
+  "_f0b06_6b5300": {
+   "fontCharacter": "\\f0b06",
+   "fontColor": "#6b5300"
+  },
+  "_f0b06_004c73": {
+   "fontCharacter": "\\f0b06",
+   "fontColor": "#004c73"
+  },
+  "_e6a9_6b5300": {
+   "fontCharacter": "\\e6a9",
+   "fontColor": "#6b5300"
+  },
+  "_f0b07_007373": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#007373"
+  },
+  "_f0b07_703daa": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#703daa"
+  },
+  "_f0b07_005523": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#005523"
+  },
+  "_f0b07_6b5300": {
+   "fontCharacter": "\\f0b07",
+   "fontColor": "#6b5300"
+  }
+ },
+ "file": "_f0214_text",
+ "folder": "_f024b_cda1ff",
+ "folderExpanded": "_f0770_cda1ff",
+ "folderNames": {
+  ".cache": "_f0aba_a6dbff",
+  ".config": "_f107f_a6dbff",
+  ".git": "_e5fb_fce094",
+  ".github": "_e5fd_cda1ff",
+  ".local": "_f024c_a6dbff",
+  ".vim": "_f024b_b3f6c0",
+  "appdata": "_f024c_fce094",
+  "applications": "_f19fa_fce094",
+  "desktop": "_f069d_fce094",
+  "documents": "_f19f6_fce094",
+  "downloads": "_f024d_fce094",
+  "favorites": "_f10ea_fce094",
+  "library": "_f0c82_fce094",
+  "music": "_f1359_fce094",
+  "network": "_f0870_fce094",
+  "pictures": "_f024f_fce094",
+  "programdata": "_f024c_fce094",
+  "projects": "_f08de_fce094",
+  "public": "_f19f0_fce094",
+  "system": "_f19fc_fce094",
+  "templates": "_f12e3_fce094",
+  "trash": "_f19f4_fce094",
+  "users": "_f024c_fce094",
+  "videos": "_f178a_fce094",
+  "volumes": "_f0253_fce094",
+  "autoload": "_f107d_b3f6c0",
+  "bin": "_f19fa_fce094",
+  "boot": "_f0d0b_fce094",
+  "build": "_f19fc_text",
+  "colors": "_f107d_b3f6c0",
+  "compiler": "_f107d_b3f6c0",
+  "dev": "_f19fc_fce094",
+  "doc": "_f10b7_cda1ff",
+  "docs": "_f10b7_cda1ff",
+  "etc": "_f107f_fce094",
+  "ftdetect": "_f107d_b3f6c0",
+  "ftplugin": "_f107d_b3f6c0",
+  "home": "_f10b5_fce094",
+  "indent": "_f107d_b3f6c0",
+  "keymap": "_f107d_b3f6c0",
+  "lang": "_f107d_b3f6c0",
+  "lib": "_f0c82_fce094",
+  "lsp": "_f107d_b3f6c0",
+  "lua": "_f024b_8cf8f7",
+  "media": "_f19fa_fce094",
+  "mini.nvim": "_f069d_ffc0b9",
+  "mnt": "_f0253_fce094",
+  "node_modules": "_e5fa_b3f6c0",
+  "nvim": "_f024b_b3f6c0",
+  "opt": "_f0257_fce094",
+  "pack": "_f107d_b3f6c0",
+  "parser": "_f107d_b3f6c0",
+  "plugin": "_f107d_b3f6c0",
+  "proc": "_f08ac_fce094",
+  "queries": "_f107d_b3f6c0",
+  "root": "_f0dcc_fce094",
+  "rplugin": "_f107d_b3f6c0",
+  "sbin": "_f19fa_fce094",
+  "snippets": "_f107d_fce094",
+  "spell": "_f107d_b3f6c0",
+  "src": "_f0d09_cda1ff",
+  "srv": "_f12e3_fce094",
+  "syntax": "_f107d_b3f6c0",
+  "test": "_f178a_8cf8f7",
+  "tests": "_f178a_8cf8f7",
+  "tmp": "_f0aba_fce094",
+  "tutor": "_f107d_b3f6c0",
+  "usr": "_f024c_fce094",
+  "var": "_f12e3_fce094"
+ },
+ "folderNamesExpanded": {
+  ".cache": "_f0770_a6dbff",
+  ".config": "_f0770_a6dbff",
+  ".git": "_f0770_fce094",
+  ".github": "_f0770_cda1ff",
+  ".local": "_f0770_a6dbff",
+  ".vim": "_f0770_b3f6c0",
+  "appdata": "_f0770_fce094",
+  "applications": "_f0770_fce094",
+  "desktop": "_f0770_fce094",
+  "documents": "_f0770_fce094",
+  "downloads": "_f0770_fce094",
+  "favorites": "_f0770_fce094",
+  "library": "_f0770_fce094",
+  "music": "_f0770_fce094",
+  "network": "_f0770_fce094",
+  "pictures": "_f0770_fce094",
+  "programdata": "_f0770_fce094",
+  "projects": "_f0770_fce094",
+  "public": "_f0770_fce094",
+  "system": "_f0770_fce094",
+  "templates": "_f0770_fce094",
+  "trash": "_f0770_fce094",
+  "users": "_f0770_fce094",
+  "videos": "_f0770_fce094",
+  "volumes": "_f0770_fce094",
+  "autoload": "_f0770_b3f6c0",
+  "bin": "_f0770_fce094",
+  "boot": "_f0770_fce094",
+  "build": "_f0770_text",
+  "colors": "_f0770_b3f6c0",
+  "compiler": "_f0770_b3f6c0",
+  "dev": "_f0770_fce094",
+  "doc": "_f0770_cda1ff",
+  "docs": "_f0770_cda1ff",
+  "etc": "_f0770_fce094",
+  "ftdetect": "_f0770_b3f6c0",
+  "ftplugin": "_f0770_b3f6c0",
+  "home": "_f0770_fce094",
+  "indent": "_f0770_b3f6c0",
+  "keymap": "_f0770_b3f6c0",
+  "lang": "_f0770_b3f6c0",
+  "lib": "_f0770_fce094",
+  "lsp": "_f0770_b3f6c0",
+  "lua": "_f0770_8cf8f7",
+  "media": "_f0770_fce094",
+  "mini.nvim": "_f0770_ffc0b9",
+  "mnt": "_f0770_fce094",
+  "node_modules": "_f0770_b3f6c0",
+  "nvim": "_f0770_b3f6c0",
+  "opt": "_f0770_fce094",
+  "pack": "_f0770_b3f6c0",
+  "parser": "_f0770_b3f6c0",
+  "plugin": "_f0770_b3f6c0",
+  "proc": "_f0770_fce094",
+  "queries": "_f0770_b3f6c0",
+  "root": "_f0770_fce094",
+  "rplugin": "_f0770_b3f6c0",
+  "sbin": "_f0770_fce094",
+  "snippets": "_f0770_fce094",
+  "spell": "_f0770_b3f6c0",
+  "src": "_f0770_cda1ff",
+  "srv": "_f0770_fce094",
+  "syntax": "_f0770_b3f6c0",
+  "test": "_f0770_8cf8f7",
+  "tests": "_f0770_8cf8f7",
+  "tmp": "_f0770_fce094",
+  "tutor": "_f0770_b3f6c0",
+  "usr": "_f0770_fce094",
+  "var": "_f0770_fce094"
+ },
+ "rootFolder": "_f024b_cda1ff",
+ "rootFolderExpanded": "_f0770_cda1ff",
+ "fileNames": {
+  ".ds_store": "_f0493_ffc0b9",
+  ".justfile": "_f05b7_fce094",
+  ".rhistory": "_f07d4_8cf8f7",
+  ".rprofile": "_f07d4_8cf8f7",
+  ".xcompose": "_f030c_fce094",
+  ".xdefaults": "_f0493_8cf8f7",
+  ".xpdefaults": "_f0493_8cf8f7",
+  ".xresources": "_f0493_8cf8f7",
+  ".a2psrc": "_f0493_a6dbff",
+  ".alias": "_e691_text",
+  ".alsoftrc": "_f0bc2_cda1ff",
+  ".arch-inventory": "_f08c7_8cf8f7",
+  ".article": "_f01ee_ffc0b9",
+  ".ash_history": "_e691_text",
+  ".asoundrc": "_f0493_cda1ff",
+  ".babelrc": "_f0626_fce094",
+  ".bash-aliases": "_e691_text",
+  ".bash-history": "_e691_text",
+  ".bash-logout": "_e691_text",
+  ".bash-profile": "_e691_text",
+  ".bash_aliases": "_e691_text",
+  ".bash_history": "_e691_text",
+  ".bash_logout": "_e691_text",
+  ".bash_profile": "_f0493_b3f6c0",
+  ".bashrc": "_f0493_b3f6c0",
+  ".black": "_e6b2_fce094",
+  ".bun_repl_history": "_f031e_fce094",
+  ".busted": "_f08b1_cda1ff",
+  ".cdrdao": "_f0493_ffc0b9",
+  ".chktexrc": "_f0493_text",
+  ".clang-format": "_e6a8_cda1ff",
+  ".clang-tidy": "_e6a8_cda1ff",
+  ".clangd": "_e6a8_cda1ff",
+  ".cling_history": "_f0672_cda1ff",
+  ".condarc": "_e6a8_cda1ff",
+  ".containerignore": "_f0493_text",
+  ".coveragerc": "_f0bc2_cda1ff",
+  ".cshrc": "_e691_text",
+  ".cuda-gdbinit": "_f023a_text",
+  ".cvsrc": "_f0493_fce094",
+  ".devscripts": "_e691_text",
+  ".dictrc": "_f0493_fce094",
+  ".dir_colors": "_f0af1_ffc0b9",
+  ".dircolors": "_f0af1_ffc0b9",
+  ".dockerignore": "_f0868_fce094",
+  ".editorconfig": "_e652_text",
+  ".emacs": "_e6b0_text",
+  ".env": "_f0214_text",
+  ".eslintrc": "_f0626_fce094",
+  ".exrc": "_e7c5_b3f6c0",
+  ".fdignore": "_f0493_fce094",
+  ".fennelrc": "_e6af_fce094",
+  ".fetchmailrc": "_f0493_text",
+  ".firebaserc": "_f0626_fce094",
+  ".followup": "_f01ee_ffc0b9",
+  ".gdbearlyinit": "_f023a_text",
+  ".gdbinit": "_f023a_text",
+  ".git": "_f02a2_fce094",
+  ".git-blame-ignore-revs": "_f0214_text",
+  ".gitattributes": "_f02a2_fce094",
+  ".gitconfig": "_f0493_fce094",
+  ".gitignore": "_f02a2_cda1ff",
+  ".gitkeep": "_f02a2_ffc0b9",
+  ".gitlab-ci.yml": "_f0ba0_fce094",
+  ".gitlint": "_f0bc2_cda1ff",
+  ".gitmodules": "_f0493_fce094",
+  ".gitolite.rc": "_e67e_cda1ff",
+  ".gnashpluginrc": "_f0493_b3f6c0",
+  ".gnashrc": "_f0493_b3f6c0",
+  ".gnuplot_history": "_f0e92_cda1ff",
+  ".gprc": "_f0af4_a6dbff",
+  ".gtkrc": "_f0493_cda1ff",
+  ".guile": "_f0627_text",
+  ".hintrc": "_f0626_fce094",
+  ".htaccess": "_f0493_b3f6c0",
+  ".hy-history": "_f0af5_text",
+  ".ignore": "_f0493_text",
+  ".indent.pro": "_f0276_b3f6c0",
+  ".inputrc": "_f0493_text",
+  ".irb_history": "_f0d2d_ffc0b9",
+  ".irbrc": "_f0d2d_ffc0b9",
+  ".jline-jython.history": "_f0320_fce094",
+  ".jscsrc": "_f0626_fce094",
+  ".jsfmtrc": "_f0626_fce094",
+  ".jshintrc": "_f0626_fce094",
+  ".kshrc": "_e691_text",
+  ".latexmkrc": "_e67e_cda1ff",
+  ".ldaprc": "_f0493_a6dbff",
+  ".letter": "_f01ee_ffc0b9",
+  ".lftprc": "_f0493_fce094",
+  ".lintstagedrc": "_f0626_fce094",
+  ".lips_repl_history": "_f0627_text",
+  ".login": "_e691_text",
+  ".lsl": "_f0af9_fce094",
+  ".lua_history": "_f08b1_cda1ff",
+  ".luacheckrc": "_f08b1_cda1ff",
+  ".luaurc": "_f0626_fce094",
+  ".m4_history": "_f0afa_fce094",
+  ".mailcap": "_f0493_a6dbff",
+  ".mailmap": "_f02a2_a6dbff",
+  ".makepkg.conf": "_f0493_text",
+  ".mambarc": "_e6a8_cda1ff",
+  ".mrxvtrc": "_f0493_cda1ff",
+  ".msmtprc": "_f0493_fce094",
+  ".mysql_history": "_f01bc_fce094",
+  ".netrc": "_f0493_ffc0b9",
+  ".netrwhist": "_e7c5_b3f6c0",
+  ".node_repl_history": "_f031e_fce094",
+  ".notmuch-config": "_f0bc2_cda1ff",
+  ".npmignore": "_f0493_text",
+  ".npmrc": "_f0bc2_cda1ff",
+  ".nvmrc": "_f0493_b3f6c0",
+  ".ocamlinit": "_e67a_fce094",
+  ".octaverc": "_f1978_8cf8f7",
+  ".oelint.cfg": "_f0bc2_cda1ff",
+  ".ondirrc": "_f0afc_a6dbff",
+  ".pam_environment": "_f0493_fce094",
+  ".pinerc": "_f01ee_ffc0b9",
+  ".pinercex": "_f01ee_ffc0b9",
+  ".povrayrc": "_f0493_8cf8f7",
+  ".prettierignore": "_e6b4_fce094",
+  ".prettierrc": "_f0626_fce094",
+  ".procmail": "_f01ee_8cf8f7",
+  ".procmailrc": "_f01ee_8cf8f7",
+  ".profile": "_e691_text",
+  ".pylintrc": "_f0bc2_cda1ff",
+  ".pypirc": "_f0bc2_cda1ff",
+  ".python_history": "_f0320_fce094",
+  ".pythonrc": "_f0320_fce094",
+  ".pythonstartup": "_f0320_fce094",
+  ".ratpoisonrc": "_f0493_b3f6c0",
+  ".reminders": "_f088c_cda1ff",
+  ".replyrc": "_f0bc2_cda1ff",
+  ".rgignore": "_f0493_fce094",
+  ".ripgreprc": "_f0493_text",
+  ".sawfishrc": "_e6b0_text",
+  ".sbclrc": "_e6b0_text",
+  ".screenrc": "_f0493_fce094",
+  ".skhdrc": "_f0b00_cda1ff",
+  ".slrnrc": "_f0493_fce094",
+  ".sqlite_history": "_f01bc_text",
+  ".stylelintrc": "_f0626_fce094",
+  ".swcrc": "_f0626_fce094",
+  ".swrc": "_f0626_fce094",
+  ".tclsh-history": "_f06d3_ffc0b9",
+  ".tclshrc": "_f06d3_ffc0b9",
+  ".tcshrc": "_e691_cda1ff",
+  ".tfrc": "_f0b01_ffc0b9",
+  ".tidyrc": "_f031d_8cf8f7",
+  ".tmux.conf": "_f0493_text",
+  ".trans": "_e768_b3f6c0",
+  ".ts_node_repl_history": "_f06e6_cda1ff",
+  ".viminfo": "_e7c5_8cf8f7",
+  ".vscodeignore": "_e8da_cda1ff",
+  ".vsconfig": "_f0626_fce094",
+  ".wakatime.cfg": "_f0bc2_cda1ff",
+  ".wget2rc": "_f0493_8cf8f7",
+  ".wgetrc": "_f0493_fce094",
+  ".wishrc": "_f06d3_ffc0b9",
+  ".wvdialrc": "_f0493_cda1ff",
+  ".x11vncrc": "_f0493_text",
+  ".xinitrc": "_f0493_8cf8f7",
+  ".xprofile": "_e691_text",
+  ".xsctcmdhistory": "_f06d3_ffc0b9",
+  ".xsdbcmdhistory": "_f06d3_ffc0b9",
+  ".zcompdump": "_e691_b3f6c0",
+  ".zfbfmarks": "_e691_b3f6c0",
+  ".zlogin": "_e691_b3f6c0",
+  ".zlogout": "_e691_b3f6c0",
+  ".zprofile": "_e691_b3f6c0",
+  ".zsh_history": "_e691_b3f6c0",
+  ".zshenv": "_e691_b3f6c0",
+  ".zshrc": "_f0493_b3f6c0",
+  "=tagging-method": "_f08c7_8cf8f7",
+  "apkbuild": "_f1064_8cf8f7",
+  "authors": "_f09aa_fce094",
+  "buck": "_e63a_b3f6c0",
+  "build": "_e63a_b3f6c0",
+  "brewfile": "_f0d2d_ffc0b9",
+  "changelog": "_f027b_8cf8f7",
+  "changelog.md": "_f027b_8cf8f7",
+  "cmakecache.txt": "_f1064_ffc0b9",
+  "cmakelists.txt": "_f1064_fce094",
+  "codeowners": "_f073b_cda1ff",
+  "code_of_conduct": "_f10f1_ffc0b9",
+  "code_of_conduct.md": "_f10f1_ffc0b9",
+  "commit_editmsg": "_f02a2_b3f6c0",
+  "contributing": "_f0ebe_cda1ff",
+  "contributing.md": "_f0ebe_cda1ff",
+  "copying": "_f09aa_fce094",
+  "cargo.lock": "_e6b2_fce094",
+  "compose": "_f030c_fce094",
+  "config.in": "_f0493_cda1ff",
+  "containerfile": "_f0868_8cf8f7",
+  "directory.build.props": "_f05c0_fce094",
+  "directory.build.targets": "_f05c0_fce094",
+  "directory.packages.props": "_f05c0_fce094",
+  "dockerfile": "_f0868_8cf8f7",
+  "edit_description": "_f02a2_b3f6c0",
+  "earthfile": "_f0af2_cda1ff",
+  "funding.yml": "_f01c1_b3f6c0",
+  "gnumakefile.am": "_f1064_cda1ff",
+  "gemfile": "_f0d2d_ffc0b9",
+  "gopkg.lock": "_e6b2_fce094",
+  "justfile": "_f05b7_fce094",
+  "jenkinsfile": "_e775_cda1ff",
+  "kbuild": "_f1064_text",
+  "kconfig": "_f0493_cda1ff",
+  "kconfig.debug": "_f0493_cda1ff",
+  "license": "_e60a_a6dbff",
+  "license.md": "_e60a_a6dbff",
+  "license.txt": "_e60a_a6dbff",
+  "manifest.in": "_f0320_cda1ff",
+  "merge_msg": "_f02a2_b3f6c0",
+  "makefile.am": "_f1064_cda1ff",
+  "muttngrc": "_f0493_cda1ff",
+  "muttrc": "_f0493_cda1ff",
+  "news": "_f0395_8cf8f7",
+  "news.debian": "_f0dd0_8cf8f7",
+  "news.dch": "_f0dd0_8cf8f7",
+  "news.md": "_f0395_8cf8f7",
+  "notes_editmsg": "_f02a2_b3f6c0",
+  "neomuttrc": "_f0493_b3f6c0",
+  "pkgbuild": "_f1064_cda1ff",
+  "pipfile": "_e6b2_fce094",
+  "pipfile.lock": "_f0626_fce094",
+  "pklproject": "_f0afd_8cf8f7",
+  "puppetfile": "_f0d2d_ffc0b9",
+  "readme": "_f4ed_fce094",
+  "readme.md": "_f4ed_fce094",
+  "readme.txt": "_f4ed_fce094",
+  "rakefile": "_f0d2d_ffc0b9",
+  "rantfile": "_f0d2d_ffc0b9",
+  "rprofile": "_f07d4_8cf8f7",
+  "rprofile.site": "_f07d4_8cf8f7",
+  "sconstruct": "_f0320_fce094",
+  "snakefile": "_f150e_b3f6c0",
+  "tag_editmsg": "_f02a2_b3f6c0",
+  "todo": "_f0756_cda1ff",
+  "todo.md": "_f0756_cda1ff",
+  "tiltfile": "_f0b01_fce094",
+  "vagrantfile": "_f0d2d_ffc0b9",
+  "workspace": "_e63a_b3f6c0",
+  "workspace.bzlmod": "_e63a_b3f6c0",
+  "xf86config": "_f0493_cda1ff",
+  "_exrc": "_e7c5_b3f6c0",
+  "_viminfo": "_e7c5_8cf8f7",
+  "a2psrc": "_f0493_a6dbff",
+  "allowed_signers": "_f0214_text",
+  "alsoft.conf": "_f0493_text",
+  "alsoft.ini": "_f0bc2_cda1ff",
+  "alsoftrc.sample": "_f0bc2_cda1ff",
+  "apt.conf": "_f0493_text",
+  "auto.master": "_f0493_text",
+  "bash.bashrc": "_e691_text",
+  "bashrc": "_e691_text",
+  "buf.lock": "_e6a8_cda1ff",
+  "build.xml": "_f0aee_ffc0b9",
+  "bun.lock": "_f0626_fce094",
+  "cabal.config": "_f0493_text",
+  "cabal.project": "_f0af0_8cf8f7",
+  "calendar": "_f00f5_ffc0b9",
+  "catalog": "_f0572_text",
+  "cfengine.conf": "_f0493_text",
+  "cgdbrc": "_f0493_ffc0b9",
+  "changelog.debian": "_f0dd0_8cf8f7",
+  "changelog.dch": "_f0dd0_8cf8f7",
+  "cm3.cfg": "_f0afa_b3f6c0",
+  "completed.data": "_f148b_cda1ff",
+  "composer.lock": "_f0626_fce094",
+  "condarc": "_e6a8_cda1ff",
+  "config.ld": "_f08b1_cda1ff",
+  "configure.ac": "_f0493_a6dbff",
+  "configure.in": "_f0493_a6dbff",
+  "constraints.txt": "_f160e_cda1ff",
+  "crontab": "_f0520_cda1ff",
+  "csh.cshrc": "_e691_text",
+  "csh.login": "_e691_text",
+  "csh.logout": "_e691_text",
+  "cuda-gdbinit": "_f023a_text",
+  "deno.lock": "_f0626_fce094",
+  "deno_history.txt": "_f09aa_fce094",
+  "denyhosts.conf": "_f0493_text",
+  "devscripts.conf": "_f0493_text",
+  "dict.conf": "_f0493_text",
+  "dune": "_e67a_b3f6c0",
+  "dune-file": "_e67a_b3f6c0",
+  "dune-project": "_e67a_b3f6c0",
+  "dune-workspace": "_e67a_b3f6c0",
+  "elinks.conf": "_f0493_text",
+  "example.gitolite.rc": "_e67e_cda1ff",
+  "exim.conf": "_f0493_text",
+  "exports": "_f0207_cda1ff",
+  "fdrupstream.log": "_f0dd0_8cf8f7",
+  "fennelrc": "_e6af_fce094",
+  "fglrxrc": "_f05c0_fce094",
+  "filter-rules": "_f0af2_8cf8f7",
+  "flake.lock": "_f0626_fce094",
+  "fonts.conf": "_f0493_text",
+  "fstab": "_f02ca_text",
+  "gdbearlyinit": "_f023a_text",
+  "gdbinit": "_f023a_text",
+  "git-rebase-todo": "_f02a2_cda1ff",
+  "gitolite.conf": "_f0493_text",
+  "gitolite.rc": "_e67e_cda1ff",
+  "gkrellmrc": "_f0493_ffc0b9",
+  "gnashpluginrc": "_f0493_b3f6c0",
+  "gnashrc": "_f0493_b3f6c0",
+  "go.sum": "_f07d3_a6dbff",
+  "go.work": "_f07d3_cda1ff",
+  "go.work.sum": "_f07d3_a6dbff",
+  "goaccess.conf": "_f0493_text",
+  "gtkrc": "_f0493_cda1ff",
+  "hypridle.conf": "_f0493_text",
+  "hyprland.conf": "_f0493_text",
+  "hyprlock.conf": "_f0493_text",
+  "hyprpaper.conf": "_f0493_text",
+  "indent.pro": "_f0276_b3f6c0",
+  "indentrc": "_f0276_b3f6c0",
+  "init.lua": "_f36f_b3f6c0",
+  "init.trans": "_e768_b3f6c0",
+  "inittab": "_f0af6_8cf8f7",
+  "inputrc": "_f0493_text",
+  "ipf.conf": "_f0493_text",
+  "ipf.rules": "_f0493_cda1ff",
+  "ipf6.conf": "_f0493_text",
+  "irb_history": "_f0d2d_ffc0b9",
+  "irbrc": "_f0d2d_ffc0b9",
+  "isyncrc": "_f0214_text",
+  "jbuild": "_e67a_b3f6c0",
+  "kitty.conf": "_f0493_text",
+  "latexmkrc": "_e67e_cda1ff",
+  "ldap.conf": "_f0493_text",
+  "ldaprc": "_f0493_a6dbff",
+  "lfrc": "_f0af9_cda1ff",
+  "lftp.conf": "_f0493_text",
+  "lilo.conf": "_f0493_text",
+  "lltxxxxx.txt": "_f0af4_ffc0b9",
+  "lynx.cfg": "_f0493_ffc0b9",
+  "m3makefile": "_f0afa_text",
+  "m3overrides": "_f0afa_text",
+  "mailcap": "_f0493_a6dbff",
+  "main.cf": "_f0493_fce094",
+  "main.cf.proto": "_f0493_fce094",
+  "makepkg.conf": "_f0493_text",
+  "mambarc": "_e6a8_cda1ff",
+  "man.config": "_f0493_cda1ff",
+  "matplotlibrc": "_e6a8_cda1ff",
+  "maxima-init.mac": "_f0afa_text",
+  "meson.build": "_f0afa_8cf8f7",
+  "meson.options": "_f0afa_8cf8f7",
+  "meson_options.txt": "_f0afa_8cf8f7",
+  "mimeapps.list": "_f0bc2_cda1ff",
+  "mix.lock": "_e62d_cda1ff",
+  "mplayer.conf": "_f0493_text",
+  "mpv.conf": "_f0493_text",
+  "mrxvtrc": "_f0493_cda1ff",
+  "msmtprc": "_f0493_fce094",
+  "mtab": "_f02ca_text",
+  "named.root": "_f0aef_a6dbff",
+  "nfs.conf": "_f0493_text",
+  "nfsmount.conf": "_f0493_text",
+  "npmrc": "_f0bc2_cda1ff",
+  "octave.conf": "_f0493_text",
+  "octaverc": "_f1978_8cf8f7",
+  "opam": "_f0afc_8cf8f7",
+  "opam.locked": "_f0afc_8cf8f7",
+  "osquery.conf": "_f0493_text",
+  "pacman.conf": "_f0493_text",
+  "pam_env.conf": "_f0493_text",
+  "paru.conf": "_f0493_text",
+  "pending.data": "_f148b_cda1ff",
+  "pf.conf": "_f0493_text",
+  "pinerc": "_f01ee_ffc0b9",
+  "pinercex": "_f01ee_ffc0b9",
+  "pip.conf": "_f0493_text",
+  "pixi.lock": "_e6a8_cda1ff",
+  "printcap": "_f042a_ffc0b9",
+  "psprint.conf": "_f0493_text",
+  "pudb.cfg": "_f0bc2_cda1ff",
+  "pylintrc": "_f0bc2_cda1ff",
+  "qmldir": "_f0493_8cf8f7",
+  "radvd.conf": "_f0493_text",
+  "ratpoisonrc": "_f0493_b3f6c0",
+  "rebar.config": "_e7b1_ffc0b9",
+  "requirements.in": "_f160e_cda1ff",
+  "requirements.txt": "_f160e_cda1ff",
+  "resolv.conf": "_f0493_text",
+  "ripgreprc": "_f0493_text",
+  "robots.txt": "_f06a9_text",
+  "rock_manifest": "_f08b1_cda1ff",
+  "sbclrc": "_e6b0_text",
+  "screenrc": "_f0493_fce094",
+  "sendmail.cf": "_f10dc_8cf8f7",
+  "setup.cfg": "_f0bc2_cda1ff",
+  "skhdrc": "_f0b00_cda1ff",
+  "smb.conf": "_f0493_text",
+  "snort.conf": "_f0493_text",
+  "sofficerc": "_f0bc2_cda1ff",
+  "squid.conf": "_f0493_text",
+  "ssh_config": "_f0493_b3f6c0",
+  "sshd_config": "_f0493_cda1ff",
+  "sudoers.tmp": "_f0493_text",
+  "symfony.lock": "_f0626_fce094",
+  "tags": "_f04fb_b3f6c0",
+  "tclsh.rc": "_f06d3_ffc0b9",
+  "tcsh.login": "_e691_cda1ff",
+  "tcsh.tcshrc": "_e691_cda1ff",
+  "termcap": "_f042a_ffc0b9",
+  "texdoc.cnf": "_f0493_text",
+  "texmf.cnf": "_f0493_cda1ff",
+  "tfrc": "_f0b01_ffc0b9",
+  "tidy.conf": "_f0493_text",
+  "tidyrc": "_f031d_8cf8f7",
+  "trustees.conf": "_f0493_text",
+  "undo.data": "_f148b_cda1ff",
+  "user-dirs.defaults": "_e691_text",
+  "user-dirs.dirs": "_e691_text",
+  "uv.lock": "_e6b2_fce094",
+  "vgrindefs": "_f0b03_cda1ff",
+  "vision.conf": "_f0493_text",
+  "wget2rc": "_f0493_8cf8f7",
+  "wgetrc": "_f0493_fce094",
+  "wvdial.conf": "_f0493_text",
+  "xdm-config": "_f0493_8cf8f7",
+  "xorg.conf": "_f0493_text",
+  "xorg.conf-4": "_f0493_cda1ff",
+  "yarn.lock": "_e6a8_cda1ff",
+  "zathurarc": "_f0493_ffc0b9"
+ },
+ "fileExtensions": {
+  "-sst": "_f0b00_a6dbff",
+  "3gp": "_f022b_fce094",
+  "4gh": "_f0af3_a6dbff",
+  "4gl": "_f0af3_a6dbff",
+  "4th": "_f0b3d_ffc0b9",
+  "7z": "_f05c4_8cf8f7",
+  "8th": "_f0b41_fce094",
+  "a": "_e637_cda1ff",
+  "ace": "_f0af9_a6dbff",
+  "c": "_f0671_8cf8f7",
+  "cfg": "_f0493_8cf8f7",
+  "containerfile": "_f0868_8cf8f7",
+  "def": "_f0af1_text",
+  "dockerfile": "_f0868_8cf8f7",
+  "e": "_f156b_fce094",
+  "ec": "_f01bc_text",
+  "eu": "_f0af2_ffc0b9",
+  "ew": "_f0af2_ffc0b9",
+  "ex": "_e62d_cda1ff",
+  "exu": "_f0af2_ffc0b9",
+  "exw": "_f0af2_ffc0b9",
+  "f": "_f121a_cda1ff",
+  "f03": "_f121a_cda1ff",
+  "f08": "_f121a_cda1ff",
+  "f77": "_f121a_cda1ff",
+  "f90": "_f121a_cda1ff",
+  "f95": "_f121a_cda1ff",
+  "for": "_f121a_cda1ff",
+  "fpp": "_f121a_cda1ff",
+  "ftn": "_f121a_cda1ff",
+  "h": "_f0af5_cda1ff",
+  "inf": "_f0af6_fce094",
+  "ini": "_f0bc2_cda1ff",
+  "jal": "_f0af7_a6dbff",
+  "just": "_f05b7_fce094",
+  "kl": "_f06a9_text",
+  "l": "_f0af9_fce094",
+  "mod": "_f0afa_a6dbff",
+  "modx": "_f0aff_a6dbff",
+  "opl": "_f0afc_cda1ff",
+  "pl": "_e67e_cda1ff",
+  "prg": "_f0af0_cda1ff",
+  "r": "_f07d4_8cf8f7",
+  "rd": "_f07d4_cda1ff",
+  "rmd": "_f0354_cda1ff",
+  "rnw": "_f07d4_b3f6c0",
+  "rrst": "_f0aff_b3f6c0",
+  "s": "_e637_cda1ff",
+  "sub": "_f06a9_text",
+  "sys": "_f0b5f_text",
+  "sysx": "_f0aff_a6dbff",
+  "smd": "_f0354_cda1ff",
+  "snw": "_f07d4_b3f6c0",
+  "srst": "_f0aff_b3f6c0",
+  "tiltfile": "_f0b01_fce094",
+  "_sst": "_f0b00_a6dbff",
+  "a43": "_f02d8_fce094",
+  "a65": "_e637_ffc0b9",
+  "a68": "_f0214_text",
+  "a90": "_f02d8_fce094",
+  "aac": "_f0223_fce094",
+  "aap": "_f0aee_fce094",
+  "abap": "_f0aee_b3f6c0",
+  "abc": "_f075a_cda1ff",
+  "abl": "_f0aee_cda1ff",
+  "abnf": "_f0aee_fce094",
+  "aconfig": "_f021a_ffc0b9",
+  "action": "_f0afd_fce094",
+  "ad": "_f0493_8cf8f7",
+  "ada": "_f1077_cda1ff",
+  "adb": "_f1077_cda1ff",
+  "ado": "_f076b_ffc0b9",
+  "adoc": "_f0ab6_fce094",
+  "ads": "_f1077_cda1ff",
+  "afm": "_e7b4_fce094",
+  "ahk": "_f0aee_fce094",
+  "ai": "_e7b4_fce094",
+  "aidl": "_f0aee_fce094",
+  "aif": "_f0223_a6dbff",
+  "al": "_e67e_cda1ff",
+  "allowed_signers": "_f0214_text",
+  "am": "_f0af2_b3f6c0",
+  "aml": "_f0aee_cda1ff",
+  "applescript": "_f0035_fce094",
+  "arr": "_f0afd_8cf8f7",
+  "art": "_f0aee_cda1ff",
+  "as": "_f0aee_cda1ff",
+  "asa": "_f0aee_b3f6c0",
+  "asc": "_f0214_text",
+  "asciidoc": "_f0ab6_fce094",
+  "asd": "_e6b0_text",
+  "asm": "_e637_cda1ff",
+  "asn": "_f0aee_8cf8f7",
+  "asn1": "_f0aee_8cf8f7",
+  "asp": "_f0aee_b3f6c0",
+  "ass": "_f0a16_fce094",
+  "astro": "_e6b3_fce094",
+  "asy": "_f0aee_cda1ff",
+  "at": "_f0493_a6dbff",
+  "atg": "_f0af0_ffc0b9",
+  "atl": "_f0aee_cda1ff",
+  "atom": "_f05c0_fce094",
+  "au3": "_f0aee_a6dbff",
+  "aux": "_e69b_b3f6c0",
+  "ave": "_f0aee_text",
+  "avi": "_f022b_text",
+  "awk": "_e691_text",
+  "axi": "_f0afb_8cf8f7",
+  "axs": "_f0afb_8cf8f7",
+  "bas": "_f0aef_cda1ff",
+  "bash": "_e691_text",
+  "bass": "_f02c4_8cf8f7",
+  "bat": "_f0bc2_b3f6c0",
+  "bats": "_f0214_text",
+  "bazel": "_e63a_b3f6c0",
+  "bazelrc": "_f0214_text",
+  "bb": "_f00eb_fce094",
+  "bbappend": "_f00eb_fce094",
+  "bbclass": "_f00eb_fce094",
+  "bbl": "_e69b_b3f6c0",
+  "bbx": "_e69b_b3f6c0",
+  "bc": "_f0aef_a6dbff",
+  "bd": "_f0626_fce094",
+  "bda": "_f0626_fce094",
+  "bdf": "_f06d6_ffc0b9",
+  "beamer": "_e69b_b3f6c0",
+  "bean": "_f0aef_cda1ff",
+  "beancount": "_f0aef_cda1ff",
+  "bi": "_f0aef_cda1ff",
+  "bib": "_f125f_fce094",
+  "bicep": "_e63b_a6dbff",
+  "bicepparam": "_e63b_cda1ff",
+  "bl": "_f0aef_cda1ff",
+  "blp": "_f0821_8cf8f7",
+  "bm": "_f0aef_cda1ff",
+  "bmp": "_f021f_b3f6c0",
+  "bms": "_f0afe_text",
+  "bp": "_f0aef_fce094",
+  "brf": "_e69b_b3f6c0",
+  "brs": "_f0aef_cda1ff",
+  "bs": "_f0aef_cda1ff",
+  "bsd": "_f0aef_cda1ff",
+  "bsdl": "_f0aef_cda1ff",
+  "bst": "_f0aef_a6dbff",
+  "bt": "_f0fa1_fce094",
+  "btm": "_f0aef_b3f6c0",
+  "builder": "_f0d2d_ffc0b9",
+  "bxl": "_e63a_b3f6c0",
+  "bxml": "_f05c0_fce094",
+  "bz": "_f05c4_fce094",
+  "bz2": "_f05c4_fce094",
+  "bz3": "_f05c4_fce094",
+  "bzl": "_e63a_b3f6c0",
+  "c++": "_f0672_cda1ff",
+  "c++m": "_f0672_cda1ff",
+  "c3": "_f0671_cda1ff",
+  "c3i": "_f0671_cda1ff",
+  "c3t": "_f0671_cda1ff",
+  "cabal": "_f0c92_8cf8f7",
+  "cairo": "_f0af0_fce094",
+  "cake": "_f031b_b3f6c0",
+  "capnp": "_f0af0_8cf8f7",
+  "cast": "_f022b_ffc0b9",
+  "cbl": "_f133c_8cf8f7",
+  "cbx": "_e69b_b3f6c0",
+  "cc": "_f0672_cda1ff",
+  "ccm": "_f0672_cda1ff",
+  "cdc": "_f0eeb_ffc0b9",
+  "cdf": "_f0b00_text",
+  "cdl": "_f0af0_fce094",
+  "cdxml": "_f05c0_fce094",
+  "cedar": "_f0405_b3f6c0",
+  "cel": "_f0214_text",
+  "cer": "_f0307_fce094",
+  "cfc": "_f0af0_ffc0b9",
+  "cff": "_e6a8_cda1ff",
+  "cfi": "_f0af0_ffc0b9",
+  "cfm": "_f0af0_ffc0b9",
+  "ch": "_f0af0_8cf8f7",
+  "chai": "_f0d9e_fce094",
+  "chatito": "_f0af0_a6dbff",
+  "chf": "_f0af0_a6dbff",
+  "cho": "_f0af0_b3f6c0",
+  "chopro": "_f0af0_b3f6c0",
+  "chordpro": "_f0af0_b3f6c0",
+  "chs": "_f0c92_b3f6c0",
+  "cj": "_f0af0_8cf8f7",
+  "cjs": "_f031e_fce094",
+  "ck": "_f0af0_8cf8f7",
+  "cl": "_e6b0_text",
+  "class": "_f076b_ffc0b9",
+  "clj": "_e768_b3f6c0",
+  "cljc": "_e768_b3f6c0",
+  "cljs": "_e768_b3f6c0",
+  "cljx": "_e768_b3f6c0",
+  "clo": "_e69b_b3f6c0",
+  "clp": "_f0af7_cda1ff",
+  "cls": "_f011a_fce094",
+  "cm": "_f0b03_a6dbff",
+  "cmake": "_f1064_fce094",
+  "cmd": "_f0bc2_b3f6c0",
+  "cmm": "_f0b01_a6dbff",
+  "cmmt": "_f0b01_a6dbff",
+  "cmod": "_f0af0_a6dbff",
+  "cob": "_f133c_8cf8f7",
+  "code-snippets": "_f0626_fce094",
+  "com": "_f0af1_cda1ff",
+  "comp": "_f0af4_a6dbff",
+  "con": "_f0af0_a6dbff",
+  "cook": "_f0198_8cf8f7",
+  "corn": "_f07b8_fce094",
+  "cpon": "_f0af0_a6dbff",
+  "cpp": "_f0672_cda1ff",
+  "cppm": "_f0672_cda1ff",
+  "cppobjdump": "_f0afc_a6dbff",
+  "cps": "_f0626_fce094",
+  "cpt": "_f031d_fce094",
+  "cpy": "_f133c_8cf8f7",
+  "cql": "_f0af0_fce094",
+  "cr": "_e62f_text",
+  "crd": "_f0af0_b3f6c0",
+  "crdpro": "_f0af0_b3f6c0",
+  "crm": "_f0af0_b3f6c0",
+  "crt": "_f0307_fce094",
+  "cs": "_f031b_b3f6c0",
+  "csc": "_f0af0_8cf8f7",
+  "csdl": "_f0af0_a6dbff",
+  "csh": "_e691_text",
+  "cshtml": "_f0214_text",
+  "csp": "_f0af0_cda1ff",
+  "csproj": "_f05c0_fce094",
+  "csr": "_f0307_fce094",
+  "css": "_f031c_cda1ff",
+  "csv": "_e64a_b3f6c0",
+  "csx": "_f031b_b3f6c0",
+  "ctags": "_f0493_text",
+  "ctl": "_f06e4_cda1ff",
+  "cto": "_f0214_text",
+  "ctp": "_f031f_cda1ff",
+  "cts": "_f06e6_cda1ff",
+  "cu": "_e64b_b3f6c0",
+  "cue": "_f075a_fce094",
+  "cuh": "_e64b_b3f6c0",
+  "cxx": "_f0672_cda1ff",
+  "cxxm": "_f0672_cda1ff",
+  "cygport": "_e691_text",
+  "cyn": "_f0672_fce094",
+  "cypher": "_f0af0_fce094",
+  "d": "_e7af_b3f6c0",
+  "dart": "_e798_8cf8f7",
+  "dax": "_f0af1_8cf8f7",
+  "dcd": "_f0af1_a6dbff",
+  "dcl": "_f0af0_8cf8f7",
+  "demo": "_f0afa_text",
+  "desc": "_f0af1_a6dbff",
+  "desktop": "_f0379_cda1ff",
+  "dfy": "_f0af1_fce094",
+  "dhall": "_f03ea_fce094",
+  "diff": "_f0993_ffc0b9",
+  "directory": "_f0379_cda1ff",
+  "dj": "_f0af1_fce094",
+  "djot": "_f0af1_fce094",
+  "dm1": "_f0afa_text",
+  "dm2": "_f0afa_text",
+  "dm3": "_f0afa_text",
+  "dmt": "_f0afa_text",
+  "do": "_f076b_ffc0b9",
+  "dob": "_f06e4_cda1ff",
+  "doc": "_f1392_cda1ff",
+  "docm": "_f1392_cda1ff",
+  "docx": "_f1392_cda1ff",
+  "dot": "_f1392_cda1ff",
+  "dotx": "_f1392_cda1ff",
+  "dpr": "_f190a_ffc0b9",
+  "drac": "_f0b5f_text",
+  "drc": "_f0b5f_text",
+  "drt": "_e798_8cf8f7",
+  "ds": "_f0af1_b3f6c0",
+  "dsl": "_f0b00_8cf8f7",
+  "dsm": "_f06e4_cda1ff",
+  "dsp": "_f0af3_fce094",
+  "dsr": "_f06e4_cda1ff",
+  "dtd": "_f0af1_a6dbff",
+  "dtml": "_f031d_fce094",
+  "dts": "_f0af1_ffc0b9",
+  "dtsi": "_f0af1_ffc0b9",
+  "dtso": "_f0af1_ffc0b9",
+  "dtx": "_e69b_b3f6c0",
+  "dylan": "_f0af1_ffc0b9",
+  "ebuild": "_e691_text",
+  "ecd": "_f0af2_cda1ff",
+  "eclass": "_e691_text",
+  "ed": "_f0214_text",
+  "edf": "_f0af2_a6dbff",
+  "edif": "_f0af2_a6dbff",
+  "edn": "_e768_b3f6c0",
+  "edo": "_f0af2_a6dbff",
+  "eex": "_e62d_fce094",
+  "el": "_e6b0_text",
+  "elm": "_e62c_cda1ff",
+  "elv": "_e691_b3f6c0",
+  "eml": "_f01ee_ffc0b9",
+  "eni": "_f0af0_a6dbff",
+  "ent": "_f0af1_a6dbff",
+  "env": "_f0214_text",
+  "envrc": "_e691_text",
+  "epp": "_e631_fce094",
+  "epro": "_f0671_8cf8f7",
+  "eps": "_e7b4_ffc0b9",
+  "eps_tex": "_e69b_b3f6c0",
+  "epsf": "_e7b4_fce094",
+  "epsi": "_e7b4_fce094",
+  "erb": "_f0d2d_fce094",
+  "erl": "_e7b1_ffc0b9",
+  "errsum": "_f0af5_ffc0b9",
+  "es": "_f031e_fce094",
+  "esdl": "_f01bc_a6dbff",
+  "ev": "_f0af5_ffc0b9",
+  "exe": "_f05b3_ffc0b9",
+  "exp": "_f0af2_text",
+  "exs": "_e653_cda1ff",
+  "eyaml": "_e6a8_cda1ff",
+  "factor": "_f0af3_cda1ff",
+  "fal": "_f15c6_fce094",
+  "fan": "_f0af3_cda1ff",
+  "fb": "_f0af3_fce094",
+  "fc": "_f0af3_a6dbff",
+  "fdr": "_f0af0_cda1ff",
+  "feature": "_f0af0_cda1ff",
+  "fex": "_f0af3_cda1ff",
+  "fga": "_f0214_text",
+  "filter": "_f0afd_cda1ff",
+  "fir": "_f0af3_b3f6c0",
+  "fish": "_e691_text",
+  "flac": "_f0223_fce094",
+  "flix": "_f0af3_b3f6c0",
+  "fnl": "_e6af_fce094",
+  "fnlm": "_e6af_fce094",
+  "focexec": "_f0af3_cda1ff",
+  "fortran": "_f121a_cda1ff",
+  "fpc": "_f1064_ffc0b9",
+  "frag": "_f0af4_a6dbff",
+  "frm": "_f0af3_a6dbff",
+  "frt": "_f0aff_text",
+  "fs": "_e7a7_8cf8f7",
+  "fsh": "_f0af3_fce094",
+  "fsi": "_e7a7_8cf8f7",
+  "fsl": "_f0af3_a6dbff",
+  "fsproj": "_f05c0_fce094",
+  "fsx": "_e7a7_8cf8f7",
+  "ft": "_f0b3d_ffc0b9",
+  "fth": "_f0b3d_ffc0b9",
+  "ftl": "_f0af3_cda1ff",
+  "fusion": "_f0af3_fce094",
+  "fwt": "_f0af3_cda1ff",
+  "g": "_f0afd_ffc0b9",
+  "g4": "_f0aee_fce094",
+  "gawk": "_e691_text",
+  "gd": "_e65f_fce094",
+  "gdb": "_f023a_text",
+  "gdmo": "_f0af4_8cf8f7",
+  "gdshader": "_e65f_cda1ff",
+  "ged": "_f0af4_ffc0b9",
+  "gel": "_f0af4_a6dbff",
+  "gemini": "_f0a81_cda1ff",
+  "gemspec": "_f0d2d_ffc0b9",
+  "geojson": "_f0626_fce094",
+  "geom": "_f0af4_a6dbff",
+  "ghostty": "_f0214_text",
+  "gif": "_f0d78_cda1ff",
+  "gift": "_f0e44_ffc0b9",
+  "gjs": "_f031e_ffc0b9",
+  "gleam": "_f09a5_cda1ff",
+  "glsl": "_f0af4_a6dbff",
+  "gmi": "_f0a81_cda1ff",
+  "gn": "_f0af4_text",
+  "gni": "_f0af4_text",
+  "gnuplot": "_f0e92_cda1ff",
+  "go": "_f07d3_cda1ff",
+  "gp": "_f0af4_a6dbff",
+  "gpi": "_f0e92_cda1ff",
+  "gpr": "_f1077_cda1ff",
+  "gql": "_f0877_ffc0b9",
+  "gradle": "_e775_cda1ff",
+  "graphql": "_f0877_ffc0b9",
+  "graphqls": "_f0877_ffc0b9",
+  "grc": "_e6a8_cda1ff",
+  "gretl": "_f0af4_a6dbff",
+  "groff": "_f0af4_fce094",
+  "groovy": "_e775_cda1ff",
+  "gs": "_f0af4_cda1ff",
+  "gsp": "_f0af4_fce094",
+  "gts": "_f06e6_ffc0b9",
+  "gv": "_f1049_cda1ff",
+  "gyp": "_f0af4_cda1ff",
+  "gypi": "_f0af4_cda1ff",
+  "gz": "_f05c4_text",
+  "h32": "_f02d8_fce094",
+  "h80": "_f02d8_fce094",
+  "h86": "_f02d8_fce094",
+  "ha": "_f0af5_ffc0b9",
+  "hack": "_f0af5_cda1ff",
+  "hackpartial": "_f0af5_cda1ff",
+  "haml": "_f0174_text",
+  "hb": "_f0af5_b3f6c0",
+  "hbs": "_f031e_b3f6c0",
+  "hcl": "_f0af5_cda1ff",
+  "hdl": "_f035b_b3f6c0",
+  "heex": "_e62d_ffc0b9",
+  "hex": "_f02d8_fce094",
+  "hgrc": "_f0493_8cf8f7",
+  "hh": "_f0672_cda1ff",
+  "hip": "_f0214_text",
+  "hjson": "_f0626_b3f6c0",
+  "hlp": "_f0128_ffc0b9",
+  "hlsl": "_f0214_text",
+  "hog": "_f0af5_fce094",
+  "hoon": "_f0af5_a6dbff",
+  "hpp": "_f0672_cda1ff",
+  "hrl": "_e7b1_ffc0b9",
+  "hs": "_f0c92_cda1ff",
+  "hs-boot": "_f0c92_cda1ff",
+  "hsc": "_f0c92_cda1ff",
+  "hsig": "_f0c92_cda1ff",
+  "hsm": "_f0af5_a6dbff",
+  "ht": "_f0af5_fce094",
+  "htb": "_f0af5_text",
+  "htm": "_f031d_fce094",
+  "html": "_f031d_fce094",
+  "htpp": "_f0af5_a6dbff",
+  "htt": "_f0af5_text",
+  "http": "_f0337_fce094",
+  "hujson": "_f0626_fce094",
+  "hurl": "_f0af5_b3f6c0",
+  "hw": "_f0493_a6dbff",
+  "hws": "_f04ce_fce094",
+  "hx": "_f0af5_text",
+  "hxx": "_f0672_cda1ff",
+  "hy": "_f0af5_text",
+  "hylo": "_f0af5_fce094",
+  "i": "_f0afd_b3f6c0",
+  "i3": "_f0afa_ffc0b9",
+  "iba": "_f0af6_fce094",
+  "ibi": "_f0af6_fce094",
+  "ice": "_f09fb_text",
+  "icl": "_f0af0_8cf8f7",
+  "icn": "_f0af6_b3f6c0",
+  "ics": "_f0214_text",
+  "idl": "_f0af6_ffc0b9",
+  "idr": "_f0af6_text",
+  "ig": "_f0afa_ffc0b9",
+  "ih": "_f0afd_text",
+  "ihe": "_f02d8_fce094",
+  "ihex": "_f02d8_fce094",
+  "ihlp": "_f0128_ffc0b9",
+  "ihx": "_f02d8_fce094",
+  "ii": "_f0af6_cda1ff",
+  "ijs": "_f0af7_cda1ff",
+  "il": "_f0b00_text",
+  "ils": "_f0b00_text",
+  "ily": "_f13a6_fce094",
+  "imata": "_f076b_ffc0b9",
+  "imp": "_f0aef_fce094",
+  "inc": "_f0afd_cda1ff",
+  "ind": "_e69b_b3f6c0",
+  "inko": "_f15c6_b3f6c0",
+  "inl": "_f0672_cda1ff",
+  "ino": "_f34b_cda1ff",
+  "ins": "_e69b_b3f6c0",
+  "install": "_e691_text",
+  "int": "_f02d8_fce094",
+  "intr": "_f0af1_text",
+  "ipd": "_e63a_ffc0b9",
+  "ipkg": "_f0af6_text",
+  "ipp": "_f0672_cda1ff",
+  "ipy": "_f0320_fce094",
+  "ipynb": "_f082e_fce094",
+  "isc": "_f0afa_a6dbff",
+  "ispc": "_f0214_text",
+  "isph": "_f0214_text",
+  "iss": "_f03d7_8cf8f7",
+  "ist": "_f0af6_a6dbff",
+  "it": "_f0afd_text",
+  "itcl": "_f06d3_ffc0b9",
+  "itk": "_f06d3_ffc0b9",
+  "its": "_f0af1_ffc0b9",
+  "ixx": "_f0672_cda1ff",
+  "j73": "_f0af7_text",
+  "jacl": "_f06d3_ffc0b9",
+  "janet": "_f0af7_fce094",
+  "jav": "_f0b37_fce094",
+  "java": "_f0b37_fce094",
+  "javascript": "_f031e_fce094",
+  "jgr": "_f0af7_text",
+  "jinja": "_e66f_ffc0b9",
+  "jj": "_f0b37_ffc0b9",
+  "jjdescription": "_f1a0e_fce094",
+  "jjt": "_f0b37_ffc0b9",
+  "jl": "_e624_cda1ff",
+  "journal": "_f1ab9_8cf8f7",
+  "jov": "_f0af7_text",
+  "jovial": "_f0af7_text",
+  "jpeg": "_f0225_fce094",
+  "jpg": "_f0225_fce094",
+  "jpl": "_f0af7_a6dbff",
+  "jpr": "_f0af7_a6dbff",
+  "jq": "_f0626_8cf8f7",
+  "jrexx": "_f0aff_b3f6c0",
+  "js": "_f031e_fce094",
+  "jsh": "_f0b37_fce094",
+  "jsm": "_f031e_fce094",
+  "json": "_f0626_fce094",
+  "json-patch": "_f0626_fce094",
+  "json5": "_f0626_fce094",
+  "jsonc": "_f0626_fce094",
+  "jsonl": "_f0626_fce094",
+  "jsonld": "_f0214_text",
+  "jsonnet": "_f0af7_fce094",
+  "jsonp": "_f0626_fce094",
+  "jsp": "_f0af7_cda1ff",
+  "jsx": "_e625_cda1ff",
+  "jupyterlab-settings": "_f0626_fce094",
+  "k": "_f0af8_fce094",
+  "kdl": "_f0af8_text",
+  "kerml": "_f0af8_b3f6c0",
+  "keymap": "_f0af1_ffc0b9",
+  "kix": "_f0af8_ffc0b9",
+  "kk": "_f0af8_b3f6c0",
+  "kos": "_f0af8_cda1ff",
+  "ks": "_f0af8_text",
+  "ksh": "_e691_text",
+  "ksy": "_e6a8_cda1ff",
+  "kt": "_f1219_8cf8f7",
+  "ktm": "_f1219_8cf8f7",
+  "kts": "_f1219_8cf8f7",
+  "kv": "_f0af8_8cf8f7",
+  "kyaml": "_e6a8_cda1ff",
+  "kyml": "_e6a8_cda1ff",
+  "l++": "_f0af9_fce094",
+  "la": "_e691_text",
+  "lai": "_e691_text",
+  "lalrpop": "_f1617_b3f6c0",
+  "latex": "_e69b_b3f6c0",
+  "latte": "_f0176_fce094",
+  "lc": "_f0627_b3f6c0",
+  "ld": "_f0af9_cda1ff",
+  "ldg": "_f1ab9_8cf8f7",
+  "ldif": "_f0af9_cda1ff",
+  "lean": "_f13a6_cda1ff",
+  "ledger": "_f1ab9_8cf8f7",
+  "leex": "_e62d_fce094",
+  "leo": "_f0a82_fce094",
+  "less": "_f031c_cda1ff",
+  "lex": "_f0af9_fce094",
+  "lgt": "_f0af9_fce094",
+  "lhs": "_e61f_cda1ff",
+  "lib": "_f0af3_fce094",
+  "libsonnet": "_f0af7_fce094",
+  "lid": "_f0af1_fce094",
+  "lidr": "_f0af9_cda1ff",
+  "liq": "_f0439_cda1ff",
+  "liquid": "_e670_b3f6c0",
+  "lisp": "_e6b0_text",
+  "lite": "_f0af9_a6dbff",
+  "livemd": "_f00be_b3f6c0",
+  "ll": "_f0af9_a6dbff",
+  "lm3": "_f0afa_ffc0b9",
+  "lo": "_e691_text",
+  "loe": "_e69b_b3f6c0",
+  "lof": "_e69b_b3f6c0",
+  "lot": "_f0d08_text",
+  "lotos": "_f0d08_text",
+  "lou": "_f0af9_a6dbff",
+  "lout": "_f0af9_a6dbff",
+  "lpc": "_f0af9_text",
+  "lpe": "_f0b5f_text",
+  "lpr": "_f190a_ffc0b9",
+  "lrc": "_f0af9_fce094",
+  "lsl": "_f0af9_fce094",
+  "lsp": "_e6b0_text",
+  "lss": "_f0af9_cda1ff",
+  "lst": "_e637_cda1ff",
+  "lt": "_f0af9_a6dbff",
+  "lte": "_f0176_fce094",
+  "ltx": "_e69b_b3f6c0",
+  "lua": "_f08b1_cda1ff",
+  "luau": "_f08b1_b3f6c0",
+  "lvs": "_f0b5f_text",
+  "lxx": "_f0af9_fce094",
+  "ly": "_f13a6_fce094",
+  "m": "_f0fc8_fce094",
+  "m3": "_f0afa_ffc0b9",
+  "m3u": "_f0cb8_fce094",
+  "m3u8": "_f0cb8_fce094",
+  "m4": "_f0afa_fce094",
+  "m4a": "_f0223_cda1ff",
+  "m4gl": "_f0af3_a6dbff",
+  "m4v": "_f022b_fce094",
+  "mac": "_e637_cda1ff",
+  "mak": "_f1064_text",
+  "man": "_f0afb_a6dbff",
+  "map": "_f0493_text",
+  "mar": "_e637_cda1ff",
+  "markdown": "_f0354_text",
+  "marko": "_f0214_text",
+  "mas": "_f0afa_fce094",
+  "masm": "_e637_cda1ff",
+  "mason": "_f1322_text",
+  "master": "_f0afa_fce094",
+  "mat": "_f0aff_text",
+  "mata": "_f076b_ffc0b9",
+  "mbsyncrc": "_f0214_text",
+  "mc": "_f0afa_fce094",
+  "mch": "_f0aef_fce094",
+  "mcmeta": "_f0626_fce094",
+  "mcs": "_f02d8_fce094",
+  "md": "_f0354_text",
+  "mdd": "_e691_text",
+  "mdh": "_f0671_8cf8f7",
+  "mdown": "_f0354_text",
+  "mdwn": "_f0354_text",
+  "me": "_f0afb_a6dbff",
+  "mel": "_f0afa_cda1ff",
+  "mermaid": "_f0afa_a6dbff",
+  "mf": "_f0afa_a6dbff",
+  "mg": "_f0afa_ffc0b9",
+  "mgl": "_f0afa_a6dbff",
+  "mgp": "_f0afa_cda1ff",
+  "mhtml": "_f1322_text",
+  "mib": "_f0afa_a6dbff",
+  "mill": "_e737_ffc0b9",
+  "mix": "_f0afa_ffc0b9",
+  "mixal": "_f0afa_ffc0b9",
+  "mjs": "_f031e_fce094",
+  "mk": "_f1064_text",
+  "mkd": "_f0354_text",
+  "mkdn": "_f0354_text",
+  "mkii": "_e69b_b3f6c0",
+  "mkiv": "_e69b_b3f6c0",
+  "mklx": "_e69b_b3f6c0",
+  "mkv": "_f022b_b3f6c0",
+  "mkvi": "_e69b_b3f6c0",
+  "mkxl": "_e69b_b3f6c0",
+  "ml": "_e67a_fce094",
+  "mli": "_e67a_fce094",
+  "mlip": "_e67a_fce094",
+  "mlir": "_f0afa_b3f6c0",
+  "mll": "_e67a_fce094",
+  "mlp": "_e67a_fce094",
+  "mlt": "_e67a_fce094",
+  "mly": "_e67a_fce094",
+  "mm": "_f0afb_a6dbff",
+  "mmd": "_f0afa_a6dbff",
+  "mmdc": "_f0afa_a6dbff",
+  "mmi": "_f05c0_fce094",
+  "mmp": "_f0afa_text",
+  "mms": "_f0afa_ffc0b9",
+  "mo": "_f0af4_8cf8f7",
+  "moc": "_f0672_cda1ff",
+  "module": "_f0493_a6dbff",
+  "mof": "_f0afa_cda1ff",
+  "mojo": "_f0238_ffc0b9",
+  "mom": "_f0af4_fce094",
+  "monk": "_f0afa_a6dbff",
+  "moo": "_f0afa_fce094",
+  "moon": "_f0f65_text",
+  "mot": "_f035b_cda1ff",
+  "mov": "_f022b_a6dbff",
+  "move": "_f01be_8cf8f7",
+  "mp": "_f0afa_cda1ff",
+  "mp3": "_f0223_cda1ff",
+  "mp4": "_f022b_cda1ff",
+  "mpd": "_f05c0_fce094",
+  "mpeg": "_f022b_cda1ff",
+  "mpg": "_f022b_cda1ff",
+  "mpiv": "_f0afa_cda1ff",
+  "mpl": "_f0c93_ffc0b9",
+  "mplstyle": "_e6a8_cda1ff",
+  "mpp": "_f0672_cda1ff",
+  "mpvi": "_f0afa_cda1ff",
+  "mpxl": "_f0afa_cda1ff",
+  "ms": "_f0b05_fce094",
+  "msc": "_f0b05_fce094",
+  "msf": "_f0b05_fce094",
+  "msql": "_f01bc_text",
+  "mss": "_f0afa_text",
+  "mst": "_f0af6_a6dbff",
+  "mts": "_f06e6_cda1ff",
+  "mu": "_f0afa_a6dbff",
+  "mush": "_f0afa_cda1ff",
+  "music": "_f0627_text",
+  "mustache": "_f15de_cda1ff",
+  "mv": "_f0c93_ffc0b9",
+  "mw": "_f05ac_8cf8f7",
+  "mws": "_f0c93_ffc0b9",
+  "my": "_f0afa_a6dbff",
+  "mysql": "_f01bc_fce094",
+  "n1ql": "_f0afb_fce094",
+  "nanorc": "_f0493_fce094",
+  "nasm": "_e637_cda1ff",
+  "nav": "_e69b_b3f6c0",
+  "nb": "_f0628_cda1ff",
+  "nbt": "_f0afb_cda1ff",
+  "ncf": "_f0afb_fce094",
+  "ncl": "_f0afb_ffc0b9",
+  "neon": "_f0214_text",
+  "nginx": "_f0c13_b3f6c0",
+  "nim": "_e677_fce094",
+  "nimble": "_e677_fce094",
+  "nims": "_e677_fce094",
+  "ninja": "_f0774_text",
+  "nix": "_f1105_cda1ff",
+  "nlo": "_e69b_b3f6c0",
+  "nlp": "_f0214_text",
+  "nls": "_e69b_b3f6c0",
+  "nmconnection": "_f0493_cda1ff",
+  "norg": "_e847_8cf8f7",
+  "nq": "_f1049_text",
+  "nqc": "_f1288_fce094",
+  "nql": "_f0afb_fce094",
+  "nr": "_f0afb_a6dbff",
+  "nse": "_f08b1_cda1ff",
+  "nsh": "_f0afb_cda1ff",
+  "nsi": "_f0afb_cda1ff",
+  "nt": "_f1049_b3f6c0",
+  "nu": "_e691_cda1ff",
+  "nut": "_f483_text",
+  "obj": "_f01a7_text",
+  "objdump": "_f0afc_a6dbff",
+  "obl": "_f0afc_8cf8f7",
+  "oblivion": "_f0afc_8cf8f7",
+  "obscript": "_f0afc_8cf8f7",
+  "obse": "_f0afc_8cf8f7",
+  "occ": "_f1997_text",
+  "odin": "_f0b94_8cf8f7",
+  "odl": "_f0afa_cda1ff",
+  "ogg": "_f0223_text",
+  "opam": "_f0afc_8cf8f7",
+  "or": "_f0afc_fce094",
+  "ora": "_f0493_fce094",
+  "org": "_e633_a6dbff",
+  "org_archive": "_e633_a6dbff",
+  "orx": "_f0aff_b3f6c0",
+  "overlay": "_f0af1_ffc0b9",
+  "ovpn": "_f0582_cda1ff",
+  "p": "_f0afd_b3f6c0",
+  "p36": "_f0afd_8cf8f7",
+  "p6": "_f1589_fce094",
+  "pac": "_f0afd_8cf8f7",
+  "pag": "_f06e4_cda1ff",
+  "page": "_f0afa_text",
+  "pandoc": "_f0354_fce094",
+  "papp": "_e67e_cda1ff",
+  "pas": "_f190a_ffc0b9",
+  "patch": "_f0993_ffc0b9",
+  "pbtxt": "_f021a_ffc0b9",
+  "pc": "_f01bc_ffc0b9",
+  "pcf": "_f0afd_8cf8f7",
+  "pcmk": "_f0afd_ffc0b9",
+  "pd": "_f0354_fce094",
+  "pdb": "_e7a1_fce094",
+  "pdc": "_f0354_fce094",
+  "pde": "_f34b_cda1ff",
+  "pdf": "_f0226_ffc0b9",
+  "pdf_tex": "_e69b_b3f6c0",
+  "pdk": "_f0354_fce094",
+  "pem": "_f0307_fce094",
+  "persistentmodels": "_f0c92_cda1ff",
+  "pfa": "_e7b4_fce094",
+  "pg": "_f0214_text",
+  "pgf": "_e69b_b3f6c0",
+  "php": "_f031f_cda1ff",
+  "php0": "_f031f_cda1ff",
+  "php1": "_f031f_cda1ff",
+  "php2": "_f031f_cda1ff",
+  "php3": "_f031f_cda1ff",
+  "php4": "_f031f_cda1ff",
+  "php5": "_f031f_cda1ff",
+  "php6": "_f031f_cda1ff",
+  "php7": "_f031f_cda1ff",
+  "php8": "_f031f_cda1ff",
+  "php9": "_f031f_cda1ff",
+  "phpt": "_f031f_cda1ff",
+  "phtml": "_f031f_cda1ff",
+  "pike": "_f023a_text",
+  "pip": "_f160e_cda1ff",
+  "pk": "_f0afd_cda1ff",
+  "pkb": "_f01bc_text",
+  "pkg": "_f0493_a6dbff",
+  "pkl": "_f0afd_8cf8f7",
+  "pks": "_f01bc_text",
+  "pl1": "_f0afd_ffc0b9",
+  "pld": "_f0af0_fce094",
+  "pli": "_f0afd_ffc0b9",
+  "plm": "_f0afd_8cf8f7",
+  "plp": "_e67e_8cf8f7",
+  "pls": "_f01bc_fce094",
+  "plsql": "_f01bc_fce094",
+  "plx": "_e67e_cda1ff",
+  "pm": "_e67e_cda1ff",
+  "pm6": "_f1589_fce094",
+  "pml": "_f0afd_ffc0b9",
+  "pmod": "_f023a_text",
+  "png": "_f0e2d_cda1ff",
+  "po": "_f05ca_cda1ff",
+  "pod": "_e67e_cda1ff",
+  "pod6": "_f1589_fce094",
+  "pony": "_f15bf_text",
+  "pot": "_f05ca_cda1ff",
+  "pov": "_f0afd_cda1ff",
+  "pp": "_e631_fce094",
+  "ppd": "_e7b4_cda1ff",
+  "pps": "_f1390_ffc0b9",
+  "ppsm": "_f1390_ffc0b9",
+  "ppsx": "_f1390_ffc0b9",
+  "ppt": "_f1390_ffc0b9",
+  "pptm": "_f1390_ffc0b9",
+  "pptx": "_f1390_ffc0b9",
+  "pq": "_f0afd_cda1ff",
+  "pr": "_f0b00_ffc0b9",
+  "prettierignore": "_f02a2_cda1ff",
+  "prisma": "_e684_8cf8f7",
+  "pro": "_f15ff_cda1ff",
+  "properties": "_f0b37_b3f6c0",
+  "proto": "_f1a0_ffc0b9",
+  "prql": "_f163b_fce094",
+  "ps": "_e7b4_fce094",
+  "ps1": "_f0a0a_8cf8f7",
+  "ps1xml": "_f0a0a_cda1ff",
+  "psc1": "_f05c0_fce094",
+  "psd1": "_f0a0a_8cf8f7",
+  "psf": "_f0afd_cda1ff",
+  "psgi": "_e67e_cda1ff",
+  "psl": "_f0afd_cda1ff",
+  "psm1": "_f0a0a_8cf8f7",
+  "pssc": "_f0a0a_8cf8f7",
+  "pt": "_f031d_fce094",
+  "ptl": "_f0320_fce094",
+  "ptx": "_f0afd_b3f6c0",
+  "pug": "_e686_cda1ff",
+  "purs": "_e630_text",
+  "pxd": "_f0afd_fce094",
+  "pxi": "_f0afd_fce094",
+  "pxml": "_e67e_cda1ff",
+  "pxsl": "_e67e_cda1ff",
+  "py": "_f0320_fce094",
+  "pygstyle": "_e69b_b3f6c0",
+  "pygtex": "_e69b_b3f6c0",
+  "pyi": "_f0320_fce094",
+  "pyw": "_f0320_fce094",
+  "pyx": "_f0afd_fce094",
+  "pyx+": "_f0afd_fce094",
+  "qbs": "_f0afe_cda1ff",
+  "qc": "_f0671_8cf8f7",
+  "ql": "_f01bc_text",
+  "qll": "_f01bc_text",
+  "qmd": "_f0417_cda1ff",
+  "qml": "_f0afe_cda1ff",
+  "quake": "_f0afa_b3f6c0",
+  "quark": "_f01a6_text",
+  "rad": "_f0aff_text",
+  "rahit": "_f0af4_a6dbff",
+  "rake": "_f0d2d_ffc0b9",
+  "raku": "_f1589_fce094",
+  "rakudoc": "_f1589_fce094",
+  "rakumod": "_f1589_fce094",
+  "rakutest": "_f1589_fce094",
+  "raml": "_f0aff_a6dbff",
+  "rant": "_f0d2d_ffc0b9",
+  "rar": "_f05c4_b3f6c0",
+  "rasi": "_f0aff_fce094",
+  "rasinc": "_f0aff_fce094",
+  "razor": "_f0214_text",
+  "rb": "_f0d2d_ffc0b9",
+  "rbi": "_f0d2d_ffc0b9",
+  "rbs": "_f006f_8cf8f7",
+  "rbw": "_f0d2d_ffc0b9",
+  "rc": "_f0493_a6dbff",
+  "rcall": "_f0af4_a6dbff",
+  "rch": "_f0493_a6dbff",
+  "rchit": "_f0af4_a6dbff",
+  "rcp": "_f0493_ffc0b9",
+  "reanim": "_f05c0_fce094",
+  "recipe": "_f0af0_text",
+  "ref": "_f0aef_fce094",
+  "rego": "_f0aff_cda1ff",
+  "rej": "_f0993_ffc0b9",
+  "rem": "_f088c_cda1ff",
+  "remind": "_f088c_cda1ff",
+  "res": "_f0aff_cda1ff",
+  "resi": "_f0aff_cda1ff",
+  "resource": "_f06a9_fce094",
+  "rex": "_f0aff_b3f6c0",
+  "rexx": "_f0aff_b3f6c0",
+  "rexxj": "_f0aff_b3f6c0",
+  "rgen": "_f0af4_a6dbff",
+  "rhtml": "_f0d2d_fce094",
+  "rib": "_f0aff_b3f6c0",
+  "rint": "_f0af4_a6dbff",
+  "rjs": "_f0d2d_ffc0b9",
+  "rkt": "_f0627_ffc0b9",
+  "rktd": "_f0627_ffc0b9",
+  "rktl": "_f0627_ffc0b9",
+  "rmiss": "_f0af4_a6dbff",
+  "rnc": "_f0aff_b3f6c0",
+  "rng": "_f0aff_a6dbff",
+  "robot": "_f06a9_fce094",
+  "roc": "_f15c6_cda1ff",
+  "rockspec": "_f08b1_cda1ff",
+  "roff": "_f0afb_a6dbff",
+  "ron": "_f1617_a6dbff",
+  "rpgle": "_f0aff_b3f6c0",
+  "rpgleinc": "_f0aff_b3f6c0",
+  "rpl": "_f0aff_a6dbff",
+  "rpm": "_f05c4_ffc0b9",
+  "rq": "_f0b00_ffc0b9",
+  "rs": "_f1617_fce094",
+  "rsc": "_f1087_text",
+  "rss": "_f05c0_fce094",
+  "rst": "_f0284_fce094",
+  "rtf": "_f069e_cda1ff",
+  "rtn": "_f0214_text",
+  "ru": "_f0d2d_ffc0b9",
+  "rul": "_f0af1_ffc0b9",
+  "rules": "_f0af5_fce094",
+  "run": "_f0aee_fce094",
+  "rxj": "_f0aff_b3f6c0",
+  "rxml": "_f0d2d_ffc0b9",
+  "rxo": "_f0aff_b3f6c0",
+  "s19": "_f035b_cda1ff",
+  "s28": "_f035b_cda1ff",
+  "s37": "_f035b_cda1ff",
+  "s85": "_f0b00_fce094",
+  "sa": "_f0b00_cda1ff",
+  "sage": "_f0628_cda1ff",
+  "sas": "_f0c50_cda1ff",
+  "sass": "_f07ec_ffc0b9",
+  "satc": "_f0627_text",
+  "sba": "_f06e4_cda1ff",
+  "sbt": "_e737_fce094",
+  "sc": "_e737_ffc0b9",
+  "scad": "_f34e_fce094",
+  "scala": "_e737_ffc0b9",
+  "scd": "_f01a6_text",
+  "sce": "_f0093_fce094",
+  "sci": "_f0093_fce094",
+  "scm": "_f0627_text",
+  "score": "_f0b00_a6dbff",
+  "scpt": "_f0035_fce094",
+  "scss": "_f07ec_ffc0b9",
+  "sd": "_f0b00_text",
+  "sdc": "_f0b00_b3f6c0",
+  "sdl": "_f0b00_ffc0b9",
+  "sed": "_f07e5_ffc0b9",
+  "sexp": "_e6b0_fce094",
+  "sface": "_f0b00_ffc0b9",
+  "sgf": "_f0214_text",
+  "sgm": "_f0b00_ffc0b9",
+  "sgml": "_f0b00_ffc0b9",
+  "sh": "_e691_text",
+  "shader": "_e65f_cda1ff",
+  "shtml": "_f031d_fce094",
+  "si": "_f0af0_cda1ff",
+  "sieve": "_f0232_fce094",
+  "sil": "_f06e5_fce094",
+  "sim": "_f0b00_cda1ff",
+  "sin": "_f0b00_fce094",
+  "sit": "_f05c4_ffc0b9",
+  "siv": "_f0232_fce094",
+  "sky": "_e63a_ffc0b9",
+  "sl": "_f0b00_fce094",
+  "slang": "_f0b00_a6dbff",
+  "sld": "_f0627_text",
+  "slint": "_f0b00_cda1ff",
+  "sln": "_f0610_8cf8f7",
+  "slnf": "_f0626_fce094",
+  "slnx": "_f05c0_fce094",
+  "sls": "_f0b00_a6dbff",
+  "slt": "_f0b01_cda1ff",
+  "smali": "_e637_text",
+  "smcl": "_f0128_ffc0b9",
+  "smi": "_f0afa_a6dbff",
+  "smil": "_f0b00_fce094",
+  "smith": "_f0b00_ffc0b9",
+  "smithy": "_f0b00_text",
+  "smk": "_f150e_b3f6c0",
+  "sml": "_f0627_fce094",
+  "smt": "_f0b00_ffc0b9",
+  "snd": "_f0223_ffc0b9",
+  "sno": "_f0b00_a6dbff",
+  "sol": "_e656_cda1ff",
+  "soy": "_f0b00_a6dbff",
+  "sp": "_f0b00_fce094",
+  "sparql": "_f0b00_ffc0b9",
+  "spd": "_f0b00_fce094",
+  "spdata": "_f0b00_fce094",
+  "spec": "_f31a_8cf8f7",
+  "speedup": "_f0b00_fce094",
+  "spfm": "_f05c0_fce094",
+  "spi": "_f0b00_ffc0b9",
+  "spice": "_f0b00_fce094",
+  "sprite": "_f0627_text",
+  "spt": "_f0b00_a6dbff",
+  "spy": "_f0b00_ffc0b9",
+  "sqi": "_f0b00_text",
+  "sql": "_f01bc_text",
+  "sqlj": "_f01bc_text",
+  "sqr": "_f0b00_text",
+  "srec": "_f035b_cda1ff",
+  "srt": "_f0a16_fce094",
+  "ss": "_f0627_text",
+  "ssa": "_f0a16_fce094",
+  "ssc": "_f0afa_a6dbff",
+  "ssi": "_f0b00_a6dbff",
+  "ssm": "_f0b00_a6dbff",
+  "sst": "_f0b00_a6dbff",
+  "st": "_f011a_fce094",
+  "star": "_e63a_ffc0b9",
+  "starlark": "_e63a_ffc0b9",
+  "stcd": "_f0627_text",
+  "stcp": "_f0627_text",
+  "stf": "_f0627_text",
+  "stl": "_f0627_text",
+  "stm": "_f031d_fce094",
+  "stp": "_f0b00_fce094",
+  "strf": "_f0627_text",
+  "strl": "_f0af2_cda1ff",
+  "stsg": "_f0627_text",
+  "stwm": "_f0627_text",
+  "stxt": "_f0627_text",
+  "sty": "_e69b_b3f6c0",
+  "styl": "_f0d12_text",
+  "stylus": "_f0d12_text",
+  "sublime-project": "_f0626_fce094",
+  "sublime-settings": "_f0626_fce094",
+  "sublime-workspace": "_f0626_fce094",
+  "sum": "_f0af5_ffc0b9",
+  "sv": "_f035b_b3f6c0",
+  "svelte": "_e697_fce094",
+  "svg": "_f0721_fce094",
+  "svh": "_f035b_b3f6c0",
+  "sw": "_f0b00_a6dbff",
+  "swg": "_f0b00_b3f6c0",
+  "swift": "_f06e5_fce094",
+  "swiftinterface": "_f06e5_fce094",
+  "swig": "_f0b00_b3f6c0",
+  "sysml": "_f0b00_a6dbff",
+  "t": "_f1a7c_cda1ff",
+  "t32": "_f0b01_a6dbff",
+  "t6": "_f1589_fce094",
+  "tak": "_f050f_ffc0b9",
+  "tal": "_f0b01_8cf8f7",
+  "tape": "_f0a1b_8cf8f7",
+  "tar": "_f05c4_a6dbff",
+  "task": "_f0b01_cda1ff",
+  "tcc": "_f0672_cda1ff",
+  "tcl": "_f06d3_ffc0b9",
+  "tcsh": "_e691_cda1ff",
+  "td": "_f0b01_text",
+  "tdf": "_f0aee_ffc0b9",
+  "templ": "_f0b01_cda1ff",
+  "tera": "_f0b01_cda1ff",
+  "tesc": "_f0af4_a6dbff",
+  "tese": "_f0af4_a6dbff",
+  "tex": "_e69b_b3f6c0",
+  "texi": "_e69b_cda1ff",
+  "texinfo": "_e69b_cda1ff",
+  "text": "_f09aa_fce094",
+  "textpb": "_f021a_ffc0b9",
+  "textproto": "_f021a_ffc0b9",
+  "tf": "_f1062_8cf8f7",
+  "tfvars": "_f1062_cda1ff",
+  "tgz": "_f05c4_text",
+  "theme": "_f031f_cda1ff",
+  "thm": "_e69b_b3f6c0",
+  "thrift": "_f0b01_cda1ff",
+  "ti": "_e691_text",
+  "tif": "_f021f_fce094",
+  "tiff": "_f021f_fce094",
+  "tig": "_f011b_fce094",
+  "tikz": "_e69b_b3f6c0",
+  "tk": "_f06d3_ffc0b9",
+  "tl": "_f08b1_a6dbff",
+  "tla": "_f0b01_cda1ff",
+  "tlh": "_f0672_cda1ff",
+  "tli": "_f0b01_a6dbff",
+  "tlu": "_f08b1_cda1ff",
+  "tm": "_f06d3_ffc0b9",
+  "tmac": "_f0afb_a6dbff",
+  "tmpl": "_f0b01_b3f6c0",
+  "toc": "_f0836_ffc0b9",
+  "tolk": "_f0214_text",
+  "toml": "_e6b2_fce094",
+  "tpl": "_e693_fce094",
+  "tpm": "_f05c0_fce094",
+  "tpp": "_f0428_cda1ff",
+  "tr": "_f0afb_a6dbff",
+  "treetop": "_f0531_b3f6c0",
+  "tres": "_e65f_b3f6c0",
+  "trig": "_f1049_fce094",
+  "ts": "_f06e6_cda1ff",
+  "tsc": "_f0afa_a6dbff",
+  "tscn": "_e65f_b3f6c0",
+  "tsp": "_f0b01_cda1ff",
+  "tsscl": "_f18d6_b3f6c0",
+  "tssgm": "_f18d6_fce094",
+  "tssop": "_f18d6_text",
+  "tsv": "_e64a_8cf8f7",
+  "tsx": "_e7ba_8cf8f7",
+  "ttl": "_f016d_b3f6c0",
+  "tutor": "_f1180_cda1ff",
+  "twig": "_e61c_b3f6c0",
+  "txi": "_e69b_cda1ff",
+  "txt": "_f09aa_fce094",
+  "txtpb": "_f021a_ffc0b9",
+  "txz": "_f05c4_cda1ff",
+  "tyb": "_f01bc_text",
+  "tyc": "_f01bc_text",
+  "typ": "_f0b1b_cda1ff",
+  "u": "_f0849_fce094",
+  "uc": "_f0b02_text",
+  "ui": "_f05c0_fce094",
+  "uil": "_f0b02_text",
+  "uit": "_f0b02_text",
+  "ulpc": "_f0af9_text",
+  "ungram": "_f160e_fce094",
+  "url": "_f0337_cda1ff",
+  "usd": "_f0ec7_cda1ff",
+  "usda": "_f0ec7_cda1ff",
+  "uu": "_f0849_fce094",
+  "v": "_e6ac_8cf8f7",
+  "va": "_f035b_b3f6c0",
+  "vala": "_f0b1d_cda1ff",
+  "vams": "_f035b_b3f6c0",
+  "vb": "_f06e4_cda1ff",
+  "vba": "_f06e4_cda1ff",
+  "vbe": "_f035b_b3f6c0",
+  "vbp": "_f0bc2_cda1ff",
+  "vbproj": "_f05c0_fce094",
+  "vbs": "_f06e4_cda1ff",
+  "vc": "_f0af5_ffc0b9",
+  "vdf": "_f0b03_a6dbff",
+  "vdm": "_f108c_cda1ff",
+  "vdmpp": "_f108c_fce094",
+  "vdmrt": "_f108c_b3f6c0",
+  "vdmsl": "_f108c_cda1ff",
+  "vert": "_f0af4_a6dbff",
+  "vhd": "_f035b_b3f6c0",
+  "vhdl": "_f035b_b3f6c0",
+  "vho": "_f035b_b3f6c0",
+  "vim": "_e7c5_b3f6c0",
+  "vpp": "_f108c_fce094",
+  "vr": "_f0b03_a6dbff",
+  "vrb": "_e69b_b3f6c0",
+  "vrh": "_f0b03_a6dbff",
+  "vri": "_f0b03_a6dbff",
+  "vroom": "_e7c5_fce094",
+  "vsh": "_e6ac_8cf8f7",
+  "vst": "_f035b_b3f6c0",
+  "vto": "_f108c_cda1ff",
+  "vue": "_f0844_b3f6c0",
+  "vv": "_e6ac_8cf8f7",
+  "w": "_f0af0_a6dbff",
+  "wast": "_e6a1_cda1ff",
+  "wat": "_e6a1_cda1ff",
+  "wav": "_f0223_b3f6c0",
+  "wbt": "_f0bc2_8cf8f7",
+  "wdl": "_f0b04_text",
+  "web": "_f0bc2_8cf8f7",
+  "webm": "_f022b_text",
+  "webmanifest": "_f0626_fce094",
+  "webp": "_f021f_8cf8f7",
+  "wgsl": "_f0b04_8cf8f7",
+  "wiki": "_f05ac_8cf8f7",
+  "wit": "_e6a1_a6dbff",
+  "wks": "_f0214_text",
+  "wl": "_f0628_cda1ff",
+  "wm": "_f0b04_a6dbff",
+  "wma": "_f0223_8cf8f7",
+  "wml": "_f059f_b3f6c0",
+  "wmv": "_f022b_8cf8f7",
+  "wpl": "_f05c0_fce094",
+  "wrap": "_f0bc2_cda1ff",
+  "wrl": "_f0b03_8cf8f7",
+  "wrm": "_f01bc_text",
+  "wsc": "_f0bc2_cda1ff",
+  "wsdl": "_f05c0_fce094",
+  "wsf": "_f0bc2_cda1ff",
+  "wsml": "_f0b04_cda1ff",
+  "wxm": "_f0afa_text",
+  "x": "_f0aff_a6dbff",
+  "xba": "_f05c0_fce094",
+  "xci": "_f0626_fce094",
+  "xcu": "_f05c0_fce094",
+  "xdc": "_f06d3_ffc0b9",
+  "xht": "_f031d_fce094",
+  "xhtml": "_f031d_fce094",
+  "xin": "_f0afc_cda1ff",
+  "xlb": "_f05c0_fce094",
+  "xlc": "_f05c0_fce094",
+  "xlf": "_f05c0_fce094",
+  "xliff": "_f05c0_fce094",
+  "xls": "_f138f_b3f6c0",
+  "xlsm": "_f138f_b3f6c0",
+  "xlsx": "_f138f_b3f6c0",
+  "xlt": "_f138f_b3f6c0",
+  "xltm": "_f138f_b3f6c0",
+  "xltx": "_f138f_b3f6c0",
+  "xmi": "_f05c0_fce094",
+  "xml": "_f05c0_fce094",
+  "xom": "_f0afc_cda1ff",
+  "xpfm": "_f05c0_fce094",
+  "xpm": "_f0379_fce094",
+  "xpm2": "_f0379_b3f6c0",
+  "xpr": "_f05c0_fce094",
+  "xq": "_f05c0_cda1ff",
+  "xql": "_f05c0_cda1ff",
+  "xqm": "_f05c0_cda1ff",
+  "xquery": "_f05c0_cda1ff",
+  "xqy": "_f05c0_cda1ff",
+  "xrl": "_f0af9_fce094",
+  "xs": "_e67e_ffc0b9",
+  "xsd": "_f05c0_fce094",
+  "xsl": "_f05c0_b3f6c0",
+  "xslt": "_f05c0_b3f6c0",
+  "xul": "_f05c0_fce094",
+  "xz": "_f05c4_b3f6c0",
+  "y": "_f0b06_fce094",
+  "y++": "_f0b06_fce094",
+  "yaml": "_e6a8_cda1ff",
+  "yang": "_f0b06_a6dbff",
+  "yar": "_f0214_text",
+  "yara": "_f0214_text",
+  "yaws": "_e7b1_ffc0b9",
+  "yml": "_e6a8_cda1ff",
+  "yuck": "_f0b06_fce094",
+  "yxx": "_f0b06_fce094",
+  "yy": "_f0b06_fce094",
+  "z": "_f05c4_text",
+  "z8a": "_e637_text",
+  "zed": "_f0aee_fce094",
+  "zig": "_e6a9_fce094",
+  "ziggy": "_f0b07_8cf8f7",
+  "ziggy-schema": "_f0b07_cda1ff",
+  "zip": "_f05c4_cda1ff",
+  "zon": "_e6a9_fce094",
+  "zone": "_f0aef_a6dbff",
+  "zs": "_f0b07_text",
+  "zsh": "_e691_b3f6c0",
+  "zsh-theme": "_e691_b3f6c0",
+  "zsql": "_f01bc_text",
+  "zst": "_f05c4_fce094",
+  "zu": "_f0b07_b3f6c0",
+  "zunit": "_e691_b3f6c0",
+  "zut": "_f0b07_fce094"
+ },
+ "light": {
+  "file": "_f0214_text",
+  "folder": "_f024b_703daa",
+  "folderExpanded": "_f0770_703daa",
+  "folderNames": {
+   ".cache": "_f0aba_004c73",
+   ".config": "_f107f_004c73",
+   ".git": "_e5fb_6b5300",
+   ".github": "_e5fd_703daa",
+   ".local": "_f024c_004c73",
+   ".vim": "_f024b_005523",
+   "appdata": "_f024c_6b5300",
+   "applications": "_f19fa_6b5300",
+   "desktop": "_f069d_6b5300",
+   "documents": "_f19f6_6b5300",
+   "downloads": "_f024d_6b5300",
+   "favorites": "_f10ea_6b5300",
+   "library": "_f0c82_6b5300",
+   "music": "_f1359_6b5300",
+   "network": "_f0870_6b5300",
+   "pictures": "_f024f_6b5300",
+   "programdata": "_f024c_6b5300",
+   "projects": "_f08de_6b5300",
+   "public": "_f19f0_6b5300",
+   "system": "_f19fc_6b5300",
+   "templates": "_f12e3_6b5300",
+   "trash": "_f19f4_6b5300",
+   "users": "_f024c_6b5300",
+   "videos": "_f178a_6b5300",
+   "volumes": "_f0253_6b5300",
+   "autoload": "_f107d_005523",
+   "bin": "_f19fa_6b5300",
+   "boot": "_f0d0b_6b5300",
+   "build": "_f19fc_text",
+   "colors": "_f107d_005523",
+   "compiler": "_f107d_005523",
+   "dev": "_f19fc_6b5300",
+   "doc": "_f10b7_703daa",
+   "docs": "_f10b7_703daa",
+   "etc": "_f107f_6b5300",
+   "ftdetect": "_f107d_005523",
+   "ftplugin": "_f107d_005523",
+   "home": "_f10b5_6b5300",
+   "indent": "_f107d_005523",
+   "keymap": "_f107d_005523",
+   "lang": "_f107d_005523",
+   "lib": "_f0c82_6b5300",
+   "lsp": "_f107d_005523",
+   "lua": "_f024b_007373",
+   "media": "_f19fa_6b5300",
+   "mini.nvim": "_f069d_590008",
+   "mnt": "_f0253_6b5300",
+   "node_modules": "_e5fa_005523",
+   "nvim": "_f024b_005523",
+   "opt": "_f0257_6b5300",
+   "pack": "_f107d_005523",
+   "parser": "_f107d_005523",
+   "plugin": "_f107d_005523",
+   "proc": "_f08ac_6b5300",
+   "queries": "_f107d_005523",
+   "root": "_f0dcc_6b5300",
+   "rplugin": "_f107d_005523",
+   "sbin": "_f19fa_6b5300",
+   "snippets": "_f107d_6b5300",
+   "spell": "_f107d_005523",
+   "src": "_f0d09_703daa",
+   "srv": "_f12e3_6b5300",
+   "syntax": "_f107d_005523",
+   "test": "_f178a_007373",
+   "tests": "_f178a_007373",
+   "tmp": "_f0aba_6b5300",
+   "tutor": "_f107d_005523",
+   "usr": "_f024c_6b5300",
+   "var": "_f12e3_6b5300"
+  },
+  "folderNamesExpanded": {
+   ".cache": "_f0770_004c73",
+   ".config": "_f0770_004c73",
+   ".git": "_f0770_6b5300",
+   ".github": "_f0770_703daa",
+   ".local": "_f0770_004c73",
+   ".vim": "_f0770_005523",
+   "appdata": "_f0770_6b5300",
+   "applications": "_f0770_6b5300",
+   "desktop": "_f0770_6b5300",
+   "documents": "_f0770_6b5300",
+   "downloads": "_f0770_6b5300",
+   "favorites": "_f0770_6b5300",
+   "library": "_f0770_6b5300",
+   "music": "_f0770_6b5300",
+   "network": "_f0770_6b5300",
+   "pictures": "_f0770_6b5300",
+   "programdata": "_f0770_6b5300",
+   "projects": "_f0770_6b5300",
+   "public": "_f0770_6b5300",
+   "system": "_f0770_6b5300",
+   "templates": "_f0770_6b5300",
+   "trash": "_f0770_6b5300",
+   "users": "_f0770_6b5300",
+   "videos": "_f0770_6b5300",
+   "volumes": "_f0770_6b5300",
+   "autoload": "_f0770_005523",
+   "bin": "_f0770_6b5300",
+   "boot": "_f0770_6b5300",
+   "build": "_f0770_text",
+   "colors": "_f0770_005523",
+   "compiler": "_f0770_005523",
+   "dev": "_f0770_6b5300",
+   "doc": "_f0770_703daa",
+   "docs": "_f0770_703daa",
+   "etc": "_f0770_6b5300",
+   "ftdetect": "_f0770_005523",
+   "ftplugin": "_f0770_005523",
+   "home": "_f0770_6b5300",
+   "indent": "_f0770_005523",
+   "keymap": "_f0770_005523",
+   "lang": "_f0770_005523",
+   "lib": "_f0770_6b5300",
+   "lsp": "_f0770_005523",
+   "lua": "_f0770_007373",
+   "media": "_f0770_6b5300",
+   "mini.nvim": "_f0770_590008",
+   "mnt": "_f0770_6b5300",
+   "node_modules": "_f0770_005523",
+   "nvim": "_f0770_005523",
+   "opt": "_f0770_6b5300",
+   "pack": "_f0770_005523",
+   "parser": "_f0770_005523",
+   "plugin": "_f0770_005523",
+   "proc": "_f0770_6b5300",
+   "queries": "_f0770_005523",
+   "root": "_f0770_6b5300",
+   "rplugin": "_f0770_005523",
+   "sbin": "_f0770_6b5300",
+   "snippets": "_f0770_6b5300",
+   "spell": "_f0770_005523",
+   "src": "_f0770_703daa",
+   "srv": "_f0770_6b5300",
+   "syntax": "_f0770_005523",
+   "test": "_f0770_007373",
+   "tests": "_f0770_007373",
+   "tmp": "_f0770_6b5300",
+   "tutor": "_f0770_005523",
+   "usr": "_f0770_6b5300",
+   "var": "_f0770_6b5300"
+  },
+  "rootFolder": "_f024b_703daa",
+  "rootFolderExpanded": "_f0770_703daa",
+  "fileNames": {
+   ".ds_store": "_f0493_590008",
+   ".justfile": "_f05b7_6b5300",
+   ".rhistory": "_f07d4_007373",
+   ".rprofile": "_f07d4_007373",
+   ".xcompose": "_f030c_6b5300",
+   ".xdefaults": "_f0493_007373",
+   ".xpdefaults": "_f0493_007373",
+   ".xresources": "_f0493_007373",
+   ".a2psrc": "_f0493_004c73",
+   ".alias": "_e691_text",
+   ".alsoftrc": "_f0bc2_703daa",
+   ".arch-inventory": "_f08c7_007373",
+   ".article": "_f01ee_590008",
+   ".ash_history": "_e691_text",
+   ".asoundrc": "_f0493_703daa",
+   ".babelrc": "_f0626_6b5300",
+   ".bash-aliases": "_e691_text",
+   ".bash-history": "_e691_text",
+   ".bash-logout": "_e691_text",
+   ".bash-profile": "_e691_text",
+   ".bash_aliases": "_e691_text",
+   ".bash_history": "_e691_text",
+   ".bash_logout": "_e691_text",
+   ".bash_profile": "_f0493_005523",
+   ".bashrc": "_f0493_005523",
+   ".black": "_e6b2_6b5300",
+   ".bun_repl_history": "_f031e_6b5300",
+   ".busted": "_f08b1_703daa",
+   ".cdrdao": "_f0493_590008",
+   ".chktexrc": "_f0493_text",
+   ".clang-format": "_e6a8_703daa",
+   ".clang-tidy": "_e6a8_703daa",
+   ".clangd": "_e6a8_703daa",
+   ".cling_history": "_f0672_703daa",
+   ".condarc": "_e6a8_703daa",
+   ".containerignore": "_f0493_text",
+   ".coveragerc": "_f0bc2_703daa",
+   ".cshrc": "_e691_text",
+   ".cuda-gdbinit": "_f023a_text",
+   ".cvsrc": "_f0493_6b5300",
+   ".devscripts": "_e691_text",
+   ".dictrc": "_f0493_6b5300",
+   ".dir_colors": "_f0af1_590008",
+   ".dircolors": "_f0af1_590008",
+   ".dockerignore": "_f0868_6b5300",
+   ".editorconfig": "_e652_text",
+   ".emacs": "_e6b0_text",
+   ".env": "_f0214_text",
+   ".eslintrc": "_f0626_6b5300",
+   ".exrc": "_e7c5_005523",
+   ".fdignore": "_f0493_6b5300",
+   ".fennelrc": "_e6af_6b5300",
+   ".fetchmailrc": "_f0493_text",
+   ".firebaserc": "_f0626_6b5300",
+   ".followup": "_f01ee_590008",
+   ".gdbearlyinit": "_f023a_text",
+   ".gdbinit": "_f023a_text",
+   ".git": "_f02a2_6b5300",
+   ".git-blame-ignore-revs": "_f0214_text",
+   ".gitattributes": "_f02a2_6b5300",
+   ".gitconfig": "_f0493_6b5300",
+   ".gitignore": "_f02a2_703daa",
+   ".gitkeep": "_f02a2_590008",
+   ".gitlab-ci.yml": "_f0ba0_6b5300",
+   ".gitlint": "_f0bc2_703daa",
+   ".gitmodules": "_f0493_6b5300",
+   ".gitolite.rc": "_e67e_703daa",
+   ".gnashpluginrc": "_f0493_005523",
+   ".gnashrc": "_f0493_005523",
+   ".gnuplot_history": "_f0e92_703daa",
+   ".gprc": "_f0af4_004c73",
+   ".gtkrc": "_f0493_703daa",
+   ".guile": "_f0627_text",
+   ".hintrc": "_f0626_6b5300",
+   ".htaccess": "_f0493_005523",
+   ".hy-history": "_f0af5_text",
+   ".ignore": "_f0493_text",
+   ".indent.pro": "_f0276_005523",
+   ".inputrc": "_f0493_text",
+   ".irb_history": "_f0d2d_590008",
+   ".irbrc": "_f0d2d_590008",
+   ".jline-jython.history": "_f0320_6b5300",
+   ".jscsrc": "_f0626_6b5300",
+   ".jsfmtrc": "_f0626_6b5300",
+   ".jshintrc": "_f0626_6b5300",
+   ".kshrc": "_e691_text",
+   ".latexmkrc": "_e67e_703daa",
+   ".ldaprc": "_f0493_004c73",
+   ".letter": "_f01ee_590008",
+   ".lftprc": "_f0493_6b5300",
+   ".lintstagedrc": "_f0626_6b5300",
+   ".lips_repl_history": "_f0627_text",
+   ".login": "_e691_text",
+   ".lsl": "_f0af9_6b5300",
+   ".lua_history": "_f08b1_703daa",
+   ".luacheckrc": "_f08b1_703daa",
+   ".luaurc": "_f0626_6b5300",
+   ".m4_history": "_f0afa_6b5300",
+   ".mailcap": "_f0493_004c73",
+   ".mailmap": "_f02a2_004c73",
+   ".makepkg.conf": "_f0493_text",
+   ".mambarc": "_e6a8_703daa",
+   ".mrxvtrc": "_f0493_703daa",
+   ".msmtprc": "_f0493_6b5300",
+   ".mysql_history": "_f01bc_6b5300",
+   ".netrc": "_f0493_590008",
+   ".netrwhist": "_e7c5_005523",
+   ".node_repl_history": "_f031e_6b5300",
+   ".notmuch-config": "_f0bc2_703daa",
+   ".npmignore": "_f0493_text",
+   ".npmrc": "_f0bc2_703daa",
+   ".nvmrc": "_f0493_005523",
+   ".ocamlinit": "_e67a_6b5300",
+   ".octaverc": "_f1978_007373",
+   ".oelint.cfg": "_f0bc2_703daa",
+   ".ondirrc": "_f0afc_004c73",
+   ".pam_environment": "_f0493_6b5300",
+   ".pinerc": "_f01ee_590008",
+   ".pinercex": "_f01ee_590008",
+   ".povrayrc": "_f0493_007373",
+   ".prettierignore": "_e6b4_6b5300",
+   ".prettierrc": "_f0626_6b5300",
+   ".procmail": "_f01ee_007373",
+   ".procmailrc": "_f01ee_007373",
+   ".profile": "_e691_text",
+   ".pylintrc": "_f0bc2_703daa",
+   ".pypirc": "_f0bc2_703daa",
+   ".python_history": "_f0320_6b5300",
+   ".pythonrc": "_f0320_6b5300",
+   ".pythonstartup": "_f0320_6b5300",
+   ".ratpoisonrc": "_f0493_005523",
+   ".reminders": "_f088c_703daa",
+   ".replyrc": "_f0bc2_703daa",
+   ".rgignore": "_f0493_6b5300",
+   ".ripgreprc": "_f0493_text",
+   ".sawfishrc": "_e6b0_text",
+   ".sbclrc": "_e6b0_text",
+   ".screenrc": "_f0493_6b5300",
+   ".skhdrc": "_f0b00_703daa",
+   ".slrnrc": "_f0493_6b5300",
+   ".sqlite_history": "_f01bc_text",
+   ".stylelintrc": "_f0626_6b5300",
+   ".swcrc": "_f0626_6b5300",
+   ".swrc": "_f0626_6b5300",
+   ".tclsh-history": "_f06d3_590008",
+   ".tclshrc": "_f06d3_590008",
+   ".tcshrc": "_e691_703daa",
+   ".tfrc": "_f0b01_590008",
+   ".tidyrc": "_f031d_007373",
+   ".tmux.conf": "_f0493_text",
+   ".trans": "_e768_005523",
+   ".ts_node_repl_history": "_f06e6_703daa",
+   ".viminfo": "_e7c5_007373",
+   ".vscodeignore": "_e8da_703daa",
+   ".vsconfig": "_f0626_6b5300",
+   ".wakatime.cfg": "_f0bc2_703daa",
+   ".wget2rc": "_f0493_007373",
+   ".wgetrc": "_f0493_6b5300",
+   ".wishrc": "_f06d3_590008",
+   ".wvdialrc": "_f0493_703daa",
+   ".x11vncrc": "_f0493_text",
+   ".xinitrc": "_f0493_007373",
+   ".xprofile": "_e691_text",
+   ".xsctcmdhistory": "_f06d3_590008",
+   ".xsdbcmdhistory": "_f06d3_590008",
+   ".zcompdump": "_e691_005523",
+   ".zfbfmarks": "_e691_005523",
+   ".zlogin": "_e691_005523",
+   ".zlogout": "_e691_005523",
+   ".zprofile": "_e691_005523",
+   ".zsh_history": "_e691_005523",
+   ".zshenv": "_e691_005523",
+   ".zshrc": "_f0493_005523",
+   "=tagging-method": "_f08c7_007373",
+   "apkbuild": "_f1064_007373",
+   "authors": "_f09aa_6b5300",
+   "buck": "_e63a_005523",
+   "build": "_e63a_005523",
+   "brewfile": "_f0d2d_590008",
+   "changelog": "_f027b_007373",
+   "changelog.md": "_f027b_007373",
+   "cmakecache.txt": "_f1064_590008",
+   "cmakelists.txt": "_f1064_6b5300",
+   "codeowners": "_f073b_703daa",
+   "code_of_conduct": "_f10f1_590008",
+   "code_of_conduct.md": "_f10f1_590008",
+   "commit_editmsg": "_f02a2_005523",
+   "contributing": "_f0ebe_703daa",
+   "contributing.md": "_f0ebe_703daa",
+   "copying": "_f09aa_6b5300",
+   "cargo.lock": "_e6b2_6b5300",
+   "compose": "_f030c_6b5300",
+   "config.in": "_f0493_703daa",
+   "containerfile": "_f0868_007373",
+   "directory.build.props": "_f05c0_6b5300",
+   "directory.build.targets": "_f05c0_6b5300",
+   "directory.packages.props": "_f05c0_6b5300",
+   "dockerfile": "_f0868_007373",
+   "edit_description": "_f02a2_005523",
+   "earthfile": "_f0af2_703daa",
+   "funding.yml": "_f01c1_005523",
+   "gnumakefile.am": "_f1064_703daa",
+   "gemfile": "_f0d2d_590008",
+   "gopkg.lock": "_e6b2_6b5300",
+   "justfile": "_f05b7_6b5300",
+   "jenkinsfile": "_e775_703daa",
+   "kbuild": "_f1064_text",
+   "kconfig": "_f0493_703daa",
+   "kconfig.debug": "_f0493_703daa",
+   "license": "_e60a_004c73",
+   "license.md": "_e60a_004c73",
+   "license.txt": "_e60a_004c73",
+   "manifest.in": "_f0320_703daa",
+   "merge_msg": "_f02a2_005523",
+   "makefile.am": "_f1064_703daa",
+   "muttngrc": "_f0493_703daa",
+   "muttrc": "_f0493_703daa",
+   "news": "_f0395_007373",
+   "news.debian": "_f0dd0_007373",
+   "news.dch": "_f0dd0_007373",
+   "news.md": "_f0395_007373",
+   "notes_editmsg": "_f02a2_005523",
+   "neomuttrc": "_f0493_005523",
+   "pkgbuild": "_f1064_703daa",
+   "pipfile": "_e6b2_6b5300",
+   "pipfile.lock": "_f0626_6b5300",
+   "pklproject": "_f0afd_007373",
+   "puppetfile": "_f0d2d_590008",
+   "readme": "_f4ed_6b5300",
+   "readme.md": "_f4ed_6b5300",
+   "readme.txt": "_f4ed_6b5300",
+   "rakefile": "_f0d2d_590008",
+   "rantfile": "_f0d2d_590008",
+   "rprofile": "_f07d4_007373",
+   "rprofile.site": "_f07d4_007373",
+   "sconstruct": "_f0320_6b5300",
+   "snakefile": "_f150e_005523",
+   "tag_editmsg": "_f02a2_005523",
+   "todo": "_f0756_703daa",
+   "todo.md": "_f0756_703daa",
+   "tiltfile": "_f0b01_6b5300",
+   "vagrantfile": "_f0d2d_590008",
+   "workspace": "_e63a_005523",
+   "workspace.bzlmod": "_e63a_005523",
+   "xf86config": "_f0493_703daa",
+   "_exrc": "_e7c5_005523",
+   "_viminfo": "_e7c5_007373",
+   "a2psrc": "_f0493_004c73",
+   "allowed_signers": "_f0214_text",
+   "alsoft.conf": "_f0493_text",
+   "alsoft.ini": "_f0bc2_703daa",
+   "alsoftrc.sample": "_f0bc2_703daa",
+   "apt.conf": "_f0493_text",
+   "auto.master": "_f0493_text",
+   "bash.bashrc": "_e691_text",
+   "bashrc": "_e691_text",
+   "buf.lock": "_e6a8_703daa",
+   "build.xml": "_f0aee_590008",
+   "bun.lock": "_f0626_6b5300",
+   "cabal.config": "_f0493_text",
+   "cabal.project": "_f0af0_007373",
+   "calendar": "_f00f5_590008",
+   "catalog": "_f0572_text",
+   "cfengine.conf": "_f0493_text",
+   "cgdbrc": "_f0493_590008",
+   "changelog.debian": "_f0dd0_007373",
+   "changelog.dch": "_f0dd0_007373",
+   "cm3.cfg": "_f0afa_005523",
+   "completed.data": "_f148b_703daa",
+   "composer.lock": "_f0626_6b5300",
+   "condarc": "_e6a8_703daa",
+   "config.ld": "_f08b1_703daa",
+   "configure.ac": "_f0493_004c73",
+   "configure.in": "_f0493_004c73",
+   "constraints.txt": "_f160e_703daa",
+   "crontab": "_f0520_703daa",
+   "csh.cshrc": "_e691_text",
+   "csh.login": "_e691_text",
+   "csh.logout": "_e691_text",
+   "cuda-gdbinit": "_f023a_text",
+   "deno.lock": "_f0626_6b5300",
+   "deno_history.txt": "_f09aa_6b5300",
+   "denyhosts.conf": "_f0493_text",
+   "devscripts.conf": "_f0493_text",
+   "dict.conf": "_f0493_text",
+   "dune": "_e67a_005523",
+   "dune-file": "_e67a_005523",
+   "dune-project": "_e67a_005523",
+   "dune-workspace": "_e67a_005523",
+   "elinks.conf": "_f0493_text",
+   "example.gitolite.rc": "_e67e_703daa",
+   "exim.conf": "_f0493_text",
+   "exports": "_f0207_703daa",
+   "fdrupstream.log": "_f0dd0_007373",
+   "fennelrc": "_e6af_6b5300",
+   "fglrxrc": "_f05c0_6b5300",
+   "filter-rules": "_f0af2_007373",
+   "flake.lock": "_f0626_6b5300",
+   "fonts.conf": "_f0493_text",
+   "fstab": "_f02ca_text",
+   "gdbearlyinit": "_f023a_text",
+   "gdbinit": "_f023a_text",
+   "git-rebase-todo": "_f02a2_703daa",
+   "gitolite.conf": "_f0493_text",
+   "gitolite.rc": "_e67e_703daa",
+   "gkrellmrc": "_f0493_590008",
+   "gnashpluginrc": "_f0493_005523",
+   "gnashrc": "_f0493_005523",
+   "go.sum": "_f07d3_004c73",
+   "go.work": "_f07d3_703daa",
+   "go.work.sum": "_f07d3_004c73",
+   "goaccess.conf": "_f0493_text",
+   "gtkrc": "_f0493_703daa",
+   "hypridle.conf": "_f0493_text",
+   "hyprland.conf": "_f0493_text",
+   "hyprlock.conf": "_f0493_text",
+   "hyprpaper.conf": "_f0493_text",
+   "indent.pro": "_f0276_005523",
+   "indentrc": "_f0276_005523",
+   "init.lua": "_f36f_005523",
+   "init.trans": "_e768_005523",
+   "inittab": "_f0af6_007373",
+   "inputrc": "_f0493_text",
+   "ipf.conf": "_f0493_text",
+   "ipf.rules": "_f0493_703daa",
+   "ipf6.conf": "_f0493_text",
+   "irb_history": "_f0d2d_590008",
+   "irbrc": "_f0d2d_590008",
+   "isyncrc": "_f0214_text",
+   "jbuild": "_e67a_005523",
+   "kitty.conf": "_f0493_text",
+   "latexmkrc": "_e67e_703daa",
+   "ldap.conf": "_f0493_text",
+   "ldaprc": "_f0493_004c73",
+   "lfrc": "_f0af9_703daa",
+   "lftp.conf": "_f0493_text",
+   "lilo.conf": "_f0493_text",
+   "lltxxxxx.txt": "_f0af4_590008",
+   "lynx.cfg": "_f0493_590008",
+   "m3makefile": "_f0afa_text",
+   "m3overrides": "_f0afa_text",
+   "mailcap": "_f0493_004c73",
+   "main.cf": "_f0493_6b5300",
+   "main.cf.proto": "_f0493_6b5300",
+   "makepkg.conf": "_f0493_text",
+   "mambarc": "_e6a8_703daa",
+   "man.config": "_f0493_703daa",
+   "matplotlibrc": "_e6a8_703daa",
+   "maxima-init.mac": "_f0afa_text",
+   "meson.build": "_f0afa_007373",
+   "meson.options": "_f0afa_007373",
+   "meson_options.txt": "_f0afa_007373",
+   "mimeapps.list": "_f0bc2_703daa",
+   "mix.lock": "_e62d_703daa",
+   "mplayer.conf": "_f0493_text",
+   "mpv.conf": "_f0493_text",
+   "mrxvtrc": "_f0493_703daa",
+   "msmtprc": "_f0493_6b5300",
+   "mtab": "_f02ca_text",
+   "named.root": "_f0aef_004c73",
+   "nfs.conf": "_f0493_text",
+   "nfsmount.conf": "_f0493_text",
+   "npmrc": "_f0bc2_703daa",
+   "octave.conf": "_f0493_text",
+   "octaverc": "_f1978_007373",
+   "opam": "_f0afc_007373",
+   "opam.locked": "_f0afc_007373",
+   "osquery.conf": "_f0493_text",
+   "pacman.conf": "_f0493_text",
+   "pam_env.conf": "_f0493_text",
+   "paru.conf": "_f0493_text",
+   "pending.data": "_f148b_703daa",
+   "pf.conf": "_f0493_text",
+   "pinerc": "_f01ee_590008",
+   "pinercex": "_f01ee_590008",
+   "pip.conf": "_f0493_text",
+   "pixi.lock": "_e6a8_703daa",
+   "printcap": "_f042a_590008",
+   "psprint.conf": "_f0493_text",
+   "pudb.cfg": "_f0bc2_703daa",
+   "pylintrc": "_f0bc2_703daa",
+   "qmldir": "_f0493_007373",
+   "radvd.conf": "_f0493_text",
+   "ratpoisonrc": "_f0493_005523",
+   "rebar.config": "_e7b1_590008",
+   "requirements.in": "_f160e_703daa",
+   "requirements.txt": "_f160e_703daa",
+   "resolv.conf": "_f0493_text",
+   "ripgreprc": "_f0493_text",
+   "robots.txt": "_f06a9_text",
+   "rock_manifest": "_f08b1_703daa",
+   "sbclrc": "_e6b0_text",
+   "screenrc": "_f0493_6b5300",
+   "sendmail.cf": "_f10dc_007373",
+   "setup.cfg": "_f0bc2_703daa",
+   "skhdrc": "_f0b00_703daa",
+   "smb.conf": "_f0493_text",
+   "snort.conf": "_f0493_text",
+   "sofficerc": "_f0bc2_703daa",
+   "squid.conf": "_f0493_text",
+   "ssh_config": "_f0493_005523",
+   "sshd_config": "_f0493_703daa",
+   "sudoers.tmp": "_f0493_text",
+   "symfony.lock": "_f0626_6b5300",
+   "tags": "_f04fb_005523",
+   "tclsh.rc": "_f06d3_590008",
+   "tcsh.login": "_e691_703daa",
+   "tcsh.tcshrc": "_e691_703daa",
+   "termcap": "_f042a_590008",
+   "texdoc.cnf": "_f0493_text",
+   "texmf.cnf": "_f0493_703daa",
+   "tfrc": "_f0b01_590008",
+   "tidy.conf": "_f0493_text",
+   "tidyrc": "_f031d_007373",
+   "trustees.conf": "_f0493_text",
+   "undo.data": "_f148b_703daa",
+   "user-dirs.defaults": "_e691_text",
+   "user-dirs.dirs": "_e691_text",
+   "uv.lock": "_e6b2_6b5300",
+   "vgrindefs": "_f0b03_703daa",
+   "vision.conf": "_f0493_text",
+   "wget2rc": "_f0493_007373",
+   "wgetrc": "_f0493_6b5300",
+   "wvdial.conf": "_f0493_text",
+   "xdm-config": "_f0493_007373",
+   "xorg.conf": "_f0493_text",
+   "xorg.conf-4": "_f0493_703daa",
+   "yarn.lock": "_e6a8_703daa",
+   "zathurarc": "_f0493_590008"
+  },
+  "fileExtensions": {
+   "-sst": "_f0b00_004c73",
+   "3gp": "_f022b_6b5300",
+   "4gh": "_f0af3_004c73",
+   "4gl": "_f0af3_004c73",
+   "4th": "_f0b3d_590008",
+   "7z": "_f05c4_007373",
+   "8th": "_f0b41_6b5300",
+   "a": "_e637_703daa",
+   "ace": "_f0af9_004c73",
+   "c": "_f0671_007373",
+   "cfg": "_f0493_007373",
+   "containerfile": "_f0868_007373",
+   "def": "_f0af1_text",
+   "dockerfile": "_f0868_007373",
+   "e": "_f156b_6b5300",
+   "ec": "_f01bc_text",
+   "eu": "_f0af2_590008",
+   "ew": "_f0af2_590008",
+   "ex": "_e62d_703daa",
+   "exu": "_f0af2_590008",
+   "exw": "_f0af2_590008",
+   "f": "_f121a_703daa",
+   "f03": "_f121a_703daa",
+   "f08": "_f121a_703daa",
+   "f77": "_f121a_703daa",
+   "f90": "_f121a_703daa",
+   "f95": "_f121a_703daa",
+   "for": "_f121a_703daa",
+   "fpp": "_f121a_703daa",
+   "ftn": "_f121a_703daa",
+   "h": "_f0af5_703daa",
+   "inf": "_f0af6_6b5300",
+   "ini": "_f0bc2_703daa",
+   "jal": "_f0af7_004c73",
+   "just": "_f05b7_6b5300",
+   "kl": "_f06a9_text",
+   "l": "_f0af9_6b5300",
+   "mod": "_f0afa_004c73",
+   "modx": "_f0aff_004c73",
+   "opl": "_f0afc_703daa",
+   "pl": "_e67e_703daa",
+   "prg": "_f0af0_703daa",
+   "r": "_f07d4_007373",
+   "rd": "_f07d4_703daa",
+   "rmd": "_f0354_703daa",
+   "rnw": "_f07d4_005523",
+   "rrst": "_f0aff_005523",
+   "s": "_e637_703daa",
+   "sub": "_f06a9_text",
+   "sys": "_f0b5f_text",
+   "sysx": "_f0aff_004c73",
+   "smd": "_f0354_703daa",
+   "snw": "_f07d4_005523",
+   "srst": "_f0aff_005523",
+   "tiltfile": "_f0b01_6b5300",
+   "_sst": "_f0b00_004c73",
+   "a43": "_f02d8_6b5300",
+   "a65": "_e637_590008",
+   "a68": "_f0214_text",
+   "a90": "_f02d8_6b5300",
+   "aac": "_f0223_6b5300",
+   "aap": "_f0aee_6b5300",
+   "abap": "_f0aee_005523",
+   "abc": "_f075a_703daa",
+   "abl": "_f0aee_703daa",
+   "abnf": "_f0aee_6b5300",
+   "aconfig": "_f021a_590008",
+   "action": "_f0afd_6b5300",
+   "ad": "_f0493_007373",
+   "ada": "_f1077_703daa",
+   "adb": "_f1077_703daa",
+   "ado": "_f076b_590008",
+   "adoc": "_f0ab6_6b5300",
+   "ads": "_f1077_703daa",
+   "afm": "_e7b4_6b5300",
+   "ahk": "_f0aee_6b5300",
+   "ai": "_e7b4_6b5300",
+   "aidl": "_f0aee_6b5300",
+   "aif": "_f0223_004c73",
+   "al": "_e67e_703daa",
+   "allowed_signers": "_f0214_text",
+   "am": "_f0af2_005523",
+   "aml": "_f0aee_703daa",
+   "applescript": "_f0035_6b5300",
+   "arr": "_f0afd_007373",
+   "art": "_f0aee_703daa",
+   "as": "_f0aee_703daa",
+   "asa": "_f0aee_005523",
+   "asc": "_f0214_text",
+   "asciidoc": "_f0ab6_6b5300",
+   "asd": "_e6b0_text",
+   "asm": "_e637_703daa",
+   "asn": "_f0aee_007373",
+   "asn1": "_f0aee_007373",
+   "asp": "_f0aee_005523",
+   "ass": "_f0a16_6b5300",
+   "astro": "_e6b3_6b5300",
+   "asy": "_f0aee_703daa",
+   "at": "_f0493_004c73",
+   "atg": "_f0af0_590008",
+   "atl": "_f0aee_703daa",
+   "atom": "_f05c0_6b5300",
+   "au3": "_f0aee_004c73",
+   "aux": "_e69b_005523",
+   "ave": "_f0aee_text",
+   "avi": "_f022b_text",
+   "awk": "_e691_text",
+   "axi": "_f0afb_007373",
+   "axs": "_f0afb_007373",
+   "bas": "_f0aef_703daa",
+   "bash": "_e691_text",
+   "bass": "_f02c4_007373",
+   "bat": "_f0bc2_005523",
+   "bats": "_f0214_text",
+   "bazel": "_e63a_005523",
+   "bazelrc": "_f0214_text",
+   "bb": "_f00eb_6b5300",
+   "bbappend": "_f00eb_6b5300",
+   "bbclass": "_f00eb_6b5300",
+   "bbl": "_e69b_005523",
+   "bbx": "_e69b_005523",
+   "bc": "_f0aef_004c73",
+   "bd": "_f0626_6b5300",
+   "bda": "_f0626_6b5300",
+   "bdf": "_f06d6_590008",
+   "beamer": "_e69b_005523",
+   "bean": "_f0aef_703daa",
+   "beancount": "_f0aef_703daa",
+   "bi": "_f0aef_703daa",
+   "bib": "_f125f_6b5300",
+   "bicep": "_e63b_004c73",
+   "bicepparam": "_e63b_703daa",
+   "bl": "_f0aef_703daa",
+   "blp": "_f0821_007373",
+   "bm": "_f0aef_703daa",
+   "bmp": "_f021f_005523",
+   "bms": "_f0afe_text",
+   "bp": "_f0aef_6b5300",
+   "brf": "_e69b_005523",
+   "brs": "_f0aef_703daa",
+   "bs": "_f0aef_703daa",
+   "bsd": "_f0aef_703daa",
+   "bsdl": "_f0aef_703daa",
+   "bst": "_f0aef_004c73",
+   "bt": "_f0fa1_6b5300",
+   "btm": "_f0aef_005523",
+   "builder": "_f0d2d_590008",
+   "bxl": "_e63a_005523",
+   "bxml": "_f05c0_6b5300",
+   "bz": "_f05c4_6b5300",
+   "bz2": "_f05c4_6b5300",
+   "bz3": "_f05c4_6b5300",
+   "bzl": "_e63a_005523",
+   "c++": "_f0672_703daa",
+   "c++m": "_f0672_703daa",
+   "c3": "_f0671_703daa",
+   "c3i": "_f0671_703daa",
+   "c3t": "_f0671_703daa",
+   "cabal": "_f0c92_007373",
+   "cairo": "_f0af0_6b5300",
+   "cake": "_f031b_005523",
+   "capnp": "_f0af0_007373",
+   "cast": "_f022b_590008",
+   "cbl": "_f133c_007373",
+   "cbx": "_e69b_005523",
+   "cc": "_f0672_703daa",
+   "ccm": "_f0672_703daa",
+   "cdc": "_f0eeb_590008",
+   "cdf": "_f0b00_text",
+   "cdl": "_f0af0_6b5300",
+   "cdxml": "_f05c0_6b5300",
+   "cedar": "_f0405_005523",
+   "cel": "_f0214_text",
+   "cer": "_f0307_6b5300",
+   "cfc": "_f0af0_590008",
+   "cff": "_e6a8_703daa",
+   "cfi": "_f0af0_590008",
+   "cfm": "_f0af0_590008",
+   "ch": "_f0af0_007373",
+   "chai": "_f0d9e_6b5300",
+   "chatito": "_f0af0_004c73",
+   "chf": "_f0af0_004c73",
+   "cho": "_f0af0_005523",
+   "chopro": "_f0af0_005523",
+   "chordpro": "_f0af0_005523",
+   "chs": "_f0c92_005523",
+   "cj": "_f0af0_007373",
+   "cjs": "_f031e_6b5300",
+   "ck": "_f0af0_007373",
+   "cl": "_e6b0_text",
+   "class": "_f076b_590008",
+   "clj": "_e768_005523",
+   "cljc": "_e768_005523",
+   "cljs": "_e768_005523",
+   "cljx": "_e768_005523",
+   "clo": "_e69b_005523",
+   "clp": "_f0af7_703daa",
+   "cls": "_f011a_6b5300",
+   "cm": "_f0b03_004c73",
+   "cmake": "_f1064_6b5300",
+   "cmd": "_f0bc2_005523",
+   "cmm": "_f0b01_004c73",
+   "cmmt": "_f0b01_004c73",
+   "cmod": "_f0af0_004c73",
+   "cob": "_f133c_007373",
+   "code-snippets": "_f0626_6b5300",
+   "com": "_f0af1_703daa",
+   "comp": "_f0af4_004c73",
+   "con": "_f0af0_004c73",
+   "cook": "_f0198_007373",
+   "corn": "_f07b8_6b5300",
+   "cpon": "_f0af0_004c73",
+   "cpp": "_f0672_703daa",
+   "cppm": "_f0672_703daa",
+   "cppobjdump": "_f0afc_004c73",
+   "cps": "_f0626_6b5300",
+   "cpt": "_f031d_6b5300",
+   "cpy": "_f133c_007373",
+   "cql": "_f0af0_6b5300",
+   "cr": "_e62f_text",
+   "crd": "_f0af0_005523",
+   "crdpro": "_f0af0_005523",
+   "crm": "_f0af0_005523",
+   "crt": "_f0307_6b5300",
+   "cs": "_f031b_005523",
+   "csc": "_f0af0_007373",
+   "csdl": "_f0af0_004c73",
+   "csh": "_e691_text",
+   "cshtml": "_f0214_text",
+   "csp": "_f0af0_703daa",
+   "csproj": "_f05c0_6b5300",
+   "csr": "_f0307_6b5300",
+   "css": "_f031c_703daa",
+   "csv": "_e64a_005523",
+   "csx": "_f031b_005523",
+   "ctags": "_f0493_text",
+   "ctl": "_f06e4_703daa",
+   "cto": "_f0214_text",
+   "ctp": "_f031f_703daa",
+   "cts": "_f06e6_703daa",
+   "cu": "_e64b_005523",
+   "cue": "_f075a_6b5300",
+   "cuh": "_e64b_005523",
+   "cxx": "_f0672_703daa",
+   "cxxm": "_f0672_703daa",
+   "cygport": "_e691_text",
+   "cyn": "_f0672_6b5300",
+   "cypher": "_f0af0_6b5300",
+   "d": "_e7af_005523",
+   "dart": "_e798_007373",
+   "dax": "_f0af1_007373",
+   "dcd": "_f0af1_004c73",
+   "dcl": "_f0af0_007373",
+   "demo": "_f0afa_text",
+   "desc": "_f0af1_004c73",
+   "desktop": "_f0379_703daa",
+   "dfy": "_f0af1_6b5300",
+   "dhall": "_f03ea_6b5300",
+   "diff": "_f0993_590008",
+   "directory": "_f0379_703daa",
+   "dj": "_f0af1_6b5300",
+   "djot": "_f0af1_6b5300",
+   "dm1": "_f0afa_text",
+   "dm2": "_f0afa_text",
+   "dm3": "_f0afa_text",
+   "dmt": "_f0afa_text",
+   "do": "_f076b_590008",
+   "dob": "_f06e4_703daa",
+   "doc": "_f1392_703daa",
+   "docm": "_f1392_703daa",
+   "docx": "_f1392_703daa",
+   "dot": "_f1392_703daa",
+   "dotx": "_f1392_703daa",
+   "dpr": "_f190a_590008",
+   "drac": "_f0b5f_text",
+   "drc": "_f0b5f_text",
+   "drt": "_e798_007373",
+   "ds": "_f0af1_005523",
+   "dsl": "_f0b00_007373",
+   "dsm": "_f06e4_703daa",
+   "dsp": "_f0af3_6b5300",
+   "dsr": "_f06e4_703daa",
+   "dtd": "_f0af1_004c73",
+   "dtml": "_f031d_6b5300",
+   "dts": "_f0af1_590008",
+   "dtsi": "_f0af1_590008",
+   "dtso": "_f0af1_590008",
+   "dtx": "_e69b_005523",
+   "dylan": "_f0af1_590008",
+   "ebuild": "_e691_text",
+   "ecd": "_f0af2_703daa",
+   "eclass": "_e691_text",
+   "ed": "_f0214_text",
+   "edf": "_f0af2_004c73",
+   "edif": "_f0af2_004c73",
+   "edn": "_e768_005523",
+   "edo": "_f0af2_004c73",
+   "eex": "_e62d_6b5300",
+   "el": "_e6b0_text",
+   "elm": "_e62c_703daa",
+   "elv": "_e691_005523",
+   "eml": "_f01ee_590008",
+   "eni": "_f0af0_004c73",
+   "ent": "_f0af1_004c73",
+   "env": "_f0214_text",
+   "envrc": "_e691_text",
+   "epp": "_e631_6b5300",
+   "epro": "_f0671_007373",
+   "eps": "_e7b4_590008",
+   "eps_tex": "_e69b_005523",
+   "epsf": "_e7b4_6b5300",
+   "epsi": "_e7b4_6b5300",
+   "erb": "_f0d2d_6b5300",
+   "erl": "_e7b1_590008",
+   "errsum": "_f0af5_590008",
+   "es": "_f031e_6b5300",
+   "esdl": "_f01bc_004c73",
+   "ev": "_f0af5_590008",
+   "exe": "_f05b3_590008",
+   "exp": "_f0af2_text",
+   "exs": "_e653_703daa",
+   "eyaml": "_e6a8_703daa",
+   "factor": "_f0af3_703daa",
+   "fal": "_f15c6_6b5300",
+   "fan": "_f0af3_703daa",
+   "fb": "_f0af3_6b5300",
+   "fc": "_f0af3_004c73",
+   "fdr": "_f0af0_703daa",
+   "feature": "_f0af0_703daa",
+   "fex": "_f0af3_703daa",
+   "fga": "_f0214_text",
+   "filter": "_f0afd_703daa",
+   "fir": "_f0af3_005523",
+   "fish": "_e691_text",
+   "flac": "_f0223_6b5300",
+   "flix": "_f0af3_005523",
+   "fnl": "_e6af_6b5300",
+   "fnlm": "_e6af_6b5300",
+   "focexec": "_f0af3_703daa",
+   "fortran": "_f121a_703daa",
+   "fpc": "_f1064_590008",
+   "frag": "_f0af4_004c73",
+   "frm": "_f0af3_004c73",
+   "frt": "_f0aff_text",
+   "fs": "_e7a7_007373",
+   "fsh": "_f0af3_6b5300",
+   "fsi": "_e7a7_007373",
+   "fsl": "_f0af3_004c73",
+   "fsproj": "_f05c0_6b5300",
+   "fsx": "_e7a7_007373",
+   "ft": "_f0b3d_590008",
+   "fth": "_f0b3d_590008",
+   "ftl": "_f0af3_703daa",
+   "fusion": "_f0af3_6b5300",
+   "fwt": "_f0af3_703daa",
+   "g": "_f0afd_590008",
+   "g4": "_f0aee_6b5300",
+   "gawk": "_e691_text",
+   "gd": "_e65f_6b5300",
+   "gdb": "_f023a_text",
+   "gdmo": "_f0af4_007373",
+   "gdshader": "_e65f_703daa",
+   "ged": "_f0af4_590008",
+   "gel": "_f0af4_004c73",
+   "gemini": "_f0a81_703daa",
+   "gemspec": "_f0d2d_590008",
+   "geojson": "_f0626_6b5300",
+   "geom": "_f0af4_004c73",
+   "ghostty": "_f0214_text",
+   "gif": "_f0d78_703daa",
+   "gift": "_f0e44_590008",
+   "gjs": "_f031e_590008",
+   "gleam": "_f09a5_703daa",
+   "glsl": "_f0af4_004c73",
+   "gmi": "_f0a81_703daa",
+   "gn": "_f0af4_text",
+   "gni": "_f0af4_text",
+   "gnuplot": "_f0e92_703daa",
+   "go": "_f07d3_703daa",
+   "gp": "_f0af4_004c73",
+   "gpi": "_f0e92_703daa",
+   "gpr": "_f1077_703daa",
+   "gql": "_f0877_590008",
+   "gradle": "_e775_703daa",
+   "graphql": "_f0877_590008",
+   "graphqls": "_f0877_590008",
+   "grc": "_e6a8_703daa",
+   "gretl": "_f0af4_004c73",
+   "groff": "_f0af4_6b5300",
+   "groovy": "_e775_703daa",
+   "gs": "_f0af4_703daa",
+   "gsp": "_f0af4_6b5300",
+   "gts": "_f06e6_590008",
+   "gv": "_f1049_703daa",
+   "gyp": "_f0af4_703daa",
+   "gypi": "_f0af4_703daa",
+   "gz": "_f05c4_text",
+   "h32": "_f02d8_6b5300",
+   "h80": "_f02d8_6b5300",
+   "h86": "_f02d8_6b5300",
+   "ha": "_f0af5_590008",
+   "hack": "_f0af5_703daa",
+   "hackpartial": "_f0af5_703daa",
+   "haml": "_f0174_text",
+   "hb": "_f0af5_005523",
+   "hbs": "_f031e_005523",
+   "hcl": "_f0af5_703daa",
+   "hdl": "_f035b_005523",
+   "heex": "_e62d_590008",
+   "hex": "_f02d8_6b5300",
+   "hgrc": "_f0493_007373",
+   "hh": "_f0672_703daa",
+   "hip": "_f0214_text",
+   "hjson": "_f0626_005523",
+   "hlp": "_f0128_590008",
+   "hlsl": "_f0214_text",
+   "hog": "_f0af5_6b5300",
+   "hoon": "_f0af5_004c73",
+   "hpp": "_f0672_703daa",
+   "hrl": "_e7b1_590008",
+   "hs": "_f0c92_703daa",
+   "hs-boot": "_f0c92_703daa",
+   "hsc": "_f0c92_703daa",
+   "hsig": "_f0c92_703daa",
+   "hsm": "_f0af5_004c73",
+   "ht": "_f0af5_6b5300",
+   "htb": "_f0af5_text",
+   "htm": "_f031d_6b5300",
+   "html": "_f031d_6b5300",
+   "htpp": "_f0af5_004c73",
+   "htt": "_f0af5_text",
+   "http": "_f0337_6b5300",
+   "hujson": "_f0626_6b5300",
+   "hurl": "_f0af5_005523",
+   "hw": "_f0493_004c73",
+   "hws": "_f04ce_6b5300",
+   "hx": "_f0af5_text",
+   "hxx": "_f0672_703daa",
+   "hy": "_f0af5_text",
+   "hylo": "_f0af5_6b5300",
+   "i": "_f0afd_005523",
+   "i3": "_f0afa_590008",
+   "iba": "_f0af6_6b5300",
+   "ibi": "_f0af6_6b5300",
+   "ice": "_f09fb_text",
+   "icl": "_f0af0_007373",
+   "icn": "_f0af6_005523",
+   "ics": "_f0214_text",
+   "idl": "_f0af6_590008",
+   "idr": "_f0af6_text",
+   "ig": "_f0afa_590008",
+   "ih": "_f0afd_text",
+   "ihe": "_f02d8_6b5300",
+   "ihex": "_f02d8_6b5300",
+   "ihlp": "_f0128_590008",
+   "ihx": "_f02d8_6b5300",
+   "ii": "_f0af6_703daa",
+   "ijs": "_f0af7_703daa",
+   "il": "_f0b00_text",
+   "ils": "_f0b00_text",
+   "ily": "_f13a6_6b5300",
+   "imata": "_f076b_590008",
+   "imp": "_f0aef_6b5300",
+   "inc": "_f0afd_703daa",
+   "ind": "_e69b_005523",
+   "inko": "_f15c6_005523",
+   "inl": "_f0672_703daa",
+   "ino": "_f34b_703daa",
+   "ins": "_e69b_005523",
+   "install": "_e691_text",
+   "int": "_f02d8_6b5300",
+   "intr": "_f0af1_text",
+   "ipd": "_e63a_590008",
+   "ipkg": "_f0af6_text",
+   "ipp": "_f0672_703daa",
+   "ipy": "_f0320_6b5300",
+   "ipynb": "_f082e_6b5300",
+   "isc": "_f0afa_004c73",
+   "ispc": "_f0214_text",
+   "isph": "_f0214_text",
+   "iss": "_f03d7_007373",
+   "ist": "_f0af6_004c73",
+   "it": "_f0afd_text",
+   "itcl": "_f06d3_590008",
+   "itk": "_f06d3_590008",
+   "its": "_f0af1_590008",
+   "ixx": "_f0672_703daa",
+   "j73": "_f0af7_text",
+   "jacl": "_f06d3_590008",
+   "janet": "_f0af7_6b5300",
+   "jav": "_f0b37_6b5300",
+   "java": "_f0b37_6b5300",
+   "javascript": "_f031e_6b5300",
+   "jgr": "_f0af7_text",
+   "jinja": "_e66f_590008",
+   "jj": "_f0b37_590008",
+   "jjdescription": "_f1a0e_6b5300",
+   "jjt": "_f0b37_590008",
+   "jl": "_e624_703daa",
+   "journal": "_f1ab9_007373",
+   "jov": "_f0af7_text",
+   "jovial": "_f0af7_text",
+   "jpeg": "_f0225_6b5300",
+   "jpg": "_f0225_6b5300",
+   "jpl": "_f0af7_004c73",
+   "jpr": "_f0af7_004c73",
+   "jq": "_f0626_007373",
+   "jrexx": "_f0aff_005523",
+   "js": "_f031e_6b5300",
+   "jsh": "_f0b37_6b5300",
+   "jsm": "_f031e_6b5300",
+   "json": "_f0626_6b5300",
+   "json-patch": "_f0626_6b5300",
+   "json5": "_f0626_6b5300",
+   "jsonc": "_f0626_6b5300",
+   "jsonl": "_f0626_6b5300",
+   "jsonld": "_f0214_text",
+   "jsonnet": "_f0af7_6b5300",
+   "jsonp": "_f0626_6b5300",
+   "jsp": "_f0af7_703daa",
+   "jsx": "_e625_703daa",
+   "jupyterlab-settings": "_f0626_6b5300",
+   "k": "_f0af8_6b5300",
+   "kdl": "_f0af8_text",
+   "kerml": "_f0af8_005523",
+   "keymap": "_f0af1_590008",
+   "kix": "_f0af8_590008",
+   "kk": "_f0af8_005523",
+   "kos": "_f0af8_703daa",
+   "ks": "_f0af8_text",
+   "ksh": "_e691_text",
+   "ksy": "_e6a8_703daa",
+   "kt": "_f1219_007373",
+   "ktm": "_f1219_007373",
+   "kts": "_f1219_007373",
+   "kv": "_f0af8_007373",
+   "kyaml": "_e6a8_703daa",
+   "kyml": "_e6a8_703daa",
+   "l++": "_f0af9_6b5300",
+   "la": "_e691_text",
+   "lai": "_e691_text",
+   "lalrpop": "_f1617_005523",
+   "latex": "_e69b_005523",
+   "latte": "_f0176_6b5300",
+   "lc": "_f0627_005523",
+   "ld": "_f0af9_703daa",
+   "ldg": "_f1ab9_007373",
+   "ldif": "_f0af9_703daa",
+   "lean": "_f13a6_703daa",
+   "ledger": "_f1ab9_007373",
+   "leex": "_e62d_6b5300",
+   "leo": "_f0a82_6b5300",
+   "less": "_f031c_703daa",
+   "lex": "_f0af9_6b5300",
+   "lgt": "_f0af9_6b5300",
+   "lhs": "_e61f_703daa",
+   "lib": "_f0af3_6b5300",
+   "libsonnet": "_f0af7_6b5300",
+   "lid": "_f0af1_6b5300",
+   "lidr": "_f0af9_703daa",
+   "liq": "_f0439_703daa",
+   "liquid": "_e670_005523",
+   "lisp": "_e6b0_text",
+   "lite": "_f0af9_004c73",
+   "livemd": "_f00be_005523",
+   "ll": "_f0af9_004c73",
+   "lm3": "_f0afa_590008",
+   "lo": "_e691_text",
+   "loe": "_e69b_005523",
+   "lof": "_e69b_005523",
+   "lot": "_f0d08_text",
+   "lotos": "_f0d08_text",
+   "lou": "_f0af9_004c73",
+   "lout": "_f0af9_004c73",
+   "lpc": "_f0af9_text",
+   "lpe": "_f0b5f_text",
+   "lpr": "_f190a_590008",
+   "lrc": "_f0af9_6b5300",
+   "lsl": "_f0af9_6b5300",
+   "lsp": "_e6b0_text",
+   "lss": "_f0af9_703daa",
+   "lst": "_e637_703daa",
+   "lt": "_f0af9_004c73",
+   "lte": "_f0176_6b5300",
+   "ltx": "_e69b_005523",
+   "lua": "_f08b1_703daa",
+   "luau": "_f08b1_005523",
+   "lvs": "_f0b5f_text",
+   "lxx": "_f0af9_6b5300",
+   "ly": "_f13a6_6b5300",
+   "m": "_f0fc8_6b5300",
+   "m3": "_f0afa_590008",
+   "m3u": "_f0cb8_6b5300",
+   "m3u8": "_f0cb8_6b5300",
+   "m4": "_f0afa_6b5300",
+   "m4a": "_f0223_703daa",
+   "m4gl": "_f0af3_004c73",
+   "m4v": "_f022b_6b5300",
+   "mac": "_e637_703daa",
+   "mak": "_f1064_text",
+   "man": "_f0afb_004c73",
+   "map": "_f0493_text",
+   "mar": "_e637_703daa",
+   "markdown": "_f0354_text",
+   "marko": "_f0214_text",
+   "mas": "_f0afa_6b5300",
+   "masm": "_e637_703daa",
+   "mason": "_f1322_text",
+   "master": "_f0afa_6b5300",
+   "mat": "_f0aff_text",
+   "mata": "_f076b_590008",
+   "mbsyncrc": "_f0214_text",
+   "mc": "_f0afa_6b5300",
+   "mch": "_f0aef_6b5300",
+   "mcmeta": "_f0626_6b5300",
+   "mcs": "_f02d8_6b5300",
+   "md": "_f0354_text",
+   "mdd": "_e691_text",
+   "mdh": "_f0671_007373",
+   "mdown": "_f0354_text",
+   "mdwn": "_f0354_text",
+   "me": "_f0afb_004c73",
+   "mel": "_f0afa_703daa",
+   "mermaid": "_f0afa_004c73",
+   "mf": "_f0afa_004c73",
+   "mg": "_f0afa_590008",
+   "mgl": "_f0afa_004c73",
+   "mgp": "_f0afa_703daa",
+   "mhtml": "_f1322_text",
+   "mib": "_f0afa_004c73",
+   "mill": "_e737_590008",
+   "mix": "_f0afa_590008",
+   "mixal": "_f0afa_590008",
+   "mjs": "_f031e_6b5300",
+   "mk": "_f1064_text",
+   "mkd": "_f0354_text",
+   "mkdn": "_f0354_text",
+   "mkii": "_e69b_005523",
+   "mkiv": "_e69b_005523",
+   "mklx": "_e69b_005523",
+   "mkv": "_f022b_005523",
+   "mkvi": "_e69b_005523",
+   "mkxl": "_e69b_005523",
+   "ml": "_e67a_6b5300",
+   "mli": "_e67a_6b5300",
+   "mlip": "_e67a_6b5300",
+   "mlir": "_f0afa_005523",
+   "mll": "_e67a_6b5300",
+   "mlp": "_e67a_6b5300",
+   "mlt": "_e67a_6b5300",
+   "mly": "_e67a_6b5300",
+   "mm": "_f0afb_004c73",
+   "mmd": "_f0afa_004c73",
+   "mmdc": "_f0afa_004c73",
+   "mmi": "_f05c0_6b5300",
+   "mmp": "_f0afa_text",
+   "mms": "_f0afa_590008",
+   "mo": "_f0af4_007373",
+   "moc": "_f0672_703daa",
+   "module": "_f0493_004c73",
+   "mof": "_f0afa_703daa",
+   "mojo": "_f0238_590008",
+   "mom": "_f0af4_6b5300",
+   "monk": "_f0afa_004c73",
+   "moo": "_f0afa_6b5300",
+   "moon": "_f0f65_text",
+   "mot": "_f035b_703daa",
+   "mov": "_f022b_004c73",
+   "move": "_f01be_007373",
+   "mp": "_f0afa_703daa",
+   "mp3": "_f0223_703daa",
+   "mp4": "_f022b_703daa",
+   "mpd": "_f05c0_6b5300",
+   "mpeg": "_f022b_703daa",
+   "mpg": "_f022b_703daa",
+   "mpiv": "_f0afa_703daa",
+   "mpl": "_f0c93_590008",
+   "mplstyle": "_e6a8_703daa",
+   "mpp": "_f0672_703daa",
+   "mpvi": "_f0afa_703daa",
+   "mpxl": "_f0afa_703daa",
+   "ms": "_f0b05_6b5300",
+   "msc": "_f0b05_6b5300",
+   "msf": "_f0b05_6b5300",
+   "msql": "_f01bc_text",
+   "mss": "_f0afa_text",
+   "mst": "_f0af6_004c73",
+   "mts": "_f06e6_703daa",
+   "mu": "_f0afa_004c73",
+   "mush": "_f0afa_703daa",
+   "music": "_f0627_text",
+   "mustache": "_f15de_703daa",
+   "mv": "_f0c93_590008",
+   "mw": "_f05ac_007373",
+   "mws": "_f0c93_590008",
+   "my": "_f0afa_004c73",
+   "mysql": "_f01bc_6b5300",
+   "n1ql": "_f0afb_6b5300",
+   "nanorc": "_f0493_6b5300",
+   "nasm": "_e637_703daa",
+   "nav": "_e69b_005523",
+   "nb": "_f0628_703daa",
+   "nbt": "_f0afb_703daa",
+   "ncf": "_f0afb_6b5300",
+   "ncl": "_f0afb_590008",
+   "neon": "_f0214_text",
+   "nginx": "_f0c13_005523",
+   "nim": "_e677_6b5300",
+   "nimble": "_e677_6b5300",
+   "nims": "_e677_6b5300",
+   "ninja": "_f0774_text",
+   "nix": "_f1105_703daa",
+   "nlo": "_e69b_005523",
+   "nlp": "_f0214_text",
+   "nls": "_e69b_005523",
+   "nmconnection": "_f0493_703daa",
+   "norg": "_e847_007373",
+   "nq": "_f1049_text",
+   "nqc": "_f1288_6b5300",
+   "nql": "_f0afb_6b5300",
+   "nr": "_f0afb_004c73",
+   "nse": "_f08b1_703daa",
+   "nsh": "_f0afb_703daa",
+   "nsi": "_f0afb_703daa",
+   "nt": "_f1049_005523",
+   "nu": "_e691_703daa",
+   "nut": "_f483_text",
+   "obj": "_f01a7_text",
+   "objdump": "_f0afc_004c73",
+   "obl": "_f0afc_007373",
+   "oblivion": "_f0afc_007373",
+   "obscript": "_f0afc_007373",
+   "obse": "_f0afc_007373",
+   "occ": "_f1997_text",
+   "odin": "_f0b94_007373",
+   "odl": "_f0afa_703daa",
+   "ogg": "_f0223_text",
+   "opam": "_f0afc_007373",
+   "or": "_f0afc_6b5300",
+   "ora": "_f0493_6b5300",
+   "org": "_e633_004c73",
+   "org_archive": "_e633_004c73",
+   "orx": "_f0aff_005523",
+   "overlay": "_f0af1_590008",
+   "ovpn": "_f0582_703daa",
+   "p": "_f0afd_005523",
+   "p36": "_f0afd_007373",
+   "p6": "_f1589_6b5300",
+   "pac": "_f0afd_007373",
+   "pag": "_f06e4_703daa",
+   "page": "_f0afa_text",
+   "pandoc": "_f0354_6b5300",
+   "papp": "_e67e_703daa",
+   "pas": "_f190a_590008",
+   "patch": "_f0993_590008",
+   "pbtxt": "_f021a_590008",
+   "pc": "_f01bc_590008",
+   "pcf": "_f0afd_007373",
+   "pcmk": "_f0afd_590008",
+   "pd": "_f0354_6b5300",
+   "pdb": "_e7a1_6b5300",
+   "pdc": "_f0354_6b5300",
+   "pde": "_f34b_703daa",
+   "pdf": "_f0226_590008",
+   "pdf_tex": "_e69b_005523",
+   "pdk": "_f0354_6b5300",
+   "pem": "_f0307_6b5300",
+   "persistentmodels": "_f0c92_703daa",
+   "pfa": "_e7b4_6b5300",
+   "pg": "_f0214_text",
+   "pgf": "_e69b_005523",
+   "php": "_f031f_703daa",
+   "php0": "_f031f_703daa",
+   "php1": "_f031f_703daa",
+   "php2": "_f031f_703daa",
+   "php3": "_f031f_703daa",
+   "php4": "_f031f_703daa",
+   "php5": "_f031f_703daa",
+   "php6": "_f031f_703daa",
+   "php7": "_f031f_703daa",
+   "php8": "_f031f_703daa",
+   "php9": "_f031f_703daa",
+   "phpt": "_f031f_703daa",
+   "phtml": "_f031f_703daa",
+   "pike": "_f023a_text",
+   "pip": "_f160e_703daa",
+   "pk": "_f0afd_703daa",
+   "pkb": "_f01bc_text",
+   "pkg": "_f0493_004c73",
+   "pkl": "_f0afd_007373",
+   "pks": "_f01bc_text",
+   "pl1": "_f0afd_590008",
+   "pld": "_f0af0_6b5300",
+   "pli": "_f0afd_590008",
+   "plm": "_f0afd_007373",
+   "plp": "_e67e_007373",
+   "pls": "_f01bc_6b5300",
+   "plsql": "_f01bc_6b5300",
+   "plx": "_e67e_703daa",
+   "pm": "_e67e_703daa",
+   "pm6": "_f1589_6b5300",
+   "pml": "_f0afd_590008",
+   "pmod": "_f023a_text",
+   "png": "_f0e2d_703daa",
+   "po": "_f05ca_703daa",
+   "pod": "_e67e_703daa",
+   "pod6": "_f1589_6b5300",
+   "pony": "_f15bf_text",
+   "pot": "_f05ca_703daa",
+   "pov": "_f0afd_703daa",
+   "pp": "_e631_6b5300",
+   "ppd": "_e7b4_703daa",
+   "pps": "_f1390_590008",
+   "ppsm": "_f1390_590008",
+   "ppsx": "_f1390_590008",
+   "ppt": "_f1390_590008",
+   "pptm": "_f1390_590008",
+   "pptx": "_f1390_590008",
+   "pq": "_f0afd_703daa",
+   "pr": "_f0b00_590008",
+   "prettierignore": "_f02a2_703daa",
+   "prisma": "_e684_007373",
+   "pro": "_f15ff_703daa",
+   "properties": "_f0b37_005523",
+   "proto": "_f1a0_590008",
+   "prql": "_f163b_6b5300",
+   "ps": "_e7b4_6b5300",
+   "ps1": "_f0a0a_007373",
+   "ps1xml": "_f0a0a_703daa",
+   "psc1": "_f05c0_6b5300",
+   "psd1": "_f0a0a_007373",
+   "psf": "_f0afd_703daa",
+   "psgi": "_e67e_703daa",
+   "psl": "_f0afd_703daa",
+   "psm1": "_f0a0a_007373",
+   "pssc": "_f0a0a_007373",
+   "pt": "_f031d_6b5300",
+   "ptl": "_f0320_6b5300",
+   "ptx": "_f0afd_005523",
+   "pug": "_e686_703daa",
+   "purs": "_e630_text",
+   "pxd": "_f0afd_6b5300",
+   "pxi": "_f0afd_6b5300",
+   "pxml": "_e67e_703daa",
+   "pxsl": "_e67e_703daa",
+   "py": "_f0320_6b5300",
+   "pygstyle": "_e69b_005523",
+   "pygtex": "_e69b_005523",
+   "pyi": "_f0320_6b5300",
+   "pyw": "_f0320_6b5300",
+   "pyx": "_f0afd_6b5300",
+   "pyx+": "_f0afd_6b5300",
+   "qbs": "_f0afe_703daa",
+   "qc": "_f0671_007373",
+   "ql": "_f01bc_text",
+   "qll": "_f01bc_text",
+   "qmd": "_f0417_703daa",
+   "qml": "_f0afe_703daa",
+   "quake": "_f0afa_005523",
+   "quark": "_f01a6_text",
+   "rad": "_f0aff_text",
+   "rahit": "_f0af4_004c73",
+   "rake": "_f0d2d_590008",
+   "raku": "_f1589_6b5300",
+   "rakudoc": "_f1589_6b5300",
+   "rakumod": "_f1589_6b5300",
+   "rakutest": "_f1589_6b5300",
+   "raml": "_f0aff_004c73",
+   "rant": "_f0d2d_590008",
+   "rar": "_f05c4_005523",
+   "rasi": "_f0aff_6b5300",
+   "rasinc": "_f0aff_6b5300",
+   "razor": "_f0214_text",
+   "rb": "_f0d2d_590008",
+   "rbi": "_f0d2d_590008",
+   "rbs": "_f006f_007373",
+   "rbw": "_f0d2d_590008",
+   "rc": "_f0493_004c73",
+   "rcall": "_f0af4_004c73",
+   "rch": "_f0493_004c73",
+   "rchit": "_f0af4_004c73",
+   "rcp": "_f0493_590008",
+   "reanim": "_f05c0_6b5300",
+   "recipe": "_f0af0_text",
+   "ref": "_f0aef_6b5300",
+   "rego": "_f0aff_703daa",
+   "rej": "_f0993_590008",
+   "rem": "_f088c_703daa",
+   "remind": "_f088c_703daa",
+   "res": "_f0aff_703daa",
+   "resi": "_f0aff_703daa",
+   "resource": "_f06a9_6b5300",
+   "rex": "_f0aff_005523",
+   "rexx": "_f0aff_005523",
+   "rexxj": "_f0aff_005523",
+   "rgen": "_f0af4_004c73",
+   "rhtml": "_f0d2d_6b5300",
+   "rib": "_f0aff_005523",
+   "rint": "_f0af4_004c73",
+   "rjs": "_f0d2d_590008",
+   "rkt": "_f0627_590008",
+   "rktd": "_f0627_590008",
+   "rktl": "_f0627_590008",
+   "rmiss": "_f0af4_004c73",
+   "rnc": "_f0aff_005523",
+   "rng": "_f0aff_004c73",
+   "robot": "_f06a9_6b5300",
+   "roc": "_f15c6_703daa",
+   "rockspec": "_f08b1_703daa",
+   "roff": "_f0afb_004c73",
+   "ron": "_f1617_004c73",
+   "rpgle": "_f0aff_005523",
+   "rpgleinc": "_f0aff_005523",
+   "rpl": "_f0aff_004c73",
+   "rpm": "_f05c4_590008",
+   "rq": "_f0b00_590008",
+   "rs": "_f1617_6b5300",
+   "rsc": "_f1087_text",
+   "rss": "_f05c0_6b5300",
+   "rst": "_f0284_6b5300",
+   "rtf": "_f069e_703daa",
+   "rtn": "_f0214_text",
+   "ru": "_f0d2d_590008",
+   "rul": "_f0af1_590008",
+   "rules": "_f0af5_6b5300",
+   "run": "_f0aee_6b5300",
+   "rxj": "_f0aff_005523",
+   "rxml": "_f0d2d_590008",
+   "rxo": "_f0aff_005523",
+   "s19": "_f035b_703daa",
+   "s28": "_f035b_703daa",
+   "s37": "_f035b_703daa",
+   "s85": "_f0b00_6b5300",
+   "sa": "_f0b00_703daa",
+   "sage": "_f0628_703daa",
+   "sas": "_f0c50_703daa",
+   "sass": "_f07ec_590008",
+   "satc": "_f0627_text",
+   "sba": "_f06e4_703daa",
+   "sbt": "_e737_6b5300",
+   "sc": "_e737_590008",
+   "scad": "_f34e_6b5300",
+   "scala": "_e737_590008",
+   "scd": "_f01a6_text",
+   "sce": "_f0093_6b5300",
+   "sci": "_f0093_6b5300",
+   "scm": "_f0627_text",
+   "score": "_f0b00_004c73",
+   "scpt": "_f0035_6b5300",
+   "scss": "_f07ec_590008",
+   "sd": "_f0b00_text",
+   "sdc": "_f0b00_005523",
+   "sdl": "_f0b00_590008",
+   "sed": "_f07e5_590008",
+   "sexp": "_e6b0_6b5300",
+   "sface": "_f0b00_590008",
+   "sgf": "_f0214_text",
+   "sgm": "_f0b00_590008",
+   "sgml": "_f0b00_590008",
+   "sh": "_e691_text",
+   "shader": "_e65f_703daa",
+   "shtml": "_f031d_6b5300",
+   "si": "_f0af0_703daa",
+   "sieve": "_f0232_6b5300",
+   "sil": "_f06e5_6b5300",
+   "sim": "_f0b00_703daa",
+   "sin": "_f0b00_6b5300",
+   "sit": "_f05c4_590008",
+   "siv": "_f0232_6b5300",
+   "sky": "_e63a_590008",
+   "sl": "_f0b00_6b5300",
+   "slang": "_f0b00_004c73",
+   "sld": "_f0627_text",
+   "slint": "_f0b00_703daa",
+   "sln": "_f0610_007373",
+   "slnf": "_f0626_6b5300",
+   "slnx": "_f05c0_6b5300",
+   "sls": "_f0b00_004c73",
+   "slt": "_f0b01_703daa",
+   "smali": "_e637_text",
+   "smcl": "_f0128_590008",
+   "smi": "_f0afa_004c73",
+   "smil": "_f0b00_6b5300",
+   "smith": "_f0b00_590008",
+   "smithy": "_f0b00_text",
+   "smk": "_f150e_005523",
+   "sml": "_f0627_6b5300",
+   "smt": "_f0b00_590008",
+   "snd": "_f0223_590008",
+   "sno": "_f0b00_004c73",
+   "sol": "_e656_703daa",
+   "soy": "_f0b00_004c73",
+   "sp": "_f0b00_6b5300",
+   "sparql": "_f0b00_590008",
+   "spd": "_f0b00_6b5300",
+   "spdata": "_f0b00_6b5300",
+   "spec": "_f31a_007373",
+   "speedup": "_f0b00_6b5300",
+   "spfm": "_f05c0_6b5300",
+   "spi": "_f0b00_590008",
+   "spice": "_f0b00_6b5300",
+   "sprite": "_f0627_text",
+   "spt": "_f0b00_004c73",
+   "spy": "_f0b00_590008",
+   "sqi": "_f0b00_text",
+   "sql": "_f01bc_text",
+   "sqlj": "_f01bc_text",
+   "sqr": "_f0b00_text",
+   "srec": "_f035b_703daa",
+   "srt": "_f0a16_6b5300",
+   "ss": "_f0627_text",
+   "ssa": "_f0a16_6b5300",
+   "ssc": "_f0afa_004c73",
+   "ssi": "_f0b00_004c73",
+   "ssm": "_f0b00_004c73",
+   "sst": "_f0b00_004c73",
+   "st": "_f011a_6b5300",
+   "star": "_e63a_590008",
+   "starlark": "_e63a_590008",
+   "stcd": "_f0627_text",
+   "stcp": "_f0627_text",
+   "stf": "_f0627_text",
+   "stl": "_f0627_text",
+   "stm": "_f031d_6b5300",
+   "stp": "_f0b00_6b5300",
+   "strf": "_f0627_text",
+   "strl": "_f0af2_703daa",
+   "stsg": "_f0627_text",
+   "stwm": "_f0627_text",
+   "stxt": "_f0627_text",
+   "sty": "_e69b_005523",
+   "styl": "_f0d12_text",
+   "stylus": "_f0d12_text",
+   "sublime-project": "_f0626_6b5300",
+   "sublime-settings": "_f0626_6b5300",
+   "sublime-workspace": "_f0626_6b5300",
+   "sum": "_f0af5_590008",
+   "sv": "_f035b_005523",
+   "svelte": "_e697_6b5300",
+   "svg": "_f0721_6b5300",
+   "svh": "_f035b_005523",
+   "sw": "_f0b00_004c73",
+   "swg": "_f0b00_005523",
+   "swift": "_f06e5_6b5300",
+   "swiftinterface": "_f06e5_6b5300",
+   "swig": "_f0b00_005523",
+   "sysml": "_f0b00_004c73",
+   "t": "_f1a7c_703daa",
+   "t32": "_f0b01_004c73",
+   "t6": "_f1589_6b5300",
+   "tak": "_f050f_590008",
+   "tal": "_f0b01_007373",
+   "tape": "_f0a1b_007373",
+   "tar": "_f05c4_004c73",
+   "task": "_f0b01_703daa",
+   "tcc": "_f0672_703daa",
+   "tcl": "_f06d3_590008",
+   "tcsh": "_e691_703daa",
+   "td": "_f0b01_text",
+   "tdf": "_f0aee_590008",
+   "templ": "_f0b01_703daa",
+   "tera": "_f0b01_703daa",
+   "tesc": "_f0af4_004c73",
+   "tese": "_f0af4_004c73",
+   "tex": "_e69b_005523",
+   "texi": "_e69b_703daa",
+   "texinfo": "_e69b_703daa",
+   "text": "_f09aa_6b5300",
+   "textpb": "_f021a_590008",
+   "textproto": "_f021a_590008",
+   "tf": "_f1062_007373",
+   "tfvars": "_f1062_703daa",
+   "tgz": "_f05c4_text",
+   "theme": "_f031f_703daa",
+   "thm": "_e69b_005523",
+   "thrift": "_f0b01_703daa",
+   "ti": "_e691_text",
+   "tif": "_f021f_6b5300",
+   "tiff": "_f021f_6b5300",
+   "tig": "_f011b_6b5300",
+   "tikz": "_e69b_005523",
+   "tk": "_f06d3_590008",
+   "tl": "_f08b1_004c73",
+   "tla": "_f0b01_703daa",
+   "tlh": "_f0672_703daa",
+   "tli": "_f0b01_004c73",
+   "tlu": "_f08b1_703daa",
+   "tm": "_f06d3_590008",
+   "tmac": "_f0afb_004c73",
+   "tmpl": "_f0b01_005523",
+   "toc": "_f0836_590008",
+   "tolk": "_f0214_text",
+   "toml": "_e6b2_6b5300",
+   "tpl": "_e693_6b5300",
+   "tpm": "_f05c0_6b5300",
+   "tpp": "_f0428_703daa",
+   "tr": "_f0afb_004c73",
+   "treetop": "_f0531_005523",
+   "tres": "_e65f_005523",
+   "trig": "_f1049_6b5300",
+   "ts": "_f06e6_703daa",
+   "tsc": "_f0afa_004c73",
+   "tscn": "_e65f_005523",
+   "tsp": "_f0b01_703daa",
+   "tsscl": "_f18d6_005523",
+   "tssgm": "_f18d6_6b5300",
+   "tssop": "_f18d6_text",
+   "tsv": "_e64a_007373",
+   "tsx": "_e7ba_007373",
+   "ttl": "_f016d_005523",
+   "tutor": "_f1180_703daa",
+   "twig": "_e61c_005523",
+   "txi": "_e69b_703daa",
+   "txt": "_f09aa_6b5300",
+   "txtpb": "_f021a_590008",
+   "txz": "_f05c4_703daa",
+   "tyb": "_f01bc_text",
+   "tyc": "_f01bc_text",
+   "typ": "_f0b1b_703daa",
+   "u": "_f0849_6b5300",
+   "uc": "_f0b02_text",
+   "ui": "_f05c0_6b5300",
+   "uil": "_f0b02_text",
+   "uit": "_f0b02_text",
+   "ulpc": "_f0af9_text",
+   "ungram": "_f160e_6b5300",
+   "url": "_f0337_703daa",
+   "usd": "_f0ec7_703daa",
+   "usda": "_f0ec7_703daa",
+   "uu": "_f0849_6b5300",
+   "v": "_e6ac_007373",
+   "va": "_f035b_005523",
+   "vala": "_f0b1d_703daa",
+   "vams": "_f035b_005523",
+   "vb": "_f06e4_703daa",
+   "vba": "_f06e4_703daa",
+   "vbe": "_f035b_005523",
+   "vbp": "_f0bc2_703daa",
+   "vbproj": "_f05c0_6b5300",
+   "vbs": "_f06e4_703daa",
+   "vc": "_f0af5_590008",
+   "vdf": "_f0b03_004c73",
+   "vdm": "_f108c_703daa",
+   "vdmpp": "_f108c_6b5300",
+   "vdmrt": "_f108c_005523",
+   "vdmsl": "_f108c_703daa",
+   "vert": "_f0af4_004c73",
+   "vhd": "_f035b_005523",
+   "vhdl": "_f035b_005523",
+   "vho": "_f035b_005523",
+   "vim": "_e7c5_005523",
+   "vpp": "_f108c_6b5300",
+   "vr": "_f0b03_004c73",
+   "vrb": "_e69b_005523",
+   "vrh": "_f0b03_004c73",
+   "vri": "_f0b03_004c73",
+   "vroom": "_e7c5_6b5300",
+   "vsh": "_e6ac_007373",
+   "vst": "_f035b_005523",
+   "vto": "_f108c_703daa",
+   "vue": "_f0844_005523",
+   "vv": "_e6ac_007373",
+   "w": "_f0af0_004c73",
+   "wast": "_e6a1_703daa",
+   "wat": "_e6a1_703daa",
+   "wav": "_f0223_005523",
+   "wbt": "_f0bc2_007373",
+   "wdl": "_f0b04_text",
+   "web": "_f0bc2_007373",
+   "webm": "_f022b_text",
+   "webmanifest": "_f0626_6b5300",
+   "webp": "_f021f_007373",
+   "wgsl": "_f0b04_007373",
+   "wiki": "_f05ac_007373",
+   "wit": "_e6a1_004c73",
+   "wks": "_f0214_text",
+   "wl": "_f0628_703daa",
+   "wm": "_f0b04_004c73",
+   "wma": "_f0223_007373",
+   "wml": "_f059f_005523",
+   "wmv": "_f022b_007373",
+   "wpl": "_f05c0_6b5300",
+   "wrap": "_f0bc2_703daa",
+   "wrl": "_f0b03_007373",
+   "wrm": "_f01bc_text",
+   "wsc": "_f0bc2_703daa",
+   "wsdl": "_f05c0_6b5300",
+   "wsf": "_f0bc2_703daa",
+   "wsml": "_f0b04_703daa",
+   "wxm": "_f0afa_text",
+   "x": "_f0aff_004c73",
+   "xba": "_f05c0_6b5300",
+   "xci": "_f0626_6b5300",
+   "xcu": "_f05c0_6b5300",
+   "xdc": "_f06d3_590008",
+   "xht": "_f031d_6b5300",
+   "xhtml": "_f031d_6b5300",
+   "xin": "_f0afc_703daa",
+   "xlb": "_f05c0_6b5300",
+   "xlc": "_f05c0_6b5300",
+   "xlf": "_f05c0_6b5300",
+   "xliff": "_f05c0_6b5300",
+   "xls": "_f138f_005523",
+   "xlsm": "_f138f_005523",
+   "xlsx": "_f138f_005523",
+   "xlt": "_f138f_005523",
+   "xltm": "_f138f_005523",
+   "xltx": "_f138f_005523",
+   "xmi": "_f05c0_6b5300",
+   "xml": "_f05c0_6b5300",
+   "xom": "_f0afc_703daa",
+   "xpfm": "_f05c0_6b5300",
+   "xpm": "_f0379_6b5300",
+   "xpm2": "_f0379_005523",
+   "xpr": "_f05c0_6b5300",
+   "xq": "_f05c0_703daa",
+   "xql": "_f05c0_703daa",
+   "xqm": "_f05c0_703daa",
+   "xquery": "_f05c0_703daa",
+   "xqy": "_f05c0_703daa",
+   "xrl": "_f0af9_6b5300",
+   "xs": "_e67e_590008",
+   "xsd": "_f05c0_6b5300",
+   "xsl": "_f05c0_005523",
+   "xslt": "_f05c0_005523",
+   "xul": "_f05c0_6b5300",
+   "xz": "_f05c4_005523",
+   "y": "_f0b06_6b5300",
+   "y++": "_f0b06_6b5300",
+   "yaml": "_e6a8_703daa",
+   "yang": "_f0b06_004c73",
+   "yar": "_f0214_text",
+   "yara": "_f0214_text",
+   "yaws": "_e7b1_590008",
+   "yml": "_e6a8_703daa",
+   "yuck": "_f0b06_6b5300",
+   "yxx": "_f0b06_6b5300",
+   "yy": "_f0b06_6b5300",
+   "z": "_f05c4_text",
+   "z8a": "_e637_text",
+   "zed": "_f0aee_6b5300",
+   "zig": "_e6a9_6b5300",
+   "ziggy": "_f0b07_007373",
+   "ziggy-schema": "_f0b07_703daa",
+   "zip": "_f05c4_703daa",
+   "zon": "_e6a9_6b5300",
+   "zone": "_f0aef_004c73",
+   "zs": "_f0b07_text",
+   "zsh": "_e691_005523",
+   "zsh-theme": "_e691_005523",
+   "zsql": "_f01bc_text",
+   "zst": "_f05c4_6b5300",
+   "zu": "_f0b07_005523",
+   "zunit": "_e691_005523",
+   "zut": "_f0b07_6b5300"
+  }
+ }
+}

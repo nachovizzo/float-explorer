@@ -1,12 +1,13 @@
 # Third-party notices
 
-`devicons/theme.json` and `devicons/devicons.woff` are made by `devicons/build.sh` from two projects:
+`mini-icons/theme.json` and `mini-icons/icons.woff` are made by `mini-icons/build.sh` from these projects:
 
-- **[nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)**: which icon and color each file gets.
-  MIT License, Copyright (c) 2023 nvim-tree.
+- **[mini.icons](https://github.com/nvim-mini/mini.icons)**: which icon each file gets. MIT License,
+  Copyright (c) 2021 Evgeni Chasnovski.
+- **[vim-colors-xcode](https://github.com/lunacookies/vim-colors-xcode)**: their colors. ISC
+  License, Copyright (c) 2020, Luna Razzaghipour.
 - **[Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) v3.4.0**, "Symbols Nerd Font": the glyphs. MIT License,
-  Copyright (c) 2014 Ryan L McIntyre. The font here has only the glyphs that the theme uses, converted to WOFF, and the
-  CMake one is redrawn in several colors.
+  Copyright (c) 2014 Ryan L McIntyre. The font here has only the glyphs that the theme uses, converted to WOFF.
 
 Nerd Fonts collects its glyphs from these projects:
 
