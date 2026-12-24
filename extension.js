@@ -184,8 +184,7 @@ async function onMessage(target, message) {
   if (type === 'open') return openFile(target, id, message.how);
   if (type === 'leave') return vscode.commands.executeCommand('workbench.action.focusActiveEditorGroup');
   if (type === 'popup') return toggle();
-  // A module of the author's Neovim config. Without it, the key does nothing
-  if (type === 'leftSide') return vscode.commands.executeCommand('vscode-neovim.lua', "require('left_side').toggle()").then(undefined, () => {});
+  if (type === 'activityBar') return vscode.commands.executeCommand('workbench.action.toggleActivityBarVisibility');
   if (type === 'side') {
     if (target === popup) await target.close();
     return toggleSide();

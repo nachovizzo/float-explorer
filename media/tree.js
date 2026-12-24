@@ -298,7 +298,7 @@ const KEYS = {
 // On the left, Escape and Ctrl+l go back to the editor, and <leader> works like there. VS Code's own command
 // for Ctrl+l does not work from a webview
 if (SIDE) {
-  Object.assign(KEYS, { Escape: () => send('leave'), 'C-l': () => send('leave'), '  ': () => send('popup'), ' b': () => send('leftSide') });
+  Object.assign(KEYS, { Escape: () => send('leave'), 'C-l': () => send('leave'), '  ': () => send('popup'), ' b': () => send('activityBar') });
 }
 const PREFIXES = ['g', 'd', ' '];
 
