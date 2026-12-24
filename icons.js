@@ -12,8 +12,9 @@ let theme; // the parsed theme, the folder that its paths are relative to, and i
 let languages; // file name or extension -> language id
 const dataUris = new Map(); // image or font file -> data URI
 
-// Read from disk: vscode.extensions.all only has the extensions that run in the same process, and
-// this one has its own (see extensions.experimental.affinity in settings.json)
+// vscode.extensions.all only has the extensions that run in the same process, and the setting
+// extensions.experimental.affinity can give this one another. The list on disk has them all, but only those of
+// the default profile
 function loadExtensions() {
   const userDir = path.dirname(__dirname);
   const builtinDir = path.join(vscode.env.appRoot, 'extensions');
@@ -24,13 +25,14 @@ function loadExtensions() {
       return [];
     }
   };
-  const folders = [
+  const folders = new Set([
+    ...vscode.extensions.all.map((extension) => extension.extensionPath),
     ...list(() => fs.readdirSync(builtinDir)).map((name) => path.join(builtinDir, name)),
-    ...list(() => JSON.parse(fs.readFileSync(path.join(userDir, 'extensions.json'), 'utf8'))).map((extension) =>
-      path.join(userDir, extension.relativeLocation)
-    ),
-  ];
-  extensions = folders.flatMap((folder) =>
+    ...list(() => JSON.parse(fs.readFileSync(path.join(userDir, 'extensions.json'), 'utf8')))
+      .filter((extension) => extension.relativeLocation)
+      .map((extension) => path.join(userDir, extension.relativeLocation)),
+  ]);
+  extensions = [...folders].flatMap((folder) =>
     list(() => [[folder, JSON.parse(fs.readFileSync(path.join(folder, 'package.json'), 'utf8')).contributes || {}]])
   );
 }

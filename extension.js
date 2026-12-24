@@ -369,8 +369,9 @@ const sideProvider = {
 const toggleSide = () => (side?.view.visible ? side.close() : vscode.commands.executeCommand(`${SIDE_VIEW}.focus`));
 
 // The title of the sidebar shows the name of the project, as VS Code's explorer does, and is as high as the
-// editor tabs, so that the first rows are level. VS Code has no API for either: this is the same trick as in
-// lua/tabs.lua, a text decoration that is never used, with the rules nested in it
+// editor tabs, so that the first rows are level. VS Code has no API for either, but it does not check the CSS
+// of a text decoration: this registers one that is never used, with the rules nested in it. The :not(&) lets them
+// apply outside of the decoration, and the #none makes them win over VS Code's own
 let titleStyle;
 let titleName;
 function showTitle() {

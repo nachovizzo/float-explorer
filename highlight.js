@@ -9,7 +9,7 @@ const path = require('path');
 const { contributions, languageFor } = require('./icons');
 
 const MAX_COLUMNS = 400; // longer lines are cut
-const LINES_AT_ONCE = 100; // then other work gets a turn: Neovim shares this process
+const LINES_AT_ONCE = 100; // then other work gets a turn: other extensions can share this process
 
 let setup; // promise of { registry, INITIAL, colors }, for the current theme
 const grammarFiles = new Map(); // scope -> file
