@@ -2,7 +2,7 @@
   "name": "float-explorer",
   "displayName": "Float Explorer",
   "description": "File tree in a centered popup or the sidebar, with vim keys, and mini.icons as a file icon theme",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "publisher": "nachovizzo",
   "license": "MIT",
   "icon": "images/icon.png",
